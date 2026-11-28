@@ -559,7 +559,7 @@ const RATGEBER = [
         titel: "What it costs",
         absaetze: [
           "To buy, a robot vacuum and mop with base station usually costs considerably more than a good cordless vacuum. A robot that only vacuums is cheaper, but then you still have to mop yourself.",
-          "In running costs, my calculator says brushes, filters, bags and mop pads for the robot cost about €3.50 a month more than for a normal vacuum cleaner. With the cordless vacuum you don't buy bags, but after a few years you may need a new battery."
+          "In running costs, my calculator puts brushes, filters, bags, mop pads and electricity at around €135 a year for a robot vacuum and mop with a base station, and around €90 for a robot that only vacuums. With the cordless vacuum you don't buy bags, but after a few years you may need a new battery."
         ]
       }
     ],
@@ -583,7 +583,7 @@ const RATGEBER = [
       { f: "Which suits better if I have pets?", a: "Most convenient is both: the robot vacuums the hair off the floor on a schedule, every day if you like, and for the sofa you take the cordless vacuum. What matters for a robot with pets is in my guide to robot vacuums with pets." }
     ],
     quellen: [
-      { name: "My calculator on the robot vacuum and mop page", text: "the time for 70 m² with vacuuming twice and mopping once a week and the cost of spare parts, the assumptions are there under “How I calculate”" },
+      { name: "My calculator on the robot vacuum and mop page", text: "the time for 70 m² with vacuuming twice and mopping once a week and the cost of spare parts and electricity, the assumptions are there under “How I calculate”" },
       { name: "My calculator on the cordless vacuum page", text: "the time compared with a corded vacuum on 70 m², vacuuming twice and crumbs three times a week, the assumptions are there under “How I calculate”" },
       { name: "Stiftung Warentest: robot vacuums test (June 2026)", text: "even the best robots can't keep up with a good vacuum cleaner in suction power and filtering, strengths on hard floors, about 33 to 193 m² on one battery charge, size of the base stations" },
       { name: "Stiftung Warentest: robot vacuum and mop test (December 2025)", text: "most don't convince on carpet" },

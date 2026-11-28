@@ -27,7 +27,8 @@ const RECHNER = {
       const arbeitstage = (minuten * 52) / 60 / 8;
       return {
         minutenProWoche: minuten,
-        euroProMonat: -3.5,
+        // Ersatzteile und Strom: Mitte der Spannen aus der Frage zum Unterhalt, mit Wischen 135 €, nur Saugen 90 € im Jahr
+        euroProMonat: -(w.wischen > 0 ? 135 : 90) / 12,
         extra: `Sono circa ${Math.round(arbeitstage)} giornate lavorative intere all’anno che hai per altro.`,
         vorherTitel: "Pulire da solo",
         // Ohne Wischen (Roboter, die nur saugen) fallen die Wisch-Punkte weg
@@ -52,7 +53,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Preparazione compresa, passare l’aspirapolvere richiede circa 5 minuti più 0,2 minuti per m² (quindi circa 19 minuti per 70 m²), lavare i pavimenti circa 8 minuti più 0,25 minuti per m² (circa 26 minuti). Per un robot che aspira soltanto, il lavaggio non viene contato. Per la cura del robot tolgo 5 minuti a settimana. I ricambi come spazzole, filtri, sacchetti e panni costano circa 3,50\u00a0€ al mese in più rispetto a un aspirapolvere normale. I numeri sotto il cursore della casa mostrano quanto è grande in media un appartamento in Germania (Ufficio federale di statistica, microcensimento 2022): 73 m² per 1 persona, 103 m² per 2, 114 m² per 3 e 129 m² per 4 o più persone."
+    annahmen: "La mia stima: preparazione compresa, passare l’aspirapolvere richiede circa 5 minuti più 0,2 minuti per m² (quindi circa 19 minuti per 70 m²), lavare i pavimenti circa 8 minuti più 0,25 minuti per m² (circa 26 minuti). I valori di partenza corrispondono a sondaggi in Germania: poco più della metà lava tutti i pavimenti una volta a settimana (57,5%, Appinio per Philips, 2022), e il 91% passa l’aspirapolvere al massimo un’ora a settimana (Appinio per MEDION, 2022). Per un robot che aspira soltanto, il lavaggio non viene contato. Per la cura del robot tolgo 5 minuti a settimana. I ricambi come spazzole, filtri, sacchetti e panni costano circa da 45 a 185\u00a0€ all’anno per un robot aspirapolvere e lavapavimenti con base, da 25 a 120\u00a0€ senza lavaggio, più da 15 a 25\u00a0€ di corrente. Prendo ogni volta il valore centrale, quindi circa 135\u00a0€ all’anno con lavaggio e 90\u00a0€ senza. Quello che risparmi in sacchetti e corrente con un aspirapolvere normale non lo tolgo. I numeri sotto il cursore della casa mostrano quanto è grande in media un appartamento in Germania (Ufficio federale di statistica, microcensimento 2022): 73 m² per 1 persona, 103 m² per 2, 114 m² per 3 e 129 m² per 4 o più persone."
   },
 
   airfryer: {
@@ -106,7 +107,7 @@ const RECHNER = {
     mit: "una spazzola elettrica per la pulizia",
     felder: [
       { id: "putzen", label: "Quante volte pulisci bagno, doccia o piastrelle?", min: 0, max: 7, step: 1, wert: 1, einheit: "× a settimana" },
-      { id: "dauer", label: "Quanto tempo ci metti adesso?", min: 10, max: 120, step: 5, wert: 40, einheit: "min" }
+      { id: "dauer", label: "Quanto tempo ci metti adesso?", min: 10, max: 120, step: 5, wert: 30, einheit: "min" }
     ],
     berechne(w) {
       return {
@@ -126,7 +127,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Nessun test ha ancora misurato quanto tempo fa risparmiare la spazzola. I tester scrivono che pulire è più facile e più veloce. Calcolo con prudenza un quarto di tempo in meno, perché diventa più veloce solo lo strofinare, non spruzzare, sciacquare e asciugare. Soldi non ne risparmi quasi: il detergente ti serve ancora, e invece delle spugne ogni tanto compri spazzole di ricambio."
+    annahmen: "Nessun test ha ancora misurato quanto tempo fa risparmiare la spazzola. I tester scrivono che pulire è più facile e più veloce, e a me con la spazzola pulire il bagno richiede la metà del tempo. Calcolo comunque con prudenza un quarto di tempo in meno, perché diventa più veloce solo lo strofinare, non spruzzare, sciacquare e asciugare. Per un bagno normale le guide alla pulizia stimano da 15 a 60 minuti a settimana (Badmöbel-1, haushaltundwohnen.de, Aqua Clean). Soldi non ne risparmi quasi: il detergente ti serve ancora, e invece delle spugne ogni tanto compri spazzole di ricambio."
   },
 
   deckel: {
@@ -194,7 +195,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "In Germania gli e-book costano in media circa il 20% in meno del libro stampato. I libri gratuiti fanno risparmiare l’intero prezzo. I libri della biblioteca (Onleihe) però non funzionano sul Kindle, solo su e-reader come PocketBook o Tolino. Per andare in libreria, ordinare o ritirare calcolo 15 minuti a libro. Un tascabile pesa circa 300 g ed è spesso circa 2,5 cm."
+    annahmen: "I 14\u00a0€ a libro sono una mia stima per un mix di tascabili e libri rilegati. La cosa migliore è impostare il tuo prezzo. In Germania gli e-book costano in media circa il 20% in meno del libro stampato. I libri gratuiti fanno risparmiare l’intero prezzo. I libri della biblioteca (Onleihe) però non funzionano sul Kindle, solo su e-reader come PocketBook o Tolino. Per andare in libreria, ordinare o ritirare calcolo 15 minuti a libro. Un tascabile pesa circa 300 g ed è spesso circa 2,5 cm."
   },
 
   waschtrockner: {

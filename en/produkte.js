@@ -168,6 +168,8 @@ const PRODUKTE = [
       { name: "smarthomeassistent.de: MOVA Z60 Ultra Roller Complete review (October 2026)", text: "grade 1.4" },
       { name: "Other hands-on tests", text: "including homeandsmart.de, nextpit.de, testsiegertv.com, vacuumwars.com, journaldugeek.com and cybershack.com.au" },
       { name: "netzwelt.de: robot vacuum cost check (February 2026)", text: "running costs per year" },
+      { name: "homeandsmart.de: what robot vacuums and mops really cost (October 2026) and trendlupe.de: robot vacuum running costs (October 2026)", text: "electricity about €15 to €25 a year, a worked example of around €134 a year for a robot with a base station and mop roller, for the calculator" },
+      { name: "Surveys by Appinio for Philips and for MEDION (Germany, 2022)", text: "57.5% mop all floors once a week, 91% vacuum for an hour a week at most, for the starting values in the calculator" },
       { name: "Federal Statistical Office of Germany (Destatis): living space by household size", url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Wohnen/Tabellen/tabelle-wo4-wohnflaeche.html", text: "Microcensus 2022, for the averages in the calculator (page in German)" },
       { name: "Manufacturer information", text: "marked “according to the manufacturer” on this page" }
     ],
@@ -1659,6 +1661,7 @@ const PRODUKTE = [
       { name: "Instruction manuals of the Tchibo and SEECODE scrubbers", text: "round brush for tub and tiles, corner brush for grout, flat brush for floor and windows, splashes yes, submerging no, take off the heads and rinse them, too much pressure slows it down, bristles and scouring pads can scratch glass, paint and stainless steel, test on a hidden spot first" },
       { name: "Bosch (press release on the UniversalBrush, March 2021), Galaxus (review, July 2021) and GIGA (Aldi scrubber)", text: "pads for burnt-on dirt in the oven and for the oven glass, microfibre pad for glass ceramic and stainless steel, heads for the sink and window frames, the oven door came clean without scratches, replacement brushes and pads cost extra" },
       { name: "Duravit (care instructions for acrylic) and hausjournal.net (October 2024)", text: "scouring agents and abrasive sponges scratch acrylic, microfibre or cotton cloths are better" },
+      { name: "Bathroom cleaning guides: Badmöbel-1 (September 2020), haushaltundwohnen.de (September 2026) and Aqua Clean", text: "for the weekly clean of a normal bathroom they estimate 15 to 20, 20 to 40 and 30 to 60 minutes, for the calculator" },
       { name: "Manufacturer information", text: "pole, heads, battery and charging according to Vicmayun, Kedoyoy and HOTO, battery times of 60 to 90 minutes also according to Tchibo, Silvercrest, Koohoro, Vikeri and YKYI" }
     ],
     rechner: "buerste",

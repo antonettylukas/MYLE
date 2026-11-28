@@ -28,7 +28,8 @@ const RECHNER = {
       const arbeitstage = (minuten * 52) / 60 / 8;
       return {
         minutenProWoche: minuten,
-        euroProMonat: -3.5,
+        // Ersatzteile und Strom: Mitte der Spannen aus der Frage zum Unterhalt, mit Wischen 135 €, nur Saugen 90 € im Jahr
+        euroProMonat: -(w.wischen > 0 ? 135 : 90) / 12,
         extra: `Cela fait environ ${Math.round(arbeitstage)} journées de travail complètes par an que vous avez pour autre chose.`,
         vorherTitel: "Nettoyer soi-même",
         // Ohne Wischen (Roboter, die nur saugen) fallen die Wisch-Punkte weg
@@ -53,7 +54,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Préparation comprise, passer l’aspirateur prend environ 5 minutes plus 0,2 minute par m² (soit environ 19 minutes pour 70 m²), laver le sol environ 8 minutes plus 0,25 minute par m² (environ 26 minutes). Pour un robot qui aspire seulement, le lavage n’est pas compté. Pour l’entretien du robot, je retire 5 minutes par semaine. Les pièces de rechange comme les brosses, filtres, sacs et serpillières coûtent environ 3,50\u00a0€ de plus par mois qu’avec un aspirateur classique. Les chiffres sous le curseur du logement montrent la surface moyenne d’un logement en Allemagne (Office fédéral de la statistique, microrecensement 2022)\u202f: 73 m² pour 1 personne, 103 m² pour 2, 114 m² pour 3 et 129 m² pour 4 personnes ou plus."
+    annahmen: "Mon estimation\u202f: préparation comprise, passer l’aspirateur prend environ 5 minutes plus 0,2 minute par m² (soit environ 19 minutes pour 70 m²), laver le sol environ 8 minutes plus 0,25 minute par m² (environ 26 minutes). Les valeurs de départ correspondent à des sondages en Allemagne\u202f: un peu plus de la moitié des gens lavent tous leurs sols une fois par semaine (57,5\u00a0%, Appinio pour Philips, 2022), et 91\u00a0% passent l’aspirateur une heure par semaine au plus (Appinio pour MEDION, 2022). Pour un robot qui aspire seulement, le lavage n’est pas compté. Pour l’entretien du robot, je retire 5 minutes par semaine. Les pièces de rechange comme les brosses, filtres, sacs et serpillières coûtent environ 45 à 185\u00a0€ par an pour un robot aspirateur laveur avec station, 25 à 120\u00a0€ sans lavage, plus 15 à 25\u00a0€ d’électricité. Je prends chaque fois le milieu, soit environ 135\u00a0€ par an avec lavage et 90\u00a0€ sans. Ce que vous économisez en sacs et en électricité avec un aspirateur classique, je ne le déduis pas. Les chiffres sous le curseur du logement montrent la surface moyenne d’un logement en Allemagne (Office fédéral de la statistique, microrecensement 2022)\u202f: 73 m² pour 1 personne, 103 m² pour 2, 114 m² pour 3 et 129 m² pour 4 personnes ou plus."
   },
 
   airfryer: {
@@ -107,7 +108,7 @@ const RECHNER = {
     mit: "une brosse de nettoyage électrique",
     felder: [
       { id: "putzen", label: "Combien de fois nettoyez-vous la salle de bain, la douche ou le carrelage\u202f?", min: 0, max: 7, step: 1, wert: 1, einheit: "× par semaine" },
-      { id: "dauer", label: "Combien de temps cela prend-il aujourd’hui\u202f?", min: 10, max: 120, step: 5, wert: 40, einheit: "min" }
+      { id: "dauer", label: "Combien de temps cela prend-il aujourd’hui\u202f?", min: 10, max: 120, step: 5, wert: 30, einheit: "min" }
     ],
     berechne(w) {
       return {
@@ -127,7 +128,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Aucun test n’a encore mesuré combien de temps la brosse fait gagner. Les testeurs écrivent que le nettoyage est plus facile et plus rapide. Je compte prudemment un quart de temps en moins, car seul le frottage va plus vite, pas la pulvérisation, le rinçage ni l’essuyage. Vous n’économisez presque pas d’argent\u202f: le produit reste nécessaire, et au lieu d’éponges vous achetez de temps en temps des brosses de rechange."
+    annahmen: "Aucun test n’a encore mesuré combien de temps la brosse fait gagner. Les testeurs écrivent que le nettoyage est plus facile et plus rapide, et chez moi, avec la brosse, le nettoyage de la salle de bain prend deux fois moins de temps. Je compte quand même prudemment un quart de temps en moins, car seul le frottage va plus vite, pas la pulvérisation, le rinçage ni l’essuyage. Pour une salle de bain normale, les guides de nettoyage estiment 15 à 60 minutes par semaine (Badmöbel-1, haushaltundwohnen.de, Aqua Clean). Vous n’économisez presque pas d’argent\u202f: le produit reste nécessaire, et au lieu d’éponges vous achetez de temps en temps des brosses de rechange."
   },
 
   deckel: {
@@ -195,7 +196,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "En Allemagne, les livres numériques sont en moyenne environ 20\u00a0% moins chers que le livre imprimé. Les livres gratuits font économiser le prix entier. Les livres de la bibliothèque (Onleihe) ne fonctionnent toutefois pas sur la Kindle, seulement sur des liseuses comme PocketBook ou Tolino. Pour aller au magasin, commander ou retirer le livre, je compte 15 minutes par livre. Un livre de poche pèse environ 300 g et fait environ 2,5 cm d’épaisseur."
+    annahmen: "Les 14\u00a0€ par livre sont mon estimation pour un mélange de livres de poche et de livres reliés. Le mieux est d’indiquer votre propre prix. En Allemagne, les livres numériques sont en moyenne environ 20\u00a0% moins chers que le livre imprimé. Les livres gratuits font économiser le prix entier. Les livres de la bibliothèque (Onleihe) ne fonctionnent toutefois pas sur la Kindle, seulement sur des liseuses comme PocketBook ou Tolino. Pour aller au magasin, commander ou retirer le livre, je compte 15 minutes par livre. Un livre de poche pèse environ 300 g et fait environ 2,5 cm d’épaisseur."
   },
 
   waschtrockner: {

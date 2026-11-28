@@ -27,7 +27,8 @@ const RECHNER = {
       const arbeitstage = (minuten * 52) / 60 / 8;
       return {
         minutenProWoche: minuten,
-        euroProMonat: -3.5,
+        // Ersatzteile und Strom: Mitte der Spannen aus der Frage zum Unterhalt, mit Wischen 135 €, nur Saugen 90 € im Jahr
+        euroProMonat: -(w.wischen > 0 ? 135 : 90) / 12,
         extra: `That's around ${Math.round(arbeitstage)} full working days a year that you have for something else.`,
         vorherTitel: "Cleaning yourself",
         // Ohne Wischen (Roboter, die nur saugen) fallen die Wisch-Punkte weg
@@ -52,7 +53,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Including preparation, vacuuming takes about 5 minutes plus 0.2 minutes per m² (so around 19 minutes for 70 m²), mopping about 8 minutes plus 0.25 minutes per m² (around 26 minutes). For a robot that only vacuums, mopping isn't counted. For looking after the robot I subtract 5 minutes a week. Spare parts like brushes, filters, bags and mop pads cost about €3.50 a month more than with a normal vacuum cleaner. The numbers under the slider for your home show the average size of a home in Germany (Federal Statistical Office, Microcensus 2022): 73 m² for 1 person, 103 m² for 2, 114 m² for 3 and 129 m² for 4 or more people."
+    annahmen: "My estimate: including preparation, vacuuming takes about 5 minutes plus 0.2 minutes per m² (so around 19 minutes for 70 m²), mopping about 8 minutes plus 0.25 minutes per m² (around 26 minutes). The starting values fit surveys in Germany: just over half of people mop all floors once a week (57.5%, Appinio for Philips, 2022), and 91% vacuum for an hour a week at most (Appinio for MEDION, 2022). For a robot that only vacuums, mopping isn't counted. For looking after the robot I subtract 5 minutes a week. Spare parts like brushes, filters, bags and mop pads cost about €45 to €185 a year for a robot vacuum and mop with a base station, €25 to €120 without mopping, plus €15 to €25 for electricity. I take the middle each time, so around €135 a year with mopping and €90 without. I don't subtract what you save on bags and electricity for a normal vacuum cleaner. The numbers under the slider for your home show the average size of a home in Germany (Federal Statistical Office, Microcensus 2022): 73 m² for 1 person, 103 m² for 2, 114 m² for 3 and 129 m² for 4 or more people."
   },
 
   airfryer: {
@@ -106,7 +107,7 @@ const RECHNER = {
     mit: "an electric cleaning brush",
     felder: [
       { id: "putzen", label: "How often do you clean the bathroom, shower or tiles?", min: 0, max: 7, step: 1, wert: 1, einheit: "× per week" },
-      { id: "dauer", label: "How long does that take now?", min: 10, max: 120, step: 5, wert: 40, einheit: "min" }
+      { id: "dauer", label: "How long does that take now?", min: 10, max: 120, step: 5, wert: 30, einheit: "min" }
     ],
     berechne(w) {
       return {
@@ -126,7 +127,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "No test has measured yet how much time the brush saves. Testers write that cleaning is easier and faster. I cautiously calculate with a quarter less time, because only the scrubbing gets faster, not the spraying, rinsing and wiping. You hardly save any money: you still need the cleaner, and instead of sponges you buy replacement brushes now and then."
+    annahmen: "No test has measured yet how much time the brush saves. Testers write that cleaning is easier and faster, and with the brush, cleaning my bathroom takes only half as long. Still, I cautiously calculate with a quarter less time, because only the scrubbing gets faster, not the spraying, rinsing and wiping. For a normal bathroom, cleaning guides estimate 15 to 60 minutes a week (Badmöbel-1, haushaltundwohnen.de, Aqua Clean). You hardly save any money: you still need the cleaner, and instead of sponges you buy replacement brushes now and then."
   },
 
   deckel: {
@@ -194,7 +195,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "In Germany, e-books are on average about 20% cheaper than the printed book. Free books save the full price. Library e-books (Onleihe) don't work on the Kindle, though, only on e-readers such as PocketBook or Tolino. For the trip to the shop, ordering or picking up, I calculate 15 minutes per book. A paperback weighs about 300 g and is about 2.5 cm thick."
+    annahmen: "The €14 per book is my estimate for a mix of paperbacks and hardcovers. Best set your own price. In Germany, e-books are on average about 20% cheaper than the printed book. Free books save the full price. Library e-books (Onleihe) don't work on the Kindle, though, only on e-readers such as PocketBook or Tolino. For the trip to the shop, ordering or picking up, I calculate 15 minutes per book. A paperback weighs about 300 g and is about 2.5 cm thick."
   },
 
   waschtrockner: {

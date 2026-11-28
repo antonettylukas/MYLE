@@ -559,7 +559,7 @@ const RATGEBER = [
         titel: "Ce que cela coûte",
         absaetze: [
           "À l’achat, un robot aspirateur laveur avec station coûte le plus souvent nettement plus qu’un bon aspirateur balai. Un robot qui aspire seulement est moins cher, mais vous devez alors continuer à passer la serpillière vous-même.",
-          "À l’usage, selon mon calculateur, brosses, filtres, sacs et patins coûtent pour le robot environ 3,50 € par mois de plus que pour un aspirateur normal. Avec l’aspirateur balai, vous n’achetez pas de sacs, mais après quelques années il vous faudra peut-être une nouvelle batterie."
+          "À l’usage, selon mon calculateur, brosses, filtres, sacs, patins et électricité coûtent environ 135 € par an pour un robot aspirateur laveur avec station, et environ 90 € pour un robot qui aspire seulement. Avec l’aspirateur balai, vous n’achetez pas de sacs, mais après quelques années il vous faudra peut-être une nouvelle batterie."
         ]
       }
     ],
@@ -583,7 +583,7 @@ const RATGEBER = [
       { f: "Qu’est-ce qui convient le mieux si j’ai des animaux ?", a: "Le plus pratique, c’est les deux : le robot aspire les poils au sol selon le programme, tous les jours si vous voulez, et pour le canapé vous prenez l’aspirateur balai. Ce qui compte pour un robot avec des animaux est dans mes conseils sur le robot aspirateur et les animaux." }
     ],
     quellen: [
-      { name: "Mon calculateur sur la page du robot aspirateur laveur", text: "le temps pour 70 m² avec deux passages d’aspirateur et un de serpillière par semaine et le coût des pièces de rechange, les hypothèses sont sous « Comment je calcule »" },
+      { name: "Mon calculateur sur la page du robot aspirateur laveur", text: "le temps pour 70 m² avec deux passages d’aspirateur et un de serpillière par semaine et le coût des pièces de rechange et de l’électricité, les hypothèses sont sous « Comment je calcule »" },
       { name: "Mon calculateur sur la page de l’aspirateur balai sans fil", text: "le temps par rapport à un aspirateur avec fil sur 70 m², deux passages et trois fois des miettes par semaine, les hypothèses sont sous « Comment je calcule »" },
       { name: "Stiftung Warentest : test des robots aspirateurs (juin 2026)", text: "même les meilleurs robots ne suivent pas un bon aspirateur en puissance et en filtration, points forts sur sol dur, environ 33 à 193 m² avec une charge, taille des stations" },
       { name: "Stiftung Warentest : test des robots aspirateurs laveurs (décembre 2025)", text: "la plupart ne convainquent pas sur tapis" },
