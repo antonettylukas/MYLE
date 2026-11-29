@@ -228,6 +228,8 @@ const PRODUKTE = [
       { name: "smarthomeassistent.de\u202f: nouveau test du Dreame X60 Pro Ultra Complete (novembre 2026)", text: "note 1,6 après une mise à jour du firmware" },
       { name: "Autres tests pratiques", text: "notamment homeandsmart.de, nextpit.de, testsiegertv.com, vacuumwars.com, journaldugeek.com et cybershack.com.au" },
       { name: "netzwelt.de\u202f: calcul des coûts des robots aspirateurs (février 2026)", text: "coûts d’entretien par an" },
+      { name: "homeandsmart.de\u202f: ce que coûtent vraiment les robots aspirateurs laveurs (octobre 2026) et trendlupe.de\u202f: coûts d’utilisation des robots aspirateurs (octobre 2026)", text: "électricité environ 15 à 25\u00a0€ par an, un exemple de calcul d’environ 134\u00a0€ par an pour un robot avec station et rouleau laveur, pour le calculateur" },
+      { name: "Sondages d’Appinio pour Philips et pour MEDION (Allemagne, 2022)", text: "57,5\u00a0% lavent tous leurs sols une fois par semaine, 91\u00a0% passent l’aspirateur une heure par semaine au plus, pour les valeurs de départ du calculateur" },
       { name: "Office fédéral allemand de la statistique (Destatis)\u202f: surface habitable selon la taille du ménage", url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Wohnen/Tabellen/tabelle-wo4-wohnflaeche.html", text: "microrecensement 2022, pour les moyennes du calculateur (page en allemand)" },
       { name: "Données des fabricants", text: "signalées sur cette page par «\u202fselon le fabricant\u202f»" }
     ],
@@ -1716,6 +1718,7 @@ const PRODUKTE = [
       { name: "Modes d’emploi des brosses Tchibo et SEECODE", text: "brosse ronde pour la baignoire et le carrelage, brosse d’angle pour les joints, brosse plate pour le sol et les fenêtres, éclaboussures oui, immersion non, retirer les embouts et les rincer, trop de pression la ralentit, les poils et les tampons à récurer peuvent rayer le verre, la peinture et l’inox, tester d’abord sur un endroit peu visible" },
       { name: "Bosch (communiqué sur l’UniversalBrush, mars 2021), Galaxus (test, juillet 2021) et GIGA (brosse d’Aldi)", text: "tampons pour les salissures incrustées du four et pour la vitre du four, tampon microfibre pour la vitrocéramique et l’inox, embouts pour l’évier et les cadres de fenêtre, la porte du four est devenue propre sans rayures, les brosses et tampons de rechange coûtent en plus" },
       { name: "Duravit (conseils d’entretien pour l’acrylique) et hausjournal.net (octobre 2024)", text: "les produits à récurer et les éponges abrasives rayent l’acrylique, mieux vaut des chiffons en microfibre ou en coton" },
+      { name: "Guides sur le nettoyage de la salle de bain\u202f: Badmöbel-1 (septembre 2020), haushaltundwohnen.de (septembre 2026) et Aqua Clean", text: "pour le nettoyage hebdomadaire d’une salle de bain normale, ils estiment 15 à 20, 20 à 40 et 30 à 60 minutes, pour le calculateur" },
       { name: "Données des fabricants", text: "manche, embouts, batterie et recharge selon Kedoyoy et HOTO, autonomies de 60 à 90 minutes aussi selon Tchibo, Silvercrest, Koohoro, Vikeri et YKYI" }
     ],
     rechner: "buerste",

@@ -43,7 +43,8 @@ const RECHNER = {
       const arbeitstage = (minuten * 52) / 60 / 8;
       return {
         minutenProWoche: minuten,
-        euroProMonat: -3.5,
+        // Ersatzteile und Strom: Mitte der Spannen aus der Frage zum Unterhalt, mit Wischen 135 €, nur Saugen 90 € im Jahr
+        euroProMonat: -(w.wischen > 0 ? 135 : 90) / 12,
         extra: `Das sind rund ${Math.round(arbeitstage)} volle Arbeitstage pro Jahr, die du für etwas anderes hast.`,
         vorherTitel: "Selbst putzen",
         // Ohne Wischen (Roboter, die nur saugen) fallen die Wisch-Punkte weg
@@ -68,7 +69,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Saugen dauert inklusive Vorbereitung etwa 5 Minuten plus 0,2 Minuten pro m² (bei 70 m² also rund 19 Minuten), Wischen etwa 8 Minuten plus 0,25 Minuten pro m² (rund 26 Minuten). Bei einem Roboter, der nur saugt, zählt das Wischen nicht mit. Für die Pflege des Roboters ziehe ich 5 Minuten pro Woche ab. Ersatzteile wie Bürsten, Filter, Beutel und Mopps kosten etwa 3,50 € im Monat mehr als beim normalen Staubsauger. Die Zahlen unter dem Regler für die Wohnung zeigen, wie groß eine Wohnung im Schnitt ist (Statistisches Bundesamt, Mikrozensus 2022): 73 m² bei 1 Person, 103 m² bei 2, 114 m² bei 3 und 129 m² bei 4 oder mehr Personen."
+    annahmen: "Ich schätze: Saugen dauert inklusive Vorbereitung etwa 5 Minuten plus 0,2 Minuten pro m² (bei 70 m² also rund 19 Minuten), Wischen etwa 8 Minuten plus 0,25 Minuten pro m² (rund 26 Minuten). Die Startwerte passen zu Umfragen: Gut die Hälfte wischt einmal pro Woche alle Böden nass (57,5 %, Appinio für Philips, 2022), und 91 % saugen höchstens eine Stunde pro Woche (Appinio für MEDION, 2022). Bei einem Roboter, der nur saugt, zählt das Wischen nicht mit. Für die Pflege des Roboters ziehe ich 5 Minuten pro Woche ab. Ersatzteile wie Bürsten, Filter, Beutel und Mopps kosten bei einem Saug- und Wischroboter mit Station etwa 45 bis 185 € im Jahr, ohne Wischen 25 bis 120 €, dazu kommen 15 bis 25 € Strom. Ich rechne jeweils mit der Mitte, also rund 135 € im Jahr mit Wischen und 90 € ohne. Was du beim normalen Staubsauger für Beutel und Strom sparst, ziehe ich nicht ab. Die Zahlen unter dem Regler für die Wohnung zeigen, wie groß eine Wohnung im Schnitt ist (Statistisches Bundesamt, Mikrozensus 2022): 73 m² bei 1 Person, 103 m² bei 2, 114 m² bei 3 und 129 m² bei 4 oder mehr Personen."
   },
 
   airfryer: {
@@ -124,7 +125,7 @@ const RECHNER = {
     frage: "Lohnt sich eine elektrische Reinigungsbürste?",
     felder: [
       { id: "putzen", label: "Wie oft putzt du Bad, Dusche oder Fliesen?", min: 0, max: 7, step: 1, wert: 1, einheit: "× pro Woche" },
-      { id: "dauer", label: "Wie lange dauert das bisher?", min: 10, max: 120, step: 5, wert: 40, einheit: "Min." }
+      { id: "dauer", label: "Wie lange dauert das bisher?", min: 10, max: 120, step: 5, wert: 30, einheit: "Min." }
     ],
     berechne(w) {
       return {
@@ -144,7 +145,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Wie viel Zeit die Bürste spart, hat noch kein Test gemessen. Tester schreiben, dass das Putzen leichter und schneller geht. Ich rechne vorsichtig mit einem Viertel weniger Zeit, weil nur das Schrubben schneller geht, nicht das Einsprühen, Abspülen und Wischen. Geld sparst du kaum: Den Reiniger brauchst du weiter, und statt Schwämmen kaufst du ab und zu Ersatzbürsten."
+    annahmen: "Wie viel Zeit die Bürste spart, hat noch kein Test gemessen. Tester schreiben, dass das Putzen leichter und schneller geht, und bei mir dauert das Badputzen mit der Bürste nur noch halb so lang. Ich rechne trotzdem vorsichtig mit einem Viertel weniger Zeit, weil nur das Schrubben schneller geht, nicht das Einsprühen, Abspülen und Wischen. Für ein normales Bad schätzen Ratgeber 15 bis 60 Minuten pro Woche (Badmöbel-1, haushaltundwohnen.de, Aqua Clean). Geld sparst du kaum: Den Reiniger brauchst du weiter, und statt Schwämmen kaufst du ab und zu Ersatzbürsten."
   },
 
   deckel: {
@@ -214,7 +215,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "E-Books sind in Deutschland im Schnitt etwa 20 % günstiger als das gedruckte Buch. Kostenlose Bücher sparen den vollen Preis. Bücher aus der Bücherei (Onleihe) gehen aber nicht auf dem Kindle, nur auf E-Readern wie PocketBook oder Tolino. Für den Weg in den Laden, das Bestellen oder Abholen rechne ich 15 Minuten pro Buch. Ein Taschenbuch wiegt etwa 300 g und ist etwa 2,5 cm dick."
+    annahmen: "Die 14 € pro Buch sind meine Schätzung für eine Mischung aus Taschenbüchern und gebundenen Büchern. Stell am besten deinen eigenen Preis ein. E-Books sind in Deutschland im Schnitt etwa 20 % günstiger als das gedruckte Buch. Kostenlose Bücher sparen den vollen Preis. Bücher aus der Bücherei (Onleihe) gehen aber nicht auf dem Kindle, nur auf E-Readern wie PocketBook oder Tolino. Für den Weg in den Laden, das Bestellen oder Abholen rechne ich 15 Minuten pro Buch. Ein Taschenbuch wiegt etwa 300 g und ist etwa 2,5 cm dick."
   },
 
   waschtrockner: {

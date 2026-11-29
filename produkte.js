@@ -336,6 +336,8 @@ const PRODUKTE = [
       { name: "smarthomeassistent.de: Test Roborock Q7 L5+ (Mai 2026)", text: "Note 3,8" },
       { name: "Weitere Praxistests", text: "unter anderem von homeandsmart.de, nextpit.de, testsiegertv.com, vacuumwars.com, journaldugeek.com und cybershack.com.au" },
       { name: "netzwelt.de: Saugroboter im Kosten-Check (Februar 2026)", text: "Unterhaltskosten pro Jahr" },
+      { name: "homeandsmart.de: Saug- und Wischroboter, was sie wirklich kosten (Oktober 2026), und trendlupe.de: Saugroboter-Folgekosten (Oktober 2026)", text: "Strom etwa 15 bis 25 € im Jahr, als Rechenbeispiel rund 134 € im Jahr für einen Roboter mit Station und Wischwalze, für den Rechner" },
+      { name: "Umfragen von Appinio für Philips und für MEDION (2022)", text: "57,5 % wischen einmal pro Woche alle Böden nass, 91 % saugen höchstens eine Stunde pro Woche, für die Startwerte im Rechner" },
       { name: "Statistisches Bundesamt: Wohnfläche nach Haushaltsgröße", url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Wohnen/Tabellen/tabelle-wo4-wohnflaeche.html", text: "Mikrozensus 2022, für die Durchschnittswerte im Rechner" },
       { name: "Herstellerangaben", text: "auf dieser Seite mit „laut Hersteller“ gekennzeichnet" }
     ],
@@ -1975,6 +1977,7 @@ const PRODUKTE = [
       { name: "Bedienungsanleitungen der Putzbürsten von Tchibo und SEECODE", text: "Rundbürste für Wanne und Fliesen, Eckbürste für Fugen, Flachbürste für Boden und Fenster, Spritzwasser ja, untertauchen nein, Aufsätze abnehmen und abspülen, bei zu viel Druck wird sie langsamer, Borsten und Scheuerpads können Glas, Lack und Edelstahl zerkratzen, erst an einer unauffälligen Stelle testen" },
       { name: "Bosch (Pressemitteilung zur UniversalBrush, März 2021), Galaxus (Test, Juli 2021) und GIGA (Putzbürste von Aldi)", text: "Pads für Eingebranntes im Backofen und fürs Ofenglas, Mikrofaserpad für Glaskeramik und Edelstahl, Aufsätze für Spüle und Fensterrahmen, die Ofentür wurde ohne Kratzer sauber, Ersatzbürsten und Pads kosten extra" },
       { name: "Duravit (Pflegehinweise für Acryl) und hausjournal.net (Oktober 2024)", text: "Scheuermittel und scheuernde Schwämme verkratzen Acryl, besser Mikrofaser- oder Baumwolltücher" },
+      { name: "Ratgeber zum Badputzen: Badmöbel-1 (September 2020), haushaltundwohnen.de (September 2026) und Aqua Clean", text: "für das wöchentliche Putzen eines normalen Bads schätzen sie 15 bis 20, 20 bis 40 und 30 bis 60 Minuten, für den Rechner" },
       { name: "Herstellerangaben", text: "Stiel, Aufsätze, Akku und Laden laut Kedoyoy und HOTO, Akkulaufzeiten von 60 bis 90 Minuten auch laut Tchibo, Silvercrest, Koohoro, Vikeri und YKYI" }
     ],
     rechner: "buerste",

@@ -639,7 +639,7 @@ const RATGEBER = [
         titel: "Was es kostet",
         absaetze: [
           "In der Anschaffung kostet ein Saug- und Wischroboter mit Station meist deutlich mehr als ein guter Akku-Staubsauger. Ein Roboter, der nur saugt, ist günstiger, wischen musst du dann aber weiter selbst.",
-          "Im Unterhalt kosten Bürsten, Filter, Beutel und Mopps beim Roboter laut meinem Rechner etwa 3,50 € im Monat mehr als bei einem normalen Staubsauger. Beim Akku-Staubsauger kaufst du keine Beutel, dafür brauchst du nach einigen Jahren vielleicht einen neuen Akku."
+          "Im Unterhalt kosten Bürsten, Filter, Beutel, Mopps und Strom bei einem Saug- und Wischroboter mit Station laut meinem Rechner rund 135 € im Jahr, bei einem Roboter, der nur saugt, rund 90 €. Beim Akku-Staubsauger kaufst du keine Beutel, dafür brauchst du nach einigen Jahren vielleicht einen neuen Akku."
         ]
       }
     ],
@@ -663,7 +663,7 @@ const RATGEBER = [
       { f: "Was passt besser, wenn ich Haustiere habe?", a: "Am bequemsten ist beides: Der Roboter saugt die Haare nach Zeitplan vom Boden, auf Wunsch jeden Tag, und fürs Sofa nimmst du den Akku-Staubsauger. Worauf es beim Roboter mit Tier ankommt, steht in meinem Ratgeber zum Saugroboter mit Haustieren." }
     ],
     quellen: [
-      { name: "Mein Rechner auf der Seite zum Saug- und Wischroboter", text: "die Zeit für 70 m² bei zweimal Saugen und einmal Wischen pro Woche und die Kosten für Ersatzteile, die Annahmen stehen dort unter „So rechne ich“" },
+      { name: "Mein Rechner auf der Seite zum Saug- und Wischroboter", text: "die Zeit für 70 m² bei zweimal Saugen und einmal Wischen pro Woche und die Kosten für Ersatzteile und Strom, die Annahmen stehen dort unter „So rechne ich“" },
       { name: "Mein Rechner auf der Seite zum Akku-Staubsauger", text: "die Zeit gegenüber einem Sauger mit Kabel bei 70 m², zweimal Saugen und dreimal Krümeln pro Woche, die Annahmen stehen dort unter „So rechne ich“" },
       { name: "Stiftung Warentest: Saugroboter im Test (Juni 2026)", text: "selbst die besten Roboter halten bei Leistung und Filterwirkung nicht mit einem guten Staubsauger mit, Stärken auf Hartboden, mit einer Akkuladung etwa 33 bis 193 m², Größe der Stationen" },
       { name: "Stiftung Warentest: Saug-Wisch-Roboter im Test (Dezember 2025)", text: "auf Teppich überzeugen die meisten nicht" },

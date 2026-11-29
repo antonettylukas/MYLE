@@ -559,7 +559,7 @@ const RATGEBER = [
         titel: "Quanto costa",
         absaetze: [
           "All’acquisto un robot aspirapolvere lavapavimenti con base costa di solito molto più di un buon aspirapolvere senza fili. Un robot che aspira soltanto costa meno, ma poi i pavimenti li devi ancora lavare tu.",
-          "Nei costi di gestione, secondo il mio calcolatore spazzole, filtri, sacchetti e panni del robot costano circa 3,50 € al mese in più rispetto a un normale aspirapolvere. Con l’aspirapolvere senza fili non compri sacchetti, ma dopo qualche anno ti servirà forse una batteria nuova."
+          "Nei costi di gestione, secondo il mio calcolatore spazzole, filtri, sacchetti, panni e corrente costano circa 135 € all’anno per un robot aspirapolvere e lavapavimenti con base, e circa 90 € per un robot che aspira soltanto. Con l’aspirapolvere senza fili non compri sacchetti, ma dopo qualche anno ti servirà forse una batteria nuova."
         ]
       }
     ],
@@ -583,7 +583,7 @@ const RATGEBER = [
       { f: "Cosa è meglio se ho animali?", a: "La cosa più comoda è averli entrambi: il robot aspira i peli dal pavimento secondo la programmazione, anche ogni giorno se vuoi, e per il divano prendi l’aspirapolvere senza fili. Cosa conta in un robot con animali lo trovi nella mia guida sul robot aspirapolvere con animali." }
     ],
     quellen: [
-      { name: "Il mio calcolatore nella pagina sul robot aspirapolvere lavapavimenti", text: "il tempo per 70 m² con due passate di aspirapolvere e un lavaggio a settimana e il costo dei ricambi, le ipotesi sono lì sotto „Come calcolo“" },
+      { name: "Il mio calcolatore nella pagina sul robot aspirapolvere lavapavimenti", text: "il tempo per 70 m² con due passate di aspirapolvere e un lavaggio a settimana e il costo dei ricambi e della corrente, le ipotesi sono lì sotto „Come calcolo“" },
       { name: "Il mio calcolatore nella pagina sull’aspirapolvere senza fili", text: "il tempo rispetto a un aspirapolvere con cavo su 70 m², due passate e tre volte briciole a settimana, le ipotesi sono lì sotto „Come calcolo“" },
       { name: "Stiftung Warentest: test dei robot aspirapolvere (giugno 2026)", text: "anche i robot migliori non tengono il passo di un buon aspirapolvere in potenza e filtrazione, punti forti sui pavimenti duri, circa 33–193 m² con una carica, dimensioni delle basi" },
       { name: "Stiftung Warentest: test dei robot aspirapolvere lavapavimenti (dicembre 2025)", text: "sui tappeti la maggior parte non convince" },

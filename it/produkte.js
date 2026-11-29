@@ -221,6 +221,8 @@ const PRODUKTE = [
       { name: "smarthomeassistent.de: nuovo test del Dreame X60 Pro Ultra Complete (novembre 2026)", text: "voto 1,6 dopo un aggiornamento del firmware" },
       { name: "Altri test pratici", text: "tra cui homeandsmart.de, nextpit.de, notebookcheck.com, inside-digital.de, testsiegertv.com, vacuumwars.com, journaldugeek.com e cybershack.com.au" },
       { name: "netzwelt.de: calcolo dei costi dei robot aspirapolvere (febbraio 2026)", text: "costi di mantenimento all’anno" },
+      { name: "homeandsmart.de: quanto costano davvero i robot aspirapolvere e lavapavimenti (ottobre 2026) e trendlupe.de: costi di gestione dei robot aspirapolvere (ottobre 2026)", text: "corrente circa da 15 a 25 € all’anno, un esempio di calcolo di circa 134 € all’anno per un robot con base e rullo lavante, per il calcolatore" },
+      { name: "Sondaggi di Appinio per Philips e per MEDION (Germania, 2022)", text: "il 57,5% lava tutti i pavimenti una volta a settimana, il 91% passa l’aspirapolvere al massimo un’ora a settimana, per i valori di partenza del calcolatore" },
       { name: "Ufficio federale di statistica tedesco (Destatis): superficie abitativa per numero di componenti della famiglia", url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Wohnen/Tabellen/tabelle-wo4-wohnflaeche.html", text: "microcensimento 2022, per le medie del calcolatore (pagina in tedesco)" },
       { name: "Dati dei produttori", text: "indicati in questa pagina con “secondo il produttore”" }
     ],
@@ -1743,6 +1745,7 @@ const PRODUKTE = [
       { name: "Istruzioni per l’uso delle spazzole di Tchibo e SEECODE", text: "spazzola rotonda per vasca e piastrelle, spazzola angolare per le fughe, spazzola piatta per pavimento e finestre, spruzzi sì, immersione no, togliere le testine e sciacquarle, troppa pressione la rallenta, setole e tamponi abrasivi possono graffiare vetro, vernice e acciaio inox, provare prima in un punto poco visibile" },
       { name: "Bosch (comunicato sulla UniversalBrush, marzo 2021), Galaxus (test, luglio 2021) e GIGA (spazzola di Aldi)", text: "tamponi per lo sporco incrostato nel forno e per il vetro del forno, tampone in microfibra per vetroceramica e acciaio inox, testine per lavello e telai delle finestre, lo sportello del forno è tornato pulito senza graffi, spazzole e tamponi di ricambio costano a parte" },
       { name: "Duravit (consigli di pulizia per l’acrilico) e hausjournal.net (ottobre 2024)", text: "i prodotti abrasivi e le spugne abrasive graffiano l’acrilico, meglio panni in microfibra o cotone" },
+      { name: "Guide alla pulizia del bagno: Badmöbel-1 (settembre 2020), haushaltundwohnen.de (settembre 2026) e Aqua Clean", text: "per la pulizia settimanale di un bagno normale stimano da 15 a 20, da 20 a 40 e da 30 a 60 minuti, per il calcolatore" },
       { name: "Dati dei produttori", text: "manico, testine, batteria e ricarica secondo Kedoyoy e HOTO, autonomie da 60 a 90 minuti anche secondo Tchibo, Silvercrest, Koohoro, Vikeri e YKYI" }
     ],
     rechner: "buerste",
