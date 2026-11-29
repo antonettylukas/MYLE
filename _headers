@@ -8,3 +8,9 @@
   Cache-Control: public, max-age=31536000, immutable
 /schriften/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Die technische Zweitadresse von Cloudflare (myle-life.pages.dev) zeigt dieselbe Seite wie myle.life. Suchmaschinen sollen nur
+# myle.life aufnehmen, darum bekommt die Zweitadresse „noindex“. Die Regel gilt nur für diese Adresse, nicht für myle.life.
+# Nach dem Hochladen prüfen: curl -sI https://myle.life/ darf KEIN x-robots-tag zeigen, curl -sI https://myle-life.pages.dev/ muss es zeigen.
+https://myle-life.pages.dev/*
+  X-Robots-Tag: noindex
