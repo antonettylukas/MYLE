@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<!-- „Mich nicht zählen“: myle.life/?nicht-zaehlen merkt sich in diesem Browser, dass er nicht in die Besucherstatistik soll
+     (für Lukas' eigene Geräte, klappt auch mit VPN). Dann blockt eine Sicherheitsregel das Statistik-Skript von Cloudflare.
+     myle.life/?wieder-zaehlen nimmt das zurück. Browser, die von Programmen gesteuert werden (Prüf-Browser der Agenten), zählen nie,
+     ebenso Linux-Computer mit Zeitzone ausserhalb Europas (so sehen die Cloud-Browser der Agenten aus). -->
+<script>(function(){var n=navigator,b=!!n.webdriver||/Headless/i.test(n.userAgent)||/Linux x86_64/.test(n.platform)&&!/Android/.test(n.userAgent)&&!/^Europe\//.test((Intl.DateTimeFormat().resolvedOptions().timeZone)||""),q=location.search,k="myle-nicht-zaehlen";try{if(/[?&]nicht-zaehlen(=|&|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]wieder-zaehlen(=|&|$)/.test(q))localStorage.removeItem(k);b=b||!!localStorage.getItem(k)}catch(e){}if(b){var m=document.createElement("meta");m.httpEquiv="Content-Security-Policy";m.content="script-src 'self' 'unsafe-inline'";document.head.appendChild(m)}})();</script>
+<!-- Hell oder dunkel: Hat man den Schalter oben rechts benutzt, gilt die gemerkte Wahl (localStorage „myle-design“),
+     sonst folgt die Seite dem Browser. Steht so weit oben, damit die Seite gleich in der richtigen Farbe erscheint. -->
+<script>try{var d=localStorage.getItem("myle-design");if(d==="hell"||d==="dunkel")document.documentElement.setAttribute("data-theme",d==="dunkel"?"dark":"light")}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conviene? Tutti i calcolatori per la casa · MYLE</title>
+<!-- Die Seite hat ein eigenes helles und dunkles Design. Die zwei Zeilen sagen Browsern und Dunkel-Erweiterungen
+     (zum Beispiel Dark Reader oder dem Nachtmodus von Brave), dass sie die Farben nicht selbst umrechnen sollen. -->
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#b5d9c9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1614" media="(prefers-color-scheme: dark)">
+<meta name="darkreader-lock">
+<meta name="description" content="Tutti i calcolatori: robot aspirapolvere, friggitrice ad aria, kit fotovoltaico da balcone e altro. Imposta i tuoi valori e vedi quanto risparmi.">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="Conviene? Tutti i calcolatori per la casa">
+<meta property="og:description" content="Tutti i calcolatori: robot aspirapolvere, friggitrice ad aria, kit fotovoltaico da balcone e altro. Imposta i tuoi valori e vedi quanto risparmi.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://myle.life/it/rechner">
+<meta property="og:site_name" content="MYLE">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://myle.life/bilder/vorschau/index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://myle.life/it/rechner">
+<link rel="alternate" hreflang="de" href="https://myle.life/rechner">
+<link rel="alternate" hreflang="en" href="https://myle.life/en/rechner">
+<link rel="alternate" hreflang="fr" href="https://myle.life/fr/rechner">
+<link rel="alternate" hreflang="it" href="https://myle.life/it/rechner">
+<link rel="alternate" hreflang="x-default" href="https://myle.life/rechner">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../schriften/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../schriften/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=20261129a">
+
+<!--vr:548805bd7a5e6f8d--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://myle.life/it/rechner#seite","url":"https://myle.life/it/rechner","name":"Conviene? Tutti i calcolatori per la casa","description":"Tutti i calcolatori: robot aspirapolvere, friggitrice ad aria, kit fotovoltaico da balcone e altro. Imposta i tuoi valori e vedi quanto risparmi.","inLanguage":"it","isPartOf":{"@type":"WebSite","@id":"https://myle.life/it/#website","url":"https://myle.life/it/","name":"MYLE"},"breadcrumb":{"@id":"https://myle.life/it/rechner#brotkrumen"},"author":{"@type":"Person","@id":"https://myle.life/#lukas","name":"Lukas","url":"https://myle.life/it/#ueber-mich"}},{"@type":"BreadcrumbList","@id":"https://myle.life/it/rechner#brotkrumen","itemListElement":[{"@type":"ListItem","position":1,"name":"Tutti gli apparecchi","item":"https://myle.life/it/"},{"@type":"ListItem","position":2,"name":"Conviene? Fai i conti","item":"https://myle.life/it/rechner"}]},{"@type":"FAQPage","@id":"https://myle.life/it/rechner#fragen","url":"https://myle.life/it/rechner","inLanguage":"it","mainEntity":[{"@type":"Question","name":"Come funzionano i calcolatori?","acceptedAnswer":{"@type":"Answer","text":"Ogni calcolatore confronta quanto tempo e denaro ti costa oggi un lavoro con l’impegno quando lo fa l’apparecchio. Per alcuni apparecchi conta anche i costi correnti come la corrente. Con che cosa calcolo è scritto sotto ogni calcolatore."}},{"@type":"Question","name":"Per quale famiglia valgono i valori iniziali?","acceptedAnswer":{"@type":"Answer","text":"I valori iniziali sono valori tipici. Sotto alcuni cursori ci sono piccoli numeri: la media per famiglie di 1, 2, 3 e 4 o più persone. Toccane uno per usare quel valore."}},{"@type":"Question","name":"Quando un apparecchio si è ripagato?","acceptedAnswer":{"@type":"Answer","text":"Il calcolatore divide il prezzo d’acquisto per quello che risparmi al mese. Il tempo risparmiato conta solo se imposti quanto vale per te un’ora di tempo libero. Con 0 € conta solo il denaro vero."}}]}]}</script><!--/vr-->
+</head>
+<!-- Diese Seite füllt sich aus rechner-seite.js (Texte), produkte.js und rechner.js (Rechner). -->
+<body data-seite="rechner-liste">
+<div id="kopf"><!--vr--><header class="top"><div class="wrap">
+<a class="logo" href="./"><span class="logo-name">MYLE</span><span class="logo-spruch"><b>m</b>ake <b>y</b>our <b>l</b>ife <b>e</b>asier</span></a>
+<nav aria-label="Menu principale"><a href="./#helfer">Tutti gli apparecchi</a><a href="ratgeber">Guide</a><a href="./#ueber-mich">Chi sono</a><a href="#newsletter">Newsletter</a><button type="button" class="design-schalter" role="switch" aria-checked="false" aria-label="Modalità scura">
+<span class="ds-spur ds-hell"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-spur ds-dunkel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span>
+<span class="ds-knopf"><span class="ds-sonne"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-mond"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span></span></button><div class="sprache">
+<button type="button" class="sprache-knopf" aria-expanded="false" aria-controls="sprache-liste" aria-label="IT, Lingua: Italiano"><span class="flagge flagge-it" aria-hidden="true"></span><span class="sprache-code">IT</span><svg class="sprache-pfeil" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"></path></svg></button>
+<ul class="sprache-liste" id="sprache-liste" hidden="">
+<li><a href="/rechner" lang="de" hreflang="de"><span class="flagge flagge-de" aria-hidden="true"></span><span>Deutsch</span></a></li>
+<li><a href="/en/rechner" lang="en" hreflang="en"><span class="flagge flagge-en" aria-hidden="true"></span><span>English</span></a></li>
+<li><a href="/fr/rechner" lang="fr" hreflang="fr"><span class="flagge flagge-fr" aria-hidden="true"></span><span>Français</span></a></li>
+<li><a href="/it/rechner" lang="it" hreflang="it" aria-current="true"><span class="flagge flagge-it" aria-hidden="true"></span><span>Italiano</span></a></li>
+</ul>
+</div></nav>
+</div></header><!--/vr--></div>
+
+<main id="rechnerseite">
+  <noscript><section class="wrap leer"><p><strong>Conviene? Fai i conti</strong></p><p>Questa pagina ha bisogno di JavaScript. Attivalo nel tuo browser.</p></section></noscript>
+
+<!--vr--><nav class="wrap brotkrumen" aria-label="Percorso"><a href="./#helfer">Tutti gli apparecchi</a><span aria-hidden="true">/</span><span>Calcolatori</span></nav>
+<section class="wrap intro geschenk-intro">
+<span class="eyebrow">Calcolatori</span>
+<h1>Conviene? Fai i conti</h1>
+<p>Se un apparecchio conviene dipende da come vivi. Per questo quasi ogni consiglio su MYLE ha il suo calcolatore.</p><p>Qui trovi tutti i 14 calcolatori in un colpo d’occhio. I numeri sulle schede sono calcolati con i valori iniziali. Nel calcolatore imposti come vivi. Poi vedi quanto tempo e denaro risparmi all’anno e dopo quanti mesi l’acquisto si è ripagato.</p>
+<ul class="geschenk-sprung"><li><a class="chip" href="#gruppe-zeit">Risparmia tempo</a></li><li><a class="chip" href="#gruppe-geld">Risparmia denaro</a></li><li><a class="chip" href="#gruppe-muehe">Risparmia fatica</a></li><li><a class="chip" href="haushalts-check">Check di casa: che cosa fa per me?</a></li></ul>
+</section>
+<section class="wrap p-block geschenk-gruppe" id="gruppe-zeit" aria-labelledby="gruppe-zeit-titel">
+<h2 class="p-titel" id="gruppe-zeit-titel">Questi apparecchi fanno risparmiare soprattutto tempo</h2>
+<p class="p-intro">Ordinati per le ore che si sommano in un anno.</p>
+<div class="karten rechner-karten">
+<a class="karte geschenk" href="mini-geschirrspueler#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/mini-geschirrspueler-400.webp" srcset="/bilder/kacheln/mini-geschirrspueler-400.webp 400w, /bilder/kacheln/mini-geschirrspueler-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 90 h all’anno</span>
+<span class="karte-name">Conviene una lavastoviglie da tavolo?</span>
+<span class="karte-zeile">Lava i piatti per te, anche senza spazio per una lavastoviglie grande.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="airfryer#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/airfryer-400.webp" srcset="/bilder/kacheln/airfryer-400.webp 400w, /bilder/kacheln/airfryer-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 50 h all’anno</span>
+<span class="karte-name">Conviene una friggitrice ad aria?</span>
+<span class="karte-zeile">Via sul divano, e dopo quasi niente da lavare.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="saugroboter#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/saugroboter-400.webp" srcset="/bilder/kacheln/saugroboter-400.webp 400w, /bilder/kacheln/saugroboter-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 50 h all’anno</span>
+<span class="karte-name">Conviene un robot aspirapolvere lavapavimenti?</span>
+<span class="karte-zeile">Pulisce mentre sei al lavoro.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="kuechenmaschine-kochfunktion#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kuechenmaschine-kochfunktion-400.webp" srcset="/bilder/kacheln/kuechenmaschine-kochfunktion-400.webp 400w, /bilder/kacheln/kuechenmaschine-kochfunktion-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 35 h all’anno</span>
+<span class="karte-name">Conviene un robot da cucina con cottura?</span>
+<span class="karte-zeile">Mescola e cuoce per te. Tu fai altro.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="reiskocher#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/reiskocher-400.webp" srcset="/bilder/kacheln/reiskocher-400.webp 400w, /bilder/kacheln/reiskocher-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 17 h all’anno</span>
+<span class="karte-name">Conviene un cuociriso?</span>
+<span class="karte-zeile">Premi il tasto, al resto pensa lui.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="akkusauger#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/akkusauger-400.webp" srcset="/bilder/kacheln/akkusauger-400.webp 400w, /bilder/kacheln/akkusauger-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 15 h all’anno</span>
+<span class="karte-name">Conviene un aspirapolvere senza fili?</span>
+<span class="karte-zeile">Staccalo dal muro, aspira, riappendilo.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="reinigungsbuerste#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/reinigungsbuerste-400.webp" srcset="/bilder/kacheln/reinigungsbuerste-400.webp 400w, /bilder/kacheln/reinigungsbuerste-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 9 h all’anno</span>
+<span class="karte-name">Conviene una spazzola elettrica per la pulizia?</span>
+<span class="karte-zeile">Strofina lei per te. Tu stai in piedi.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="kuechenmaschine#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kuechenmaschine-400.webp" srcset="/bilder/kacheln/kuechenmaschine-400.webp 400w, /bilder/kacheln/kuechenmaschine-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 8 h all’anno</span>
+<span class="karte-name">Conviene un’impastatrice planetaria?</span>
+<span class="karte-zeile">Impasta e mescola per te. Hai le mani libere.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a></div>
+</section>
+<section class="wrap p-block geschenk-gruppe" id="gruppe-geld" aria-labelledby="gruppe-geld-titel">
+<h2 class="p-titel" id="gruppe-geld-titel">Questi apparecchi fanno risparmiare soprattutto denaro</h2>
+<p class="p-intro">Ordinati per gli euro che si sommano in un anno.</p>
+<div class="karten rechner-karten">
+<a class="karte geschenk" href="kaffeevollautomat#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kaffeevollautomat-400.webp" srcset="/bilder/kacheln/kaffeevollautomat-400.webp 400w, /bilder/kacheln/kaffeevollautomat-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 125 € all’anno</span>
+<span class="karte-name">Conviene una macchina da caffè automatica?</span>
+<span class="karte-zeile">Caffè macinato al momento e cappuccino premendo un tasto, senza nessuna capsula.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="sparduschkopf#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/sparduschkopf-400.webp" srcset="/bilder/kacheln/sparduschkopf-400.webp 400w, /bilder/kacheln/sparduschkopf-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 90 € all’anno</span>
+<span class="karte-name">Conviene un soffione doccia a risparmio?</span>
+<span class="karte-zeile">Meno acqua calda a ogni doccia, doccia lunga uguale.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="thermostate#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/thermostate-400.webp" srcset="/bilder/kacheln/thermostate-400.webp 400w, /bilder/kacheln/thermostate-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 90 € all’anno</span>
+<span class="karte-name">Convengono le valvole termostatiche smart?</span>
+<span class="karte-zeile">Al caldo quando torni. Abbassato quando sei fuori.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="kindle#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kindle-400.webp" srcset="/bilder/kacheln/kindle-400.webp 400w, /bilder/kacheln/kindle-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">fa risparmiare circa 55 € all’anno</span>
+<span class="karte-name">Conviene un e-reader?</span>
+<span class="karte-zeile">Migliaia di libri in una mano, ognuno in pochi secondi.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a></div>
+</section>
+<section class="wrap p-block geschenk-gruppe" id="gruppe-muehe" aria-labelledby="gruppe-muehe-titel">
+<h2 class="p-titel" id="gruppe-muehe-titel">Questi apparecchi fanno risparmiare soprattutto fatica</h2>
+<p class="p-intro">In ore ed euro rendono poco. In compenso ti tolgono un lavoro.</p>
+<div class="karten rechner-karten">
+<a class="karte geschenk" href="wassersprudler#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/wassersprudler-400.webp" srcset="/bilder/kacheln/wassersprudler-400.webp 400w, /bilder/kacheln/wassersprudler-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">risparmia fatica</span>
+<span class="karte-name">Conviene un gasatore d’acqua?</span>
+<span class="karte-zeile">Acqua frizzante dal rubinetto. Mai più casse da portare.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="stretchdeckel#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/stretchdeckel-400.webp" srcset="/bilder/kacheln/stretchdeckel-400.webp 400w, /bilder/kacheln/stretchdeckel-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">risparmia fatica</span>
+<span class="karte-name">Convengono i coperchi elastici?</span>
+<span class="karte-zeile">Lo tiri sopra, è chiuso. Mai più pellicola che si appiccica.</span>
+<span class="karte-fuss"><span class="mehr">Fai i conti</span></span>
+</div>
+</a></div>
+</section>
+<p class="wrap geschenk-hinweis">Le ore e gli euro sono stime con i valori iniziali dei calcolatori. Con che cosa calcolo è scritto sotto ogni calcolatore.</p>
+<section class="wrap p-block" id="fragen" aria-labelledby="fragen-titel">
+<h2 class="p-titel" id="fragen-titel">Domande e risposte</h2>
+<div class="faq"><details class="frage"><summary>Come funzionano i calcolatori?</summary><p>Ogni calcolatore confronta quanto tempo e denaro ti costa oggi un lavoro con l’impegno quando lo fa l’apparecchio. Per alcuni apparecchi conta anche i costi correnti come la corrente. Con che cosa calcolo è scritto sotto ogni calcolatore.</p></details><details class="frage"><summary>Per quale famiglia valgono i valori iniziali?</summary><p>I valori iniziali sono valori tipici. Sotto alcuni cursori ci sono piccoli numeri: la media per famiglie di 1, 2, 3 e 4 o più persone. Toccane uno per usare quel valore.</p></details><details class="frage"><summary>Quando un apparecchio si è ripagato?</summary><p>Il calcolatore divide il prezzo d’acquisto per quello che risparmi al mese. Il tempo risparmiato conta solo se imposti quanto vale per te un’ora di tempo libero. Con 0 € conta solo il denaro vero.</p></details></div>
+</section>
+<section class="wrap p-block" id="newsletter"><div data-newsletter=""></div></section><!--/vr-->
+</main>
+
+<div id="fuss"><!--vr--><footer>
+<div class="wrap"><p class="notice">* Link pubblicitario: se compri tramite questo link, ricevo una piccola commissione. Per te il prezzo resta lo stesso. In qualità di Affiliato Amazon, io ricevo un guadagno dagli acquisti idonei. Tutti i risparmi sono stime.</p></div>
+<div class="wrap fuss-zeile">
+<span>© 2026 MYLE</span>
+<nav aria-label="Informazioni legali"><a href="./">Home</a><a href="geschenke">Idee regalo</a><a href="ratgeber">Guide</a><a href="rechner">Tutti i calcolatori</a><a href="haushalts-check">Check di casa</a><a href="impressum">Note legali</a><a href="datenschutz">Privacy</a></nav>
+</div>
+</footer><!--/vr--></div>
+
+<script src="einstellungen.js?v=20261129a" defer></script>
+<script src="produkte.js?v=20261129a" defer></script>
+<script src="rechner.js?v=20261129a" defer></script>
+<script src="ui-texte.js?v=20261129a" defer></script>
+<script src="rechner-seite.js?v=20261129a" defer></script>
+<script src="../app.js?v=20261129a" defer></script>
+</body>
+</html>

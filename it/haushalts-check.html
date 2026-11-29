@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<!-- „Mich nicht zählen“: myle.life/?nicht-zaehlen merkt sich in diesem Browser, dass er nicht in die Besucherstatistik soll
+     (für Lukas' eigene Geräte, klappt auch mit VPN). Dann blockt eine Sicherheitsregel das Statistik-Skript von Cloudflare.
+     myle.life/?wieder-zaehlen nimmt das zurück. Browser, die von Programmen gesteuert werden (Prüf-Browser der Agenten), zählen nie,
+     ebenso Linux-Computer mit Zeitzone ausserhalb Europas (so sehen die Cloud-Browser der Agenten aus). -->
+<script>(function(){var n=navigator,b=!!n.webdriver||/Headless/i.test(n.userAgent)||/Linux x86_64/.test(n.platform)&&!/Android/.test(n.userAgent)&&!/^Europe\//.test((Intl.DateTimeFormat().resolvedOptions().timeZone)||""),q=location.search,k="myle-nicht-zaehlen";try{if(/[?&]nicht-zaehlen(=|&|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]wieder-zaehlen(=|&|$)/.test(q))localStorage.removeItem(k);b=b||!!localStorage.getItem(k)}catch(e){}if(b){var m=document.createElement("meta");m.httpEquiv="Content-Security-Policy";m.content="script-src 'self' 'unsafe-inline'";document.head.appendChild(m)}})();</script>
+<!-- Hell oder dunkel: Hat man den Schalter oben rechts benutzt, gilt die gemerkte Wahl (localStorage „myle-design“),
+     sonst folgt die Seite dem Browser. Steht so weit oben, damit die Seite gleich in der richtigen Farbe erscheint. -->
+<script>try{var d=localStorage.getItem("myle-design");if(d==="hell"||d==="dunkel")document.documentElement.setAttribute("data-theme",d==="dunkel"?"dark":"light")}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Check di casa: quali apparecchi ti convengono? · MYLE</title>
+<!-- Die Seite hat ein eigenes helles und dunkles Design. Die zwei Zeilen sagen Browsern und Dunkel-Erweiterungen
+     (zum Beispiel Dark Reader oder dem Nachtmodus von Brave), dass sie die Farben nicht selbst umrechnen sollen. -->
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#b5d9c9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1614" media="(prefers-color-scheme: dark)">
+<meta name="darkreader-lock">
+<meta name="description" content="Cinque domande brevi, un minuto: il check di casa mostra quali apparecchi fanno per te e quanto tempo e denaro ti fanno risparmiare all’anno.">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="Check di casa: quali apparecchi ti convengono?">
+<meta property="og:description" content="Cinque domande brevi, un minuto: il check di casa mostra quali apparecchi fanno per te e quanto tempo e denaro ti fanno risparmiare all’anno.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://myle.life/it/haushalts-check">
+<meta property="og:site_name" content="MYLE">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://myle.life/bilder/vorschau/index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://myle.life/it/haushalts-check">
+<link rel="alternate" hreflang="de" href="https://myle.life/haushalts-check">
+<link rel="alternate" hreflang="en" href="https://myle.life/en/haushalts-check">
+<link rel="alternate" hreflang="fr" href="https://myle.life/fr/haushalts-check">
+<link rel="alternate" hreflang="it" href="https://myle.life/it/haushalts-check">
+<link rel="alternate" hreflang="x-default" href="https://myle.life/haushalts-check">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../schriften/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../schriften/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=20261129a">
+
+<!--vr:e4b41d05218b57a3--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://myle.life/it/haushalts-check#seite","url":"https://myle.life/it/haushalts-check","name":"Check di casa: quali apparecchi ti convengono?","description":"Cinque domande brevi, un minuto: il check di casa mostra quali apparecchi fanno per te e quanto tempo e denaro ti fanno risparmiare all’anno.","inLanguage":"it","isPartOf":{"@type":"WebSite","@id":"https://myle.life/it/#website","url":"https://myle.life/it/","name":"MYLE"},"breadcrumb":{"@id":"https://myle.life/it/haushalts-check#brotkrumen"},"author":{"@type":"Person","@id":"https://myle.life/#lukas","name":"Lukas","url":"https://myle.life/it/#ueber-mich"}},{"@type":"BreadcrumbList","@id":"https://myle.life/it/haushalts-check#brotkrumen","itemListElement":[{"@type":"ListItem","position":1,"name":"Tutti gli apparecchi","item":"https://myle.life/it/"},{"@type":"ListItem","position":2,"name":"Quali apparecchi ti convengono?","item":"https://myle.life/it/haushalts-check"}]},{"@type":"FAQPage","@id":"https://myle.life/it/haushalts-check#fragen","url":"https://myle.life/it/haushalts-check","inLanguage":"it","mainEntity":[{"@type":"Question","name":"Da dove vengono i numeri?","acceptedAnswer":{"@type":"Answer","text":"Dai calcolatori nelle pagine degli apparecchi. Il check usa i loro valori iniziali e, dove ci sono medie per dimensione della famiglia, il valore per la tua. Nella pagina di ogni apparecchio calcoli con più precisione con i tuoi numeri."}},{"@type":"Question","name":"Viene salvato qualcosa?","acceptedAnswer":{"@type":"Answer","text":"Le tue risposte restano nel tuo browser e non vengono inviate da nessuna parte. Solo quando aggiungi il risultato al conto del tempo il tuo browser ricorda gli apparecchi scelti."}},{"@type":"Question","name":"Perché per alcune risposte conta un solo apparecchio nel totale?","acceptedAnswer":{"@type":"Answer","text":"Per non contare due volte lo stesso lavoro. Per aspirare, per esempio, conta solo il robot aspirapolvere lavapavimenti. L’aspirapolvere senza fili compare sotto come altra possibilità."}}]}]}</script><!--/vr-->
+</head>
+<!-- Diese Seite füllt sich aus check.js (Texte), produkte.js und rechner.js (Zahlen). -->
+<body data-seite="check">
+<div id="kopf"><!--vr--><header class="top"><div class="wrap">
+<a class="logo" href="./"><span class="logo-name">MYLE</span><span class="logo-spruch"><b>m</b>ake <b>y</b>our <b>l</b>ife <b>e</b>asier</span></a>
+<nav aria-label="Menu principale"><a href="./#helfer">Tutti gli apparecchi</a><a href="ratgeber">Guide</a><a href="./#ueber-mich">Chi sono</a><a href="#newsletter">Newsletter</a><button type="button" class="design-schalter" role="switch" aria-checked="false" aria-label="Modalità scura">
+<span class="ds-spur ds-hell"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-spur ds-dunkel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span>
+<span class="ds-knopf"><span class="ds-sonne"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-mond"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span></span></button><div class="sprache">
+<button type="button" class="sprache-knopf" aria-expanded="false" aria-controls="sprache-liste" aria-label="IT, Lingua: Italiano"><span class="flagge flagge-it" aria-hidden="true"></span><span class="sprache-code">IT</span><svg class="sprache-pfeil" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"></path></svg></button>
+<ul class="sprache-liste" id="sprache-liste" hidden="">
+<li><a href="/haushalts-check" lang="de" hreflang="de"><span class="flagge flagge-de" aria-hidden="true"></span><span>Deutsch</span></a></li>
+<li><a href="/en/haushalts-check" lang="en" hreflang="en"><span class="flagge flagge-en" aria-hidden="true"></span><span>English</span></a></li>
+<li><a href="/fr/haushalts-check" lang="fr" hreflang="fr"><span class="flagge flagge-fr" aria-hidden="true"></span><span>Français</span></a></li>
+<li><a href="/it/haushalts-check" lang="it" hreflang="it" aria-current="true"><span class="flagge flagge-it" aria-hidden="true"></span><span>Italiano</span></a></li>
+</ul>
+</div></nav>
+</div></header><!--/vr--></div>
+
+<main id="checkseite">
+  <noscript><section class="wrap leer"><p><strong>Check di casa: quali apparecchi ti convengono?</strong></p><p>Questa pagina ha bisogno di JavaScript. Attivalo nel tuo browser.</p></section></noscript>
+
+<!--vr--><nav class="wrap brotkrumen" aria-label="Percorso"><a href="./#helfer">Tutti gli apparecchi</a><span aria-hidden="true">/</span><span>Check di casa</span></nav>
+<section class="wrap intro geschenk-intro">
+<span class="eyebrow">Check di casa</span>
+<h1>Quali apparecchi ti convengono?</h1>
+<p>Cinque domande brevi, circa un minuto. Poi vedi quali apparecchi fanno per la tua casa e quanto tempo e denaro ti fanno risparmiare all’anno.</p>
+</section>
+<section class="wrap p-block check-block" aria-label="Check di casa">
+<form class="check-form" novalidate="">
+<div class="check-frage"><fieldset class="feld">
+<legend><span class="check-nr" aria-hidden="true">1</span><span>Quante persone vivono a casa tua?</span></legend>
+<div class="optionen">
+<label class="opt"><input type="radio" name="check-personen" value="0"><span>1 persona</span></label>
+<label class="opt"><input type="radio" name="check-personen" value="1" checked=""><span>2 persone</span></label>
+<label class="opt"><input type="radio" name="check-personen" value="2"><span>3 persone</span></label>
+<label class="opt"><input type="radio" name="check-personen" value="3"><span>4 o più</span></label>
+</div>
+</fieldset></div>
+<div class="check-frage"><fieldset class="feld">
+<legend><span class="check-nr" aria-hidden="true">2</span><span>Che cosa fai ancora tu in casa?</span></legend>
+<p class="check-tipp">Tocca tutto quello che ti riguarda.</p>
+<div class="optionen">
+<label class="opt"><input type="checkbox" name="check-arbeit" value="saugen"><span>Aspirare e lavare i pavimenti</span></label>
+<label class="opt"><input type="checkbox" name="check-arbeit" value="waesche"><span>Stendere e stirare il bucato</span></label>
+<label class="opt"><input type="checkbox" name="check-arbeit" value="abwasch"><span>Lavare i piatti a mano</span></label>
+<label class="opt"><input type="checkbox" name="check-arbeit" value="kochen"><span>Cucinare ai fornelli</span></label>
+<label class="opt"><input type="checkbox" name="check-arbeit" value="backen"><span>Impastare a mano</span></label>
+<label class="opt"><input type="checkbox" name="check-arbeit" value="bad"><span>Strofinare bagno e piastrelle</span></label>
+</div>
+</fieldset></div>
+<div class="check-frage"><fieldset class="feld">
+<legend><span class="check-nr" aria-hidden="true">3</span><span>Che cosa compri regolarmente?</span></legend>
+<div class="optionen">
+<label class="opt"><input type="checkbox" name="check-kaufen" value="wasser"><span>Acqua frizzante in bottiglia</span></label>
+<label class="opt"><input type="checkbox" name="check-kaufen" value="kaffee"><span>Capsule di caffè o caffè da asporto</span></label>
+<label class="opt"><input type="checkbox" name="check-kaufen" value="buecher"><span>Libri di carta</span></label>
+</div>
+</fieldset></div>
+<div class="check-frage"><fieldset class="feld">
+<legend><span class="check-nr" aria-hidden="true">4</span><span>Quali spese vuoi ridurre?</span></legend>
+<div class="optionen">
+<label class="opt"><input type="checkbox" name="check-kosten" value="heizen"><span>Riscaldamento</span></label>
+<label class="opt"><input type="checkbox" name="check-kosten" value="strom"><span>Corrente (ho un balcone, una terrazza o un giardino)</span></label>
+<label class="opt"><input type="checkbox" name="check-kosten" value="warmwasser"><span>Acqua calda della doccia</span></label>
+</div>
+</fieldset></div>
+<div class="check-frage"><fieldset class="feld">
+<legend><span class="check-nr" aria-hidden="true">5</span><span>Che cosa conta di più per te?</span></legend>
+<div class="optionen">
+<label class="opt"><input type="radio" name="check-ziel" value="zeit"><span>Più tempo libero</span></label>
+<label class="opt"><input type="radio" name="check-ziel" value="geld"><span>Risparmiare di più</span></label>
+<label class="opt"><input type="radio" name="check-ziel" value="beides" checked=""><span>Entrambi allo stesso modo</span></label>
+</div>
+</fieldset></div></form>
+</section>
+<section class="wrap p-block check-ergebnis" id="ergebnis" aria-labelledby="ergebnis-titel" aria-live="polite"><h2 class="p-titel" id="ergebnis-titel">Il tuo risultato</h2><p class="p-intro">Tocca qui sopra quello che ti riguarda. Poi qui compaiono gli apparecchi che fanno per te, con quanto ti fanno risparmiare all’anno.</p></section>
+<section class="wrap p-block" id="fragen" aria-labelledby="fragen-titel">
+<h2 class="p-titel" id="fragen-titel">Domande e risposte</h2>
+<div class="faq"><details class="frage"><summary>Da dove vengono i numeri?</summary><p>Dai calcolatori nelle pagine degli apparecchi. Il check usa i loro valori iniziali e, dove ci sono medie per dimensione della famiglia, il valore per la tua. Nella pagina di ogni apparecchio calcoli con più precisione con i tuoi numeri.</p></details><details class="frage"><summary>Viene salvato qualcosa?</summary><p>Le tue risposte restano nel tuo browser e non vengono inviate da nessuna parte. Solo quando aggiungi il risultato al conto del tempo il tuo browser ricorda gli apparecchi scelti.</p></details><details class="frage"><summary>Perché per alcune risposte conta un solo apparecchio nel totale?</summary><p>Per non contare due volte lo stesso lavoro. Per aspirare, per esempio, conta solo il robot aspirapolvere lavapavimenti. L’aspirapolvere senza fili compare sotto come altra possibilità.</p></details></div>
+</section>
+<section class="wrap p-block" id="newsletter"><div data-newsletter=""></div></section><!--/vr-->
+</main>
+
+<div id="fuss"><!--vr--><footer>
+<div class="wrap"><p class="notice">* Link pubblicitario: se compri tramite questo link, ricevo una piccola commissione. Per te il prezzo resta lo stesso. In qualità di Affiliato Amazon, io ricevo un guadagno dagli acquisti idonei. Tutti i risparmi sono stime.</p></div>
+<div class="wrap fuss-zeile">
+<span>© 2026 MYLE</span>
+<nav aria-label="Informazioni legali"><a href="./">Home</a><a href="geschenke">Idee regalo</a><a href="ratgeber">Guide</a><a href="rechner">Tutti i calcolatori</a><a href="haushalts-check">Check di casa</a><a href="impressum">Note legali</a><a href="datenschutz">Privacy</a></nav>
+</div>
+</footer><!--/vr--></div>
+
+<script src="einstellungen.js?v=20261129a" defer></script>
+<script src="produkte.js?v=20261129a" defer></script>
+<script src="rechner.js?v=20261129a" defer></script>
+<script src="ui-texte.js?v=20261129a" defer></script>
+<script src="check.js?v=20261129a" defer></script>
+<script src="../app.js?v=20261129a" defer></script>
+</body>
+</html>

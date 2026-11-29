@@ -1183,3 +1183,40 @@ body.kt-im-rundgang #rechner { scroll-margin-top: 70px; }
 .kt-korb-fuss .kt-leeren { flex: none; font-size: 0.8rem; }
 /* Am PC: Konto wird nie höher als das Fenster, die Liste scrollt dann in sich */
 @media (min-width: 1000px) { .t1-fest { max-height: calc(100vh - 20px); box-sizing: border-box; } .t1-fest > .kt-korb { flex: 0 1 auto; } .t1-fest > .kt-schau { flex: none; } }
+
+/* Rechner-Übersicht (myle.life/rechner): nutzt die Karten der Geschenke-Seite. Dazu der Link unter jedem Rechner der Produktseiten. */
+.alle-rechner { margin: 18px 0 0; }
+
+/* Haushalts-Check (myle.life/haushalts-check): fünf Fragen als Kästen, Antworten zum Antippen, darunter das Ergebnis
+   (Summe und Karten wie in der Übersicht des Zeitkontos, .ks-…) */
+.check-block { padding-top: 28px; }
+.check-form { display: grid; gap: 14px; max-width: 760px; }
+.check-frage { padding: 18px 18px 20px; border-radius: 16px; background: var(--karte-hg); border: 1px solid var(--karte-rand); box-shadow: var(--karte-schatten); }
+.check-frage legend { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: var(--font-display); font-size: 1.12rem; font-weight: 700; line-height: 1.25; }
+.check-nr { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--marker); color: var(--marker-ink); font-family: var(--font-body); font-size: 0.9rem; font-weight: 800; }
+.check-tipp { margin: -4px 0 4px; font-size: 0.88rem; color: var(--muted); }
+.check-frage .opt span { padding: 11px 16px; font-size: 0.95rem; }
+.check-ergebnis .ks-summe { margin: 0 0 18px; }
+.check-karten .ks-karte { align-content: start; }
+.ks-text h3 { margin: 0 0 4px; font-family: var(--font-display); font-size: 1.12rem; line-height: 1.25; }
+.check-nutzen, .check-auch { grid-column: 1 / -1; margin: 0; font-size: 0.9rem; color: var(--muted); }
+.check-auch a { color: var(--accent); font-weight: 700; }
+.check-weiter { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 22px; }
+.check-konto { border: 0; font: inherit; font-weight: 800; cursor: pointer; }
+.check-konto:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Startseite: der Punkt „Rechner“ führt zur Rechner-Übersicht, unter „Ein Tag mit deinen Helfern“ steht der Weg zum Haushalts-Check */
+.intro-punkte a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.intro-punkte a:hover { color: var(--accent); }
+.helfer-kopf .check-hinweis { margin-top: 8px; }
+.check-hinweis a { color: var(--accent); font-weight: 700; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.check-hinweis a:hover { color: var(--ink); }
+/* Rechner-Übersicht am Handy: Karten flach (kleines Bild links, Text rechts), damit alle Rechner schnell zu überblicken sind */
+@media (max-width: 640px) {
+  .rechner-karten { grid-template-columns: 1fr; gap: 12px; }
+  .rechner-karten .karte { flex-direction: row; align-items: flex-start; padding: 12px; }
+  .rechner-karten .karte-bild { width: 118px; aspect-ratio: 4 / 3; border: 1px solid var(--line); border-radius: 12px; }
+  .rechner-karten .karte-text { padding: 0 0 0 14px; }
+  .rechner-karten .geschenk-spart { margin-bottom: 6px; }
+  .rechner-karten .karte-fuss { padding-top: 8px; }
+}

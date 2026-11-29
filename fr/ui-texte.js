@@ -237,5 +237,11 @@ const UI_TEXTE = {
   "Im Zeitkonto sammelst du Helfer und siehst, wie viel Zeit und Geld im Jahr zusammenkommt.": "Dans le compte-temps, vous réunissez des appareils et voyez combien de temps et d’argent cela représente sur un an.",
   "Nimmst du ihn ins Zeitkonto, zählen deine Zahlen von hier.": "Si vous l’ajoutez au compte-temps, ce sont vos chiffres d’ici qui comptent.",
   // Schalter Hell/Dunkel (15.11.2026)
-  "Dunkles Design": "Mode sombre"
+  "Dunkles Design": "Mode sombre",
+  // Rechner-Übersicht und Haushalts-Check (29.11.2026)
+  "Rechne in Euro und Minuten nach": "Faites le calcul en euros et en minutes",
+  "Alle Rechner": "Tous les calculateurs",
+  "Haushalts-Check": "Bilan maison",
+  "Alle Rechner auf einen Blick": "Tous les calculateurs en un coup d’œil",
+  "Oder mach den Haushalts-Check: fünf kurze Fragen": "Ou faites le bilan maison\u202f: cinq questions courtes"
 };

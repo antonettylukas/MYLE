@@ -15,6 +15,7 @@ const STROM_QUELLEN = " Le sigle sul cursore del prezzo della corrente: Italia 4
 const RECHNER = {
   saugroboter: {
     mit: "un robot aspirapolvere lavapavimenti",
+    frage: "Conviene un robot aspirapolvere lavapavimenti?",
     felder: [
       { id: "m2", label: "Quanto è grande casa tua?", min: 20, max: 200, step: 5, wert: 70, einheit: "m²", schnitt: [73, 103, 114, 129] },
       { id: "saugen", label: "Quante volte passi l’aspirapolvere a settimana?", min: 0, max: 7, step: 1, wert: 2, einheit: "×" },
@@ -57,6 +58,7 @@ const RECHNER = {
 
   airfryer: {
     mit: "una friggitrice ad aria",
+    frage: "Conviene una friggitrice ad aria?",
     felder: [
       { id: "bisher", label: "Con cosa cucini adesso?", typ: "auswahl", wert: "pfanne",
         optionen: [
@@ -104,6 +106,7 @@ const RECHNER = {
 
   buerste: {
     mit: "una spazzola elettrica per la pulizia",
+    frage: "Conviene una spazzola elettrica per la pulizia?",
     felder: [
       { id: "putzen", label: "Quante volte pulisci bagno, doccia o piastrelle?", min: 0, max: 7, step: 1, wert: 1, einheit: "× a settimana" },
       { id: "dauer", label: "Quanto tempo ci metti adesso?", min: 10, max: 120, step: 5, wert: 40, einheit: "min" }
@@ -131,6 +134,7 @@ const RECHNER = {
 
   deckel: {
     mit: "coperchi elastici",
+    frage: "Convengono i coperchi elastici?",
     felder: [
       { id: "bisher", label: "Con cosa copri adesso?", typ: "auswahl", wert: "folie",
         optionen: [
@@ -168,6 +172,7 @@ const RECHNER = {
 
   kindle: {
     mit: "un e-reader",
+    frage: "Conviene un e-reader?",
     felder: [
       { id: "buecher", label: "Quanti libri leggi all’anno?", min: 1, max: 60, step: 1, wert: 12, einheit: "libri" },
       { id: "preisBuch", label: "Quanto ti costa in media un libro?", min: 8, max: 30, step: 1, wert: 14, einheit: "€" },
@@ -199,6 +204,7 @@ const RECHNER = {
 
   waschtrockner: {
     mit: "una lavasciuga",
+    frage: "Conviene una lavasciuga?",
     felder: [
       { id: "ladungen", label: "Quante lavatrici fai a settimana?", min: 1, max: 10, step: 1, wert: 3, einheit: "× a settimana", schnitt: [2, 3, 3.5, 4] },
       { id: "buegeln", label: "Quanti capi stiri a settimana?", min: 0, max: 20, step: 1, wert: 4, einheit: "capi" },
@@ -228,6 +234,7 @@ const RECHNER = {
 
   akkusauger: {
     mit: "un aspirapolvere senza fili",
+    frage: "Conviene un aspirapolvere senza fili?",
     felder: [
       { id: "m2", label: "Quanto è grande casa tua?", min: 20, max: 200, step: 5, wert: 70, einheit: "m²", schnitt: [73, 103, 114, 129] },
       { id: "saugen", label: "Quante volte passi l’aspirapolvere a settimana?", min: 0, max: 7, step: 1, wert: 2, einheit: "×" },
@@ -258,6 +265,7 @@ const RECHNER = {
 
   reiskocher: {
     mit: "un cuociriso",
+    frage: "Conviene un cuociriso?",
     felder: [
       { id: "bisher", label: "Come cucini il riso adesso?", typ: "auswahl", wert: "topf",
         optionen: [
@@ -298,6 +306,7 @@ const RECHNER = {
 
   kaffeevollautomat: {
     mit: "una macchina automatica",
+    frage: "Conviene una macchina da caffè automatica?",
     felder: [
       { id: "tassen", label: "Quante tazze da capsule bevete al giorno?", hinweis: "Tutti insieme. Se non bevete caffè in capsule, imposta 0.", min: 0, max: 10, step: 1, wert: 2, einheit: "tazze al giorno" },
       { id: "sorte", label: "Che capsule sono di solito?", typ: "auswahl", wert: "marke",
@@ -347,6 +356,7 @@ const RECHNER = {
   },
   kochfunktion: {
     mit: "un robot da cucina con cottura",
+    frage: "Conviene un robot da cucina con cottura?",
     felder: [
       { id: "bisher", label: "Cosa cucini più spesso?", typ: "auswahl", wert: "gemischt",
         optionen: [
@@ -395,6 +405,7 @@ const RECHNER = {
 
   kneten: {
     mit: "un’impastatrice",
+    frage: "Conviene un’impastatrice planetaria?",
     felder: [
       { id: "bisher", label: "Come prepari l’impasto finora?", typ: "auswahl", wert: "hand",
         optionen: [
@@ -437,6 +448,7 @@ const RECHNER = {
 
   sprudler: {
     mit: "un gasatore",
+    frage: "Conviene un gasatore d’acqua?",
     felder: [
       { id: "bisher", label: "Quale acqua frizzante compri adesso?", typ: "auswahl", wert: "discount",
         optionen: [
@@ -471,6 +483,7 @@ const RECHNER = {
   },
   geschirrspueler: {
     mit: "una lavastoviglie da tavolo",
+    frage: "Conviene una lavastoviglie da tavolo?",
     felder: [
       { id: "mal", label: "Quante volte a settimana lavi i piatti a mano?", min: 1, max: 14, step: 1, wert: 7, einheit: "× a settimana" },
       { id: "minuten", label: "Quanto tempo ti serve ogni volta?", hinweis: "Senza pentole e padelle grandi, quelle le lavi ancora a mano.", min: 5, max: 60, step: 5, wert: 20, einheit: "minuti" }
@@ -499,6 +512,7 @@ const RECHNER = {
 
   balkonkraftwerk: {
     mit: "un kit fotovoltaico da balcone",
+    frage: "Conviene un kit fotovoltaico da balcone?",
     preisLabel: "Quanto costa il tuo kit?",
     preisHinweis: "Il prezzo attuale lo vedi su Amazon. Con la batteria inserisci qui solo quanto costano i pannelli.",
     kaufpreis: w => w.preis + w.speicher,
@@ -564,6 +578,7 @@ const RECHNER = {
   },
   sparduschkopf: {
     mit: "un soffione a risparmio",
+    frage: "Conviene un soffione doccia a risparmio?",
     felder: [
       { id: "warm", label: "Come si scalda l’acqua della vostra doccia?", typ: "auswahl", wert: "heizung",
         optionen: [
@@ -602,6 +617,7 @@ const RECHNER = {
   },
   thermostate: {
     mit: "valvole termostatiche smart",
+    frage: "Convengono le valvole termostatiche smart?",
     preisLabel: "Quanto costa una valvola?",
     preisHinweis: "Il prezzo attuale lo vedi su Amazon. Lo moltiplico per il numero dei tuoi termosifoni.",
     kaufpreis: w => w.preis * w.heizkoerper + w.zentrale,

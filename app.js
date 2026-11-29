@@ -400,7 +400,7 @@
         </div>`;
   const kopf = document.getElementById("kopf");
   if (kopf) {
-    const nlLink = ["start", "produkt", "geschenke", "ratgeber", "ratgeber-liste"].includes(typ) ? "#newsletter" : "./#newsletter";
+    const nlLink = ["start", "produkt", "geschenke", "ratgeber", "ratgeber-liste", "rechner-liste", "check"].includes(typ) ? "#newsletter" : "./#newsletter";
     kopf.outerHTML = `
       <header class="top"><div class="wrap">
         <a class="logo" href="./">${logo()}</a>
@@ -417,7 +417,7 @@
           "* Advertising link: if you buy through it, I get a small commission. The price stays the same for you. As an Amazon Associate I earn from qualifying purchases. All savings are estimates.")}</p></div>
         <div class="wrap fuss-zeile">
           <span>© ${new Date().getFullYear()} ${seitenName}</span>
-          <nav aria-label="${t("Rechtliches", "Legal")}"><a href="./">${t("Startseite", "Home")}</a><a href="geschenke">${t("Geschenkideen", "Gift ideas")}</a><a href="ratgeber">${t("Ratgeber", "Guides")}</a><a href="impressum">${t("Impressum", "Legal notice")}</a><a href="datenschutz">${t("Datenschutz", "Privacy policy")}</a></nav>
+          <nav aria-label="${t("Rechtliches", "Legal")}"><a href="./">${t("Startseite", "Home")}</a><a href="geschenke">${t("Geschenkideen", "Gift ideas")}</a><a href="ratgeber">${t("Ratgeber", "Guides")}</a><a href="rechner">${t("Alle Rechner", "All calculators")}</a><a href="haushalts-check">${t("Haushalts-Check", "Household check")}</a><a href="impressum">${t("Impressum", "Legal notice")}</a><a href="datenschutz">${t("Datenschutz", "Privacy policy")}</a></nav>
         </div>
       </footer>`;
   }
@@ -428,6 +428,8 @@
   if (typ === "ratgeber") baueRatgeber();
   if (typ === "ratgeber-liste") baueRatgeberListe();
   if (typ === "konto") baueKontoseite();
+  if (typ === "rechner-liste") baueRechnerListe();
+  if (typ === "check") baueCheck();
   document.querySelectorAll("[data-newsletter]").forEach(baueNewsletter);
   springeZumAnker();
   seitenwechsel();
@@ -1137,6 +1139,7 @@
           <h1>${t("Deine Helfer im Überblick", "Your helpers at a glance")}</h1>
           <p class="ks-intro">${t("Dein Zeitkonto ist noch leer. Auf der Startseite tippst du bei jedem Helfer auf „Ins Zeitkonto“, dann steht er hier.", "Your time account is still empty. On the home page, tap “Add to time account” on any helper and it will show up here.")}</p>
           <p><a class="ks-modell" href="./#helfer">${t("Zu den Helfern", "See the helpers")}</a></p>
+          <p class="ks-mehr"><a href="haushalts-check">${t("Oder mach den Haushalts-Check: fünf kurze Fragen", "Or take the household check: five short questions")}</a></p>
         </section>`;
         return;
       }
@@ -1232,6 +1235,176 @@
       </section>` : ""}
       <section class="wrap p-block" id="newsletter"><div data-newsletter></div></section>`;
     einfrieren(ziel);
+  }
+
+  // ---------- Rechner-Übersicht (myle.life/rechner, Texte in rechner-seite.js) ----------
+  // Alle Rechner auf einen Blick: pro Rechner die Frage, die er beantwortet (Feld frage in rechner.js), und was er mit seinen
+  // Startwerten ergibt. Drei Gruppen: spart vor allem Zeit, Geld oder Mühe (Grenzen wie auf der Geschenke-Seite und im
+  // Zeitkonto: Stunden ab 5 im Jahr, Euro ab 20 im Jahr). Ein Tipp auf die Karte führt zum Rechner auf der Produktseite.
+  function baueRechnerListe() {
+    const ziel = document.getElementById("rechnerseite");
+    const T = typeof RECHNER_SEITE !== "undefined" ? RECHNER_SEITE : null;
+    if (!ziel || !T || !HAT_RECHNER) return;
+    const alle = PRODUKTE.filter(p => !p.keinModell).map(p => ({ p, r: p.rechner && RECHNER[p.rechner], e: jahresErsparnis(p) })).filter(x => x.r && x.e);
+    const art = x => x.e.geld >= 20 && (x.e.std < 5 || (x.p.spart || [])[0] === "geld") ? "geld" : x.e.std >= 5 ? "zeit" : "muehe";
+    const spart = x => art(x) === "zeit" ? T.spartStd.replace("{n}", nf(x.e.std >= 20 ? Math.round(x.e.std / 5) * 5 : Math.round(x.e.std)))
+      : art(x) === "geld" ? T.spartGeld.replace("{geld}", euro(Math.round(x.e.geld / 5) * 5))
+      : LABELS.muehe;
+    const bild = p => KACHELBILDER.has(p.id)
+      ? `<img src="/bilder/kacheln/${esc(p.id)}-400.webp" srcset="/bilder/kacheln/${esc(p.id)}-400.webp 400w, /bilder/kacheln/${esc(p.id)}-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async">`
+      : standbild(p);
+    const karteFuer = x => `
+        <a class="karte geschenk" href="${esc(x.p.id)}#rechner">
+          <div class="karte-bild">${bild(x.p)}</div>
+          <div class="karte-text">
+            <span class="geschenk-spart">${esc(spart(x))}</span>
+            <span class="karte-name">${esc(x.r.frage || x.p.name)}</span>
+            <span class="karte-zeile">${esc(x.p.nutzen || x.p.kurz)}</span>
+            <span class="karte-fuss"><span class="mehr">${esc(T.knopf)}</span></span>
+          </div>
+        </a>`;
+    const sortiert = { zeit: (a, b) => b.e.std - a.e.std, geld: (a, b) => b.e.geld - a.e.geld, muehe: () => 0 };
+    const gruppen = ["zeit", "geld", "muehe"].map(a => ({ a, ...T.gruppen[a], karten: alle.filter(x => art(x) === a).sort(sortiert[a]).map(karteFuer) })).filter(g => g.karten.length);
+    ziel.innerHTML = `
+      <nav class="wrap brotkrumen" aria-label="${t("Brotkrumen", "Breadcrumb")}"><a href="./#helfer">${t("Alle Helfer", "All helpers")}</a><span aria-hidden="true">/</span><span>${esc(T.eyebrow)}</span></nav>
+      <section class="wrap intro geschenk-intro">
+        <span class="eyebrow">${esc(T.eyebrow)}</span>
+        <h1>${esc(T.titel)}</h1>
+        ${(T.einstieg || []).map(x => `<p>${esc(x.replace("{n}", alle.length))}</p>`).join("")}
+        <ul class="geschenk-sprung">${gruppen.map(g => `<li><a class="chip" href="#gruppe-${g.a}">${esc(g.kurz)}</a></li>`).join("")}<li><a class="chip" href="haushalts-check">${esc(T.check)}</a></li></ul>
+      </section>
+      ${gruppen.map(g => `
+      <section class="wrap p-block geschenk-gruppe" id="gruppe-${g.a}" aria-labelledby="gruppe-${g.a}-titel">
+        <h2 class="p-titel" id="gruppe-${g.a}-titel">${esc(g.titel)}</h2>
+        ${g.text ? `<p class="p-intro">${esc(g.text)}</p>` : ""}
+        <div class="karten rechner-karten">${g.karten.join("")}</div>
+      </section>`).join("")}
+      ${T.hinweis ? `<p class="wrap geschenk-hinweis">${esc(T.hinweis)}</p>` : ""}
+      ${(T.fragen || []).length ? `
+      <section class="wrap p-block" id="fragen" aria-labelledby="fragen-titel">
+        <h2 class="p-titel" id="fragen-titel">${t("Fragen und Antworten", "Questions and answers")}</h2>
+        <div class="faq">${T.fragen.map(q => `<details class="frage"><summary>${esc(q.f)}</summary><p>${esc(q.a)}</p></details>`).join("")}</div>
+      </section>` : ""}
+      <section class="wrap p-block" id="newsletter"><div data-newsletter></div></section>`;
+    einfrieren(ziel);
+  }
+
+  // ---------- Haushalts-Check (myle.life/haushalts-check, Texte in check.js) ----------
+  // Fünf kurze Fragen. Aus den Antworten sucht die Seite die passenden Helfer heraus und rechnet mit deren Rechnern aus, wie viel
+  // Zeit und Geld sie im Jahr sparen: mit den Startwerten und, wo ein Regler Durchschnittswerte je Haushaltsgröße hat (Feld schnitt
+  // in rechner.js, z. B. Wohnfläche oder Stromverbrauch), mit dem Wert für die gewählte Haushaltsgröße.
+  // Pro Antwort zählt nur der erste Helfer in die Summe (z. B. Saugen: der Saug- und Wischroboter). Die weiteren stehen als
+  // „Auch passend“ darunter, damit dieselbe Arbeit nicht doppelt gezählt wird.
+  // Gespeichert und gesendet wird nichts. Erst „Ins Zeitkonto übernehmen“ legt die Helfer ins Zeitkonto (localStorage
+  // „myle-zeitkonto“, wie die Knöpfe auf der Startseite; Datenschutzerklärung, Abschnitt 4).
+  const CHECK_HELFER = {
+    saugen: ["saugroboter", "akkusauger"], waesche: ["waschtrockner"], abwasch: ["mini-geschirrspueler"],
+    kochen: ["airfryer", "kuechenmaschine-kochfunktion", "reiskocher"], backen: ["kuechenmaschine"], bad: ["reinigungsbuerste"],
+    wasser: ["wassersprudler"], kaffee: ["kaffeevollautomat"], buecher: ["kindle"],
+    heizen: ["thermostate"], strom: ["balkonkraftwerk"], warmwasser: ["sparduschkopf"]
+  };
+  function baueCheck() {
+    const ziel = document.getElementById("checkseite");
+    const C = typeof CHECK !== "undefined" ? CHECK : null;
+    if (!ziel || !C) return;
+    const K = zeitkonto(), P = K.P;
+    // Ersparnis im Jahr für die Haushaltsgröße i (0 = 1 Person … 3 = 4 oder mehr), gerundet wie im Zeitkonto
+    const rechne = (p, i) => {
+      const r = HAT_RECHNER && p.rechner && RECHNER[p.rechner];
+      let eigen = false;
+      if (!r) return { std: 0, eur: 0, eigen };
+      try {
+        const w = Object.fromEntries(felderFuer(p, r).map(f => {
+          const s = Array.isArray(f.schnitt) && f.schnitt.every(x => typeof x === "number") ? f.schnitt[i] : undefined;
+          if (s !== undefined) eigen = true;
+          return [f.id, s !== undefined ? s : f.wert];
+        }));
+        const e = r.berechne(w);
+        const std = (e.minutenProWoche * 52) / 60, geld = e.euroProMonat * 12;
+        return { std: std >= 5 ? (std >= 20 ? Math.round(std / 5) * 5 : Math.round(std)) : 0, eur: geld >= 20 ? Math.round(geld / 5) * 5 : 0, eigen };
+      } catch (e) { return { std: 0, eur: 0, eigen: false }; }
+    };
+    const frageHtml = (f, nr) => `
+        <div class="check-frage"><fieldset class="feld">
+          <legend><span class="check-nr" aria-hidden="true">${nr}</span><span>${esc(f.frage)}</span></legend>
+          ${f.hinweis ? `<p class="check-tipp">${esc(f.hinweis)}</p>` : ""}
+          <div class="optionen">${f.optionen.map(([wert, label]) => `
+            <label class="opt"><input type="${f.typ === "eins" ? "radio" : "checkbox"}" name="check-${esc(f.id)}" value="${esc(wert)}"${f.start === wert ? " checked" : ""}><span>${esc(label)}</span></label>`).join("")}
+          </div>
+        </fieldset></div>`;
+    ziel.innerHTML = `
+      <nav class="wrap brotkrumen" aria-label="${t("Brotkrumen", "Breadcrumb")}"><a href="./#helfer">${t("Alle Helfer", "All helpers")}</a><span aria-hidden="true">/</span><span>${esc(C.eyebrow)}</span></nav>
+      <section class="wrap intro geschenk-intro">
+        <span class="eyebrow">${esc(C.eyebrow)}</span>
+        <h1>${esc(C.titel)}</h1>
+        ${(C.einstieg || []).map(x => `<p>${esc(x)}</p>`).join("")}
+      </section>
+      <section class="wrap p-block check-block" aria-label="${esc(C.eyebrow)}">
+        <form class="check-form" novalidate>${C.fragen.map((f, k) => frageHtml(f, k + 1)).join("")}</form>
+      </section>
+      <section class="wrap p-block check-ergebnis" id="ergebnis" aria-labelledby="ergebnis-titel" aria-live="polite"></section>
+      ${(C.faq || []).length ? `
+      <section class="wrap p-block" id="fragen" aria-labelledby="fragen-titel">
+        <h2 class="p-titel" id="fragen-titel">${t("Fragen und Antworten", "Questions and answers")}</h2>
+        <div class="faq">${C.faq.map(q => `<details class="frage"><summary>${esc(q.f)}</summary><p>${esc(q.a)}</p></details>`).join("")}</div>
+      </section>` : ""}
+      <section class="wrap p-block" id="newsletter"><div data-newsletter></div></section>`;
+    const form = ziel.querySelector(".check-form"), box = ziel.querySelector("#ergebnis");
+    form.addEventListener("submit", ev => ev.preventDefault());
+    const STD = t("Std.", "h");
+    let treffer = [];
+    function zeige() {
+      const eins = name => (form.querySelector(`input[name="check-${name}"]:checked`) || {}).value;
+      const i = Number(eins("personen")) || 0, wichtig = eins("ziel") || "beides";
+      const gewaehlt = C.fragen.filter(f => f.typ !== "eins").flatMap(f => [...form.querySelectorAll(`input[name="check-${f.id}"]:checked`)].map(x => x.value));
+      treffer = gewaehlt.map(a => {
+        const ids = (CHECK_HELFER[a] || []).filter(id => P(id) && !P(id).keinModell);
+        return ids.length ? { id: ids[0], auch: ids.slice(1), ...rechne(P(ids[0]), i) } : null;
+      }).filter(Boolean);
+      // Reihenfolge nach dem, was wichtiger ist. „Beides“: eine Stunde zählt wie der Mindestlohn (13,90 €), wie im Hinweis am Rechner
+      const gewicht = x => wichtig === "zeit" ? x.std * 1000 + x.eur : wichtig === "geld" ? x.eur * 1000 + x.std : x.std * 13.9 + x.eur;
+      treffer.sort((a, b) => gewicht(b) - gewicht(a));
+      const kopf = `<h2 class="p-titel" id="ergebnis-titel">${esc(C.ergebnisTitel)}</h2>`;
+      if (!treffer.length) { box.innerHTML = `${kopf}<p class="p-intro">${esc(C.leer)}</p>`; return; }
+      const std = treffer.reduce((n, x) => n + x.std, 0), eur = treffer.reduce((n, x) => n + x.eur, 0);
+      const karte = x => {
+        const p = P(x.id), w = [x.std ? `${nf(x.std)} ${STD}` : "", x.eur ? euro(x.eur) : ""].filter(Boolean).join(" + ");
+        return `<li class="ks-karte">
+            <img class="ks-bild" src="/bilder/korb/${esc(x.id)}.webp" width="144" height="96" alt="" loading="lazy" decoding="async">
+            <div class="ks-text">
+              <h3>${esc(p.name)}</h3>
+              <p class="ks-wert">${esc(w ? t("{x} im Jahr", "{x} a year", { x: t("ca. {x}", "approx. {x}", { x: w }) }) : LABELS[(p.spart || [])[0]] || "")}</p>
+            </div>
+            <p class="check-nutzen">${esc(p.nutzen || "")}</p>
+            <div class="ks-links">
+              <a class="ks-modell" href="${esc(x.id)}">${t("Ansehen", "View")}<span class="kt-wer">: ${esc(p.name)}</span></a>
+              ${p.rechner ? `<a class="ks-zahlen" href="${esc(x.id)}#rechner">${t("Mit deinen Zahlen rechnen", "Use your own numbers")}<span class="kt-wer">: ${esc(p.name)}</span></a>` : ""}
+            </div>
+            ${x.auch.length ? `<p class="check-auch">${esc(C.auch)} ${x.auch.map(id => `<a href="${esc(id)}">${esc(P(id).name)}</a>`).join(", ")}</p>` : ""}
+          </li>`;
+      };
+      box.innerHTML = `${kopf}
+        <p class="p-intro">${esc((treffer.length === 1 ? C.passtEiner : C.passen).replace("{n}", treffer.length))}</p>
+        <div class="ks-summe">
+          <p><span>${t("Mehr Zeit im Jahr", "More time a year")}</span><strong>${esc(K.stdText(std))}</strong></p>
+          <p><span>${t("Gespart im Jahr", "Saved a year")}</span><strong>${esc(K.eurText(eur))}</strong></p>
+          ${K.tageText(std) ? `<p class="ks-tage">${esc(K.tageText(std))}</p>` : ""}
+        </div>
+        <ul class="ks-karten check-karten">${treffer.map(karte).join("")}</ul>
+        <div class="check-weiter">
+          <button type="button" class="ks-modell check-konto">${esc(C.insKonto)}</button>
+          <p class="kt-klein">${esc(C.hinweis)}</p>
+        </div>`;
+    }
+    form.addEventListener("change", zeige);
+    // Übernimmt die Helfer ins Zeitkonto: mit den Zahlen aus dem Check, wo die Haushaltsgröße mitgerechnet hat, sonst mit dem
+    // Durchschnitt. Eigene Zahlen aus einem Rechner bleiben stehen. Danach geht es zur Übersicht des Zeitkontos.
+    box.addEventListener("click", ev => {
+      if (!ev.target.closest(".check-konto")) return;
+      treffer.forEach(x => K.setze(x.id, true, x.eigen && !K.eigen(x.id) ? { std: x.std, eur: x.eur } : undefined));
+      location.href = "konto";
+    });
+    zeige();
   }
 
   // „Meine Quellen“ für Produkt- und Ratgeberseiten. Einträge ohne url stehen nur als Text da.
@@ -1471,12 +1644,15 @@
 
     const rechnerBlock = r ? `
       <section class="wrap p-block" id="rechner" aria-labelledby="rechner-titel">
-        <h2 class="p-titel" id="rechner-titel">${muehe ? t("Lohnt es sich auch in Euro?", "Is it worth it in euros, too?") : t("Rechne selbst nach", "Work it out yourself")}</h2>
+        <h2 class="p-titel" id="rechner-titel">${r.frage
+          ? `${esc(r.frage)} ${muehe ? t("Rechne in Euro und Minuten nach", "Work it out in euros and minutes") : t("Rechne selbst nach", "Work it out yourself")}`
+          : muehe ? t("Lohnt es sich auch in Euro?", "Is it worth it in euros, too?") : t("Rechne selbst nach", "Work it out yourself")}</h2>
         ${muehe
           ? `<p class="p-intro">${t("Dieses Produkt spart dir vor allem Mühe. Wenn du wissen willst, was es in Euro und Minuten bringt, öffne den Rechner.", "This product mainly saves you effort. If you want to know what it's worth in euros and minutes, open the calculator.")}</p>
              <details class="rechner-details"><summary>${t("Rechner öffnen", "Open the calculator")}</summary><div class="rechner" aria-label="${t("Ersparnis-Rechner für", "Savings calculator for")} ${esc(p.name)}"></div></details>`
           : `<p class="p-intro">${t("Stell ein, wie du lebst. Alles rechnet sich sofort neu.", "Set it to how you live. Everything recalculates instantly.")}</p>
              <div class="rechner" aria-label="${t("Ersparnis-Rechner für", "Savings calculator for")} ${esc(p.name)}"></div>`}
+        <p class="alle-rechner"><a class="text-link" href="rechner">${t("Alle Rechner auf einen Blick", "All calculators at a glance")}</a></p>
       </section>` : "";
 
     const fragenBlock = p.fragen && p.fragen.length ? `

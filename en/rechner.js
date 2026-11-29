@@ -15,6 +15,7 @@ const STROM_QUELLEN = " The letters on the electricity price slider: Great Brita
 const RECHNER = {
   saugroboter: {
     mit: "a robot vacuum and mop",
+    frage: "Is a robot vacuum and mop worth it?",
     felder: [
       { id: "m2", label: "How big is your home?", min: 20, max: 200, step: 5, wert: 70, einheit: "m²", schnitt: [73, 103, 114, 129] },
       { id: "saugen", label: "How often do you vacuum per week?", min: 0, max: 7, step: 1, wert: 2, einheit: "×" },
@@ -57,6 +58,7 @@ const RECHNER = {
 
   airfryer: {
     mit: "an air fryer",
+    frage: "Is an air fryer worth it?",
     felder: [
       { id: "bisher", label: "What do you cook with now?", typ: "auswahl", wert: "pfanne",
         optionen: [
@@ -104,6 +106,7 @@ const RECHNER = {
 
   buerste: {
     mit: "an electric cleaning brush",
+    frage: "Is an electric cleaning brush worth it?",
     felder: [
       { id: "putzen", label: "How often do you clean the bathroom, shower or tiles?", min: 0, max: 7, step: 1, wert: 1, einheit: "× per week" },
       { id: "dauer", label: "How long does that take now?", min: 10, max: 120, step: 5, wert: 40, einheit: "min" }
@@ -131,6 +134,7 @@ const RECHNER = {
 
   deckel: {
     mit: "stretch lids",
+    frage: "Are stretch lids worth it?",
     felder: [
       { id: "bisher", label: "What do you cover things with now?", typ: "auswahl", wert: "folie",
         optionen: [
@@ -168,6 +172,7 @@ const RECHNER = {
 
   kindle: {
     mit: "an e-reader",
+    frage: "Is an e-reader worth it?",
     felder: [
       { id: "buecher", label: "How many books do you read per year?", min: 1, max: 60, step: 1, wert: 12, einheit: "books" },
       { id: "preisBuch", label: "What does a book cost you on average?", min: 8, max: 30, step: 1, wert: 14, einheit: "€" },
@@ -199,6 +204,7 @@ const RECHNER = {
 
   waschtrockner: {
     mit: "a washer dryer",
+    frage: "Is a washer dryer worth it?",
     felder: [
       { id: "ladungen", label: "How often do you do the washing per week?", min: 1, max: 10, step: 1, wert: 3, einheit: "× per week", schnitt: [2, 3, 3.5, 4] },
       { id: "buegeln", label: "How many items do you iron per week?", min: 0, max: 20, step: 1, wert: 4, einheit: "items" },
@@ -228,6 +234,7 @@ const RECHNER = {
 
   akkusauger: {
     mit: "a cordless vacuum",
+    frage: "Is a cordless vacuum worth it?",
     felder: [
       { id: "m2", label: "How big is your home?", min: 20, max: 200, step: 5, wert: 70, einheit: "m²", schnitt: [73, 103, 114, 129] },
       { id: "saugen", label: "How often do you vacuum per week?", min: 0, max: 7, step: 1, wert: 2, einheit: "×" },
@@ -258,6 +265,7 @@ const RECHNER = {
 
   reiskocher: {
     mit: "a rice cooker",
+    frage: "Is a rice cooker worth it?",
     felder: [
       { id: "bisher", label: "How do you cook rice now?", typ: "auswahl", wert: "topf",
         optionen: [
@@ -298,6 +306,7 @@ const RECHNER = {
 
   kaffeevollautomat: {
     mit: "a bean-to-cup machine",
+    frage: "Is a bean-to-cup machine worth it?",
     felder: [
       { id: "tassen", label: "How many cups from capsules do you drink a day?", hinweis: "Everyone together. If you don't drink capsule coffee, set it to 0.", min: 0, max: 10, step: 1, wert: 2, einheit: "cups a day" },
       { id: "sorte", label: "Which capsules are they mostly?", typ: "auswahl", wert: "marke",
@@ -347,6 +356,7 @@ const RECHNER = {
   },
   kochfunktion: {
     mit: "a cooking food processor",
+    frage: "Is a food processor with cooking function worth it?",
     felder: [
       { id: "bisher", label: "What do you cook most?", typ: "auswahl", wert: "gemischt",
         optionen: [
@@ -395,6 +405,7 @@ const RECHNER = {
 
   kneten: {
     mit: "a stand mixer",
+    frage: "Is a stand mixer worth it?",
     felder: [
       { id: "bisher", label: "How do you make dough now?", typ: "auswahl", wert: "hand",
         optionen: [
@@ -437,6 +448,7 @@ const RECHNER = {
 
   sprudler: {
     mit: "a sparkling water maker",
+    frage: "Is a sparkling water maker worth it?",
     felder: [
       { id: "bisher", label: "Which sparkling water do you buy now?", typ: "auswahl", wert: "discount",
         optionen: [
@@ -471,6 +483,7 @@ const RECHNER = {
   },
   geschirrspueler: {
     mit: "a countertop dishwasher",
+    frage: "Is a countertop dishwasher worth it?",
     felder: [
       { id: "mal", label: "How often do you wash up by hand per week?", min: 1, max: 14, step: 1, wert: 7, einheit: "× per week" },
       { id: "minuten", label: "How long does it take you each time?", hinweis: "Without big pots and pans, you still wash those by hand.", min: 5, max: 60, step: 5, wert: 20, einheit: "minutes" }
@@ -499,6 +512,7 @@ const RECHNER = {
 
   balkonkraftwerk: {
     mit: "a plug-in solar kit",
+    frage: "Is a plug-in solar kit worth it?",
     preisLabel: "How much does your kit cost?",
     preisHinweis: "You can see the current price on Amazon. With a battery, only enter what the panels cost here.",
     kaufpreis: w => w.preis + w.speicher,
@@ -564,6 +578,7 @@ const RECHNER = {
   },
   sparduschkopf: {
     mit: "a water-saving shower head",
+    frage: "Is a water-saving shower head worth it?",
     felder: [
       { id: "warm", label: "How is your shower water heated?", typ: "auswahl", wert: "heizung",
         optionen: [
@@ -602,6 +617,7 @@ const RECHNER = {
   },
   thermostate: {
     mit: "smart radiator thermostats",
+    frage: "Are smart radiator thermostats worth it?",
     preisLabel: "How much does one thermostat cost?",
     preisHinweis: "You can see the current price on Amazon. I multiply it by the number of your radiators.",
     kaufpreis: w => w.preis * w.heizkoerper + w.zentrale,

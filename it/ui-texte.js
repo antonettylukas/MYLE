@@ -237,5 +237,11 @@ const UI_TEXTE = {
   "Im Zeitkonto sammelst du Helfer und siehst, wie viel Zeit und Geld im Jahr zusammenkommt.": "Nel conto del tempo raccogli apparecchi e vedi quanto tempo e denaro mettono insieme in un anno.",
   "Nimmst du ihn ins Zeitkonto, zählen deine Zahlen von hier.": "Se lo aggiungi al conto del tempo, contano i tuoi numeri di qui.",
   // Schalter Hell/Dunkel (15.11.2026)
-  "Dunkles Design": "Modalità scura"
+  "Dunkles Design": "Modalità scura",
+  // Rechner-Übersicht und Haushalts-Check (29.11.2026)
+  "Rechne in Euro und Minuten nach": "Fai i conti in euro e minuti",
+  "Alle Rechner": "Tutti i calcolatori",
+  "Haushalts-Check": "Check di casa",
+  "Alle Rechner auf einen Blick": "Tutti i calcolatori in un colpo d’occhio",
+  "Oder mach den Haushalts-Check: fünf kurze Fragen": "Oppure fai il check di casa: cinque domande brevi"
 };

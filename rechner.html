@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<!-- „Mich nicht zählen“: myle.life/?nicht-zaehlen merkt sich in diesem Browser, dass er nicht in die Besucherstatistik soll
+     (für Lukas' eigene Geräte, klappt auch mit VPN). Dann blockt eine Sicherheitsregel das Statistik-Skript von Cloudflare.
+     myle.life/?wieder-zaehlen nimmt das zurück. Browser, die von Programmen gesteuert werden (Prüf-Browser der Agenten), zählen nie,
+     ebenso Linux-Computer mit Zeitzone ausserhalb Europas (so sehen die Cloud-Browser der Agenten aus). -->
+<script>(function(){var n=navigator,b=!!n.webdriver||/Headless/i.test(n.userAgent)||/Linux x86_64/.test(n.platform)&&!/Android/.test(n.userAgent)&&!/^Europe\//.test((Intl.DateTimeFormat().resolvedOptions().timeZone)||""),q=location.search,k="myle-nicht-zaehlen";try{if(/[?&]nicht-zaehlen(=|&|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]wieder-zaehlen(=|&|$)/.test(q))localStorage.removeItem(k);b=b||!!localStorage.getItem(k)}catch(e){}if(b){var m=document.createElement("meta");m.httpEquiv="Content-Security-Policy";m.content="script-src 'self' 'unsafe-inline'";document.head.appendChild(m)}})();</script>
+<!-- Hell oder dunkel: Hat man den Schalter oben rechts benutzt, gilt die gemerkte Wahl (localStorage „myle-design“),
+     sonst folgt die Seite dem Browser. Steht so weit oben, damit die Seite gleich in der richtigen Farbe erscheint. -->
+<script>try{var d=localStorage.getItem("myle-design");if(d==="hell"||d==="dunkel")document.documentElement.setAttribute("data-theme",d==="dunkel"?"dark":"light")}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lohnt sich das? Alle Rechner für Haushaltshelfer · MYLE</title>
+<!-- Die Seite hat ein eigenes helles und dunkles Design. Die zwei Zeilen sagen Browsern und Dunkel-Erweiterungen
+     (zum Beispiel Dark Reader oder dem Nachtmodus von Brave), dass sie die Farben nicht selbst umrechnen sollen. -->
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#b5d9c9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1614" media="(prefers-color-scheme: dark)">
+<meta name="darkreader-lock">
+<meta name="description" content="Alle Rechner für Haushaltshelfer: Saugroboter, Airfryer, Balkonkraftwerk und mehr. Stell deine Werte ein und sieh, wie viel Zeit und Geld du sparst.">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="Lohnt sich das? Alle Rechner für Haushaltshelfer">
+<meta property="og:description" content="Alle Rechner für Haushaltshelfer: Saugroboter, Airfryer, Balkonkraftwerk und mehr. Stell deine Werte ein und sieh, wie viel Zeit und Geld du sparst.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://myle.life/rechner">
+<meta property="og:site_name" content="MYLE">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://myle.life/bilder/vorschau/index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://myle.life/rechner">
+<link rel="alternate" hreflang="de" href="https://myle.life/rechner">
+<link rel="alternate" hreflang="en" href="https://myle.life/en/rechner">
+<link rel="alternate" hreflang="fr" href="https://myle.life/fr/rechner">
+<link rel="alternate" hreflang="it" href="https://myle.life/it/rechner">
+<link rel="alternate" hreflang="x-default" href="https://myle.life/rechner">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="schriften/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="schriften/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20261129a">
+
+<!--vr:1311a8ed8ed15df9--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://myle.life/rechner#seite","url":"https://myle.life/rechner","name":"Lohnt sich das? Alle Rechner für Haushaltshelfer","description":"Alle Rechner für Haushaltshelfer: Saugroboter, Airfryer, Balkonkraftwerk und mehr. Stell deine Werte ein und sieh, wie viel Zeit und Geld du sparst.","inLanguage":"de","isPartOf":{"@type":"WebSite","@id":"https://myle.life/#website","url":"https://myle.life/","name":"MYLE"},"breadcrumb":{"@id":"https://myle.life/rechner#brotkrumen"},"author":{"@type":"Person","@id":"https://myle.life/#lukas","name":"Lukas","url":"https://myle.life/#ueber-mich"}},{"@type":"BreadcrumbList","@id":"https://myle.life/rechner#brotkrumen","itemListElement":[{"@type":"ListItem","position":1,"name":"Alle Helfer","item":"https://myle.life/"},{"@type":"ListItem","position":2,"name":"Lohnt sich das? Rechne selbst nach","item":"https://myle.life/rechner"}]},{"@type":"FAQPage","@id":"https://myle.life/rechner#fragen","url":"https://myle.life/rechner","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Wie rechnen die Rechner?","acceptedAnswer":{"@type":"Answer","text":"Jeder Rechner vergleicht, wie viel Zeit und Geld dich eine Arbeit heute kostet, mit dem Aufwand, wenn das Gerät sie übernimmt. Bei manchen Geräten rechnet er auch laufende Kosten wie Strom mit ein. Womit ich rechne, steht unter jedem Rechner."}},{"@type":"Question","name":"Für welchen Haushalt gelten die Startwerte?","acceptedAnswer":{"@type":"Answer","text":"Die Startwerte sind typische Werte. Unter manchen Reglern stehen kleine Zahlen: der Durchschnitt für Haushalte mit 1, 2, 3 und 4 oder mehr Personen. Ein Tipp darauf übernimmt den Wert."}},{"@type":"Question","name":"Wann hat sich ein Gerät bezahlt gemacht?","acceptedAnswer":{"@type":"Answer","text":"Der Rechner teilt den Kaufpreis durch das, was du pro Monat sparst. Gesparte Zeit zählt dabei nur mit, wenn du einstellst, was dir eine Stunde Freizeit wert ist. Bei 0 € zählt nur echtes Geld."}}]}]}</script><!--/vr-->
+</head>
+<!-- Diese Seite füllt sich aus rechner-seite.js (Texte), produkte.js und rechner.js (Rechner). -->
+<body data-seite="rechner-liste">
+<div id="kopf"><!--vr--><header class="top"><div class="wrap">
+<a class="logo" href="./"><span class="logo-name">MYLE</span><span class="logo-spruch"><b>m</b>ake <b>y</b>our <b>l</b>ife <b>e</b>asier</span></a>
+<nav aria-label="Hauptmenü"><a href="./#helfer">Alle Helfer</a><a href="ratgeber">Ratgeber</a><a href="./#ueber-mich">Über mich</a><a href="#newsletter">Newsletter</a><button type="button" class="design-schalter" role="switch" aria-checked="false" aria-label="Dunkles Design">
+<span class="ds-spur ds-hell"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-spur ds-dunkel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span>
+<span class="ds-knopf"><span class="ds-sonne"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-mond"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span></span></button><div class="sprache">
+<button type="button" class="sprache-knopf" aria-expanded="false" aria-controls="sprache-liste" aria-label="DE, Sprache: Deutsch"><span class="flagge flagge-de" aria-hidden="true"></span><span class="sprache-code">DE</span><svg class="sprache-pfeil" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"></path></svg></button>
+<ul class="sprache-liste" id="sprache-liste" hidden="">
+<li><a href="/rechner" lang="de" hreflang="de" aria-current="true"><span class="flagge flagge-de" aria-hidden="true"></span><span>Deutsch</span></a></li>
+<li><a href="/en/rechner" lang="en" hreflang="en"><span class="flagge flagge-en" aria-hidden="true"></span><span>English</span></a></li>
+<li><a href="/fr/rechner" lang="fr" hreflang="fr"><span class="flagge flagge-fr" aria-hidden="true"></span><span>Français</span></a></li>
+<li><a href="/it/rechner" lang="it" hreflang="it"><span class="flagge flagge-it" aria-hidden="true"></span><span>Italiano</span></a></li>
+</ul>
+</div></nav>
+</div></header><!--/vr--></div>
+
+<main id="rechnerseite">
+  <noscript><section class="wrap leer"><p><strong>Lohnt sich das? Rechne selbst nach</strong></p><p>Diese Seite braucht JavaScript. Bitte schalte es in deinem Browser ein.</p></section></noscript>
+
+<!--vr--><nav class="wrap brotkrumen" aria-label="Brotkrumen"><a href="./#helfer">Alle Helfer</a><span aria-hidden="true">/</span><span>Rechner</span></nav>
+<section class="wrap intro geschenk-intro">
+<span class="eyebrow">Rechner</span>
+<h1>Lohnt sich das? Rechne selbst nach</h1>
+<p>Ob sich ein Helfer lohnt, hängt davon ab, wie du lebst. Darum hat fast jede Empfehlung auf MYLE einen eigenen Rechner.</p><p>Hier findest du alle 16 Rechner auf einen Blick. Die Zahlen auf den Karten sind mit den Startwerten gerechnet. Im Rechner stellst du ein, wie du lebst. Dann siehst du, wie viel Zeit und Geld du im Jahr sparst und nach wie vielen Monaten sich der Kauf bezahlt macht.</p>
+<ul class="geschenk-sprung"><li><a class="chip" href="#gruppe-zeit">Spart Zeit</a></li><li><a class="chip" href="#gruppe-geld">Spart Geld</a></li><li><a class="chip" href="#gruppe-muehe">Spart Mühe</a></li><li><a class="chip" href="haushalts-check">Haushalts-Check: Was passt zu mir?</a></li></ul>
+</section>
+<section class="wrap p-block geschenk-gruppe" id="gruppe-zeit" aria-labelledby="gruppe-zeit-titel">
+<h2 class="p-titel" id="gruppe-zeit-titel">Diese Helfer sparen vor allem Zeit</h2>
+<p class="p-intro">Sortiert nach den Stunden, die im Jahr zusammenkommen.</p>
+<div class="karten rechner-karten">
+<a class="karte geschenk" href="mini-geschirrspueler#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/mini-geschirrspueler-400.webp" srcset="/bilder/kacheln/mini-geschirrspueler-400.webp 400w, /bilder/kacheln/mini-geschirrspueler-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 90 Std. im Jahr</span>
+<span class="karte-name">Lohnt sich ein Mini-Geschirrspüler?</span>
+<span class="karte-zeile">Spült für dich, auch ohne Platz für eine große Spülmaschine.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="airfryer#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/airfryer-400.webp" srcset="/bilder/kacheln/airfryer-400.webp 400w, /bilder/kacheln/airfryer-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 50 Std. im Jahr</span>
+<span class="karte-name">Lohnt sich ein Airfryer?</span>
+<span class="karte-zeile">Ab auf die Couch, und danach fast kein Abwasch.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="saugroboter#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/saugroboter-400.webp" srcset="/bilder/kacheln/saugroboter-400.webp 400w, /bilder/kacheln/saugroboter-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 50 Std. im Jahr</span>
+<span class="karte-name">Lohnt sich ein Saug- und Wischroboter?</span>
+<span class="karte-zeile">Putzt, während du bei der Arbeit bist.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="kuechenmaschine-kochfunktion#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kuechenmaschine-kochfunktion-400.webp" srcset="/bilder/kacheln/kuechenmaschine-kochfunktion-400.webp 400w, /bilder/kacheln/kuechenmaschine-kochfunktion-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 35 Std. im Jahr</span>
+<span class="karte-name">Lohnt sich eine Küchenmaschine mit Kochfunktion?</span>
+<span class="karte-zeile">Rührt und kocht für dich. Du machst etwas anderes.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="waschtrockner#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/waschtrockner-400.webp" srcset="/bilder/kacheln/waschtrockner-400.webp 400w, /bilder/kacheln/waschtrockner-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 30 Std. im Jahr</span>
+<span class="karte-name">Lohnt sich ein Waschtrockner?</span>
+<span class="karte-zeile">Morgens rein, abends gewaschen und trocken.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="reiskocher#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/reiskocher-400.webp" srcset="/bilder/kacheln/reiskocher-400.webp 400w, /bilder/kacheln/reiskocher-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 17 Std. im Jahr</span>
+<span class="karte-name">Lohnt sich ein Reiskocher?</span>
+<span class="karte-zeile">Knopf drücken, er macht den Rest.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="akkusauger#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/akkusauger-400.webp" srcset="/bilder/kacheln/akkusauger-400.webp 400w, /bilder/kacheln/akkusauger-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 15 Std. im Jahr</span>
+<span class="karte-name">Lohnt sich ein Akku-Staubsauger?</span>
+<span class="karte-zeile">Von der Wand nehmen, saugen, zurückhängen.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="reinigungsbuerste#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/reinigungsbuerste-400.webp" srcset="/bilder/kacheln/reinigungsbuerste-400.webp 400w, /bilder/kacheln/reinigungsbuerste-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 9 Std. im Jahr</span>
+<span class="karte-name">Lohnt sich eine elektrische Reinigungsbürste?</span>
+<span class="karte-zeile">Schrubbt für dich. Du stehst dabei aufrecht.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="kuechenmaschine#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kuechenmaschine-400.webp" srcset="/bilder/kacheln/kuechenmaschine-400.webp 400w, /bilder/kacheln/kuechenmaschine-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 8 Std. im Jahr</span>
+<span class="karte-name">Lohnt sich eine Küchenmaschine zum Kneten?</span>
+<span class="karte-zeile">Knetet und rührt für dich. Deine Hände sind frei.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a></div>
+</section>
+<section class="wrap p-block geschenk-gruppe" id="gruppe-geld" aria-labelledby="gruppe-geld-titel">
+<h2 class="p-titel" id="gruppe-geld-titel">Diese Helfer sparen vor allem Geld</h2>
+<p class="p-intro">Sortiert nach den Euro, die im Jahr zusammenkommen.</p>
+<div class="karten rechner-karten">
+<a class="karte geschenk" href="balkonkraftwerk#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/balkonkraftwerk-400.webp" srcset="/bilder/kacheln/balkonkraftwerk-400.webp 400w, /bilder/kacheln/balkonkraftwerk-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 175 € im Jahr</span>
+<span class="karte-name">Lohnt sich ein Balkonkraftwerk?</span>
+<span class="karte-zeile">Tagsüber eigener Strom, jedes Jahr eine kleinere Stromrechnung.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="kaffeevollautomat#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kaffeevollautomat-400.webp" srcset="/bilder/kacheln/kaffeevollautomat-400.webp 400w, /bilder/kacheln/kaffeevollautomat-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 125 € im Jahr</span>
+<span class="karte-name">Lohnt sich ein Kaffeevollautomat?</span>
+<span class="karte-zeile">Frisch gemahlener Kaffee und Cappuccino auf Knopfdruck, ganz ohne Kapseln.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="sparduschkopf#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/sparduschkopf-400.webp" srcset="/bilder/kacheln/sparduschkopf-400.webp 400w, /bilder/kacheln/sparduschkopf-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 90 € im Jahr</span>
+<span class="karte-name">Lohnt sich ein Sparduschkopf?</span>
+<span class="karte-zeile">Bei jeder Dusche weniger warmes Wasser, gleich lange duschen.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="thermostate#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/thermostate-400.webp" srcset="/bilder/kacheln/thermostate-400.webp 400w, /bilder/kacheln/thermostate-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 90 € im Jahr</span>
+<span class="karte-name">Lohnen sich smarte Heizkörper-Thermostate?</span>
+<span class="karte-zeile">Warm, wenn du heimkommst. Runtergedreht, wenn du weg bist.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="kindle#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kindle-400.webp" srcset="/bilder/kacheln/kindle-400.webp 400w, /bilder/kacheln/kindle-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart ca. 55 € im Jahr</span>
+<span class="karte-name">Lohnt sich ein E-Reader?</span>
+<span class="karte-zeile">Tausende Bücher in einer Hand, jedes in Sekunden da.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a></div>
+</section>
+<section class="wrap p-block geschenk-gruppe" id="gruppe-muehe" aria-labelledby="gruppe-muehe-titel">
+<h2 class="p-titel" id="gruppe-muehe-titel">Diese Helfer sparen vor allem Mühe</h2>
+<p class="p-intro">In Stunden und Euro bringen sie wenig. Dafür nehmen sie dir Arbeit ab.</p>
+<div class="karten rechner-karten">
+<a class="karte geschenk" href="wassersprudler#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/wassersprudler-400.webp" srcset="/bilder/kacheln/wassersprudler-400.webp 400w, /bilder/kacheln/wassersprudler-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart Mühe</span>
+<span class="karte-name">Lohnt sich ein Wassersprudler?</span>
+<span class="karte-zeile">Sprudel aus dem Wasserhahn. Nie mehr Kästen tragen.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="stretchdeckel#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/stretchdeckel-400.webp" srcset="/bilder/kacheln/stretchdeckel-400.webp 400w, /bilder/kacheln/stretchdeckel-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">spart Mühe</span>
+<span class="karte-name">Lohnen sich Stretchdeckel?</span>
+<span class="karte-zeile">Drüberziehen, dicht. Nie wieder Folie, die klebt.</span>
+<span class="karte-fuss"><span class="mehr">Selbst nachrechnen</span></span>
+</div>
+</a></div>
+</section>
+<p class="wrap geschenk-hinweis">Die Stunden und Euro sind Schätzungen mit den Startwerten der Rechner. Womit ich rechne, steht unter jedem Rechner.</p>
+<section class="wrap p-block" id="fragen" aria-labelledby="fragen-titel">
+<h2 class="p-titel" id="fragen-titel">Fragen und Antworten</h2>
+<div class="faq"><details class="frage"><summary>Wie rechnen die Rechner?</summary><p>Jeder Rechner vergleicht, wie viel Zeit und Geld dich eine Arbeit heute kostet, mit dem Aufwand, wenn das Gerät sie übernimmt. Bei manchen Geräten rechnet er auch laufende Kosten wie Strom mit ein. Womit ich rechne, steht unter jedem Rechner.</p></details><details class="frage"><summary>Für welchen Haushalt gelten die Startwerte?</summary><p>Die Startwerte sind typische Werte. Unter manchen Reglern stehen kleine Zahlen: der Durchschnitt für Haushalte mit 1, 2, 3 und 4 oder mehr Personen. Ein Tipp darauf übernimmt den Wert.</p></details><details class="frage"><summary>Wann hat sich ein Gerät bezahlt gemacht?</summary><p>Der Rechner teilt den Kaufpreis durch das, was du pro Monat sparst. Gesparte Zeit zählt dabei nur mit, wenn du einstellst, was dir eine Stunde Freizeit wert ist. Bei 0 € zählt nur echtes Geld.</p></details></div>
+</section>
+<section class="wrap p-block" id="newsletter"><div data-newsletter=""></div></section><!--/vr-->
+</main>
+
+<div id="fuss"><!--vr--><footer>
+<div class="wrap"><p class="notice">* Werbelink: Kaufst du darüber, bekomme ich eine kleine Provision. Der Preis bleibt für dich gleich. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. Alle Ersparnisse sind Schätzungen.</p></div>
+<div class="wrap fuss-zeile">
+<span>© 2026 MYLE</span>
+<nav aria-label="Rechtliches"><a href="./">Startseite</a><a href="geschenke">Geschenkideen</a><a href="ratgeber">Ratgeber</a><a href="rechner">Alle Rechner</a><a href="haushalts-check">Haushalts-Check</a><a href="impressum">Impressum</a><a href="datenschutz">Datenschutz</a></nav>
+</div>
+</footer><!--/vr--></div>
+
+<script src="einstellungen.js?v=20261129a" defer></script>
+<script src="produkte.js?v=20261129a" defer></script>
+<script src="rechner.js?v=20261129a" defer></script>
+<script src="rechner-seite.js?v=20261129a" defer></script>
+<script src="app.js?v=20261129a" defer></script>
+</body>
+</html>

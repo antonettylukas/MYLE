@@ -16,6 +16,7 @@ const STROM_QUELLEN = " Les lettres sur le curseur du prix de l’électricité\
 const RECHNER = {
   saugroboter: {
     mit: "un robot aspirateur laveur",
+    frage: "Un robot aspirateur laveur, ça vaut le coup\u202f?",
     felder: [
       { id: "m2", label: "Quelle est la surface de votre logement\u202f?", min: 20, max: 200, step: 5, wert: 70, einheit: "m²", schnitt: [73, 103, 114, 129] },
       { id: "saugen", label: "Combien de fois passez-vous l’aspirateur par semaine\u202f?", min: 0, max: 7, step: 1, wert: 2, einheit: "×" },
@@ -58,6 +59,7 @@ const RECHNER = {
 
   airfryer: {
     mit: "une friteuse sans huile",
+    frage: "Une friteuse sans huile, ça vaut le coup\u202f?",
     felder: [
       { id: "bisher", label: "Avec quoi cuisinez-vous aujourd’hui\u202f?", typ: "auswahl", wert: "pfanne",
         optionen: [
@@ -105,6 +107,7 @@ const RECHNER = {
 
   buerste: {
     mit: "une brosse de nettoyage électrique",
+    frage: "Une brosse de nettoyage électrique, ça vaut le coup\u202f?",
     felder: [
       { id: "putzen", label: "Combien de fois nettoyez-vous la salle de bain, la douche ou le carrelage\u202f?", min: 0, max: 7, step: 1, wert: 1, einheit: "× par semaine" },
       { id: "dauer", label: "Combien de temps cela prend-il aujourd’hui\u202f?", min: 10, max: 120, step: 5, wert: 40, einheit: "min" }
@@ -132,6 +135,7 @@ const RECHNER = {
 
   deckel: {
     mit: "des couvercles extensibles",
+    frage: "Des couvercles extensibles, ça vaut le coup\u202f?",
     felder: [
       { id: "bisher", label: "Avec quoi couvrez-vous aujourd’hui\u202f?", typ: "auswahl", wert: "folie",
         optionen: [
@@ -169,6 +173,7 @@ const RECHNER = {
 
   kindle: {
     mit: "une liseuse",
+    frage: "Une liseuse, ça vaut le coup\u202f?",
     felder: [
       { id: "buecher", label: "Combien de livres lisez-vous par an\u202f?", min: 1, max: 60, step: 1, wert: 12, einheit: "livres" },
       { id: "preisBuch", label: "Combien vous coûte un livre en moyenne\u202f?", min: 8, max: 30, step: 1, wert: 14, einheit: "€" },
@@ -200,6 +205,7 @@ const RECHNER = {
 
   waschtrockner: {
     mit: "une lavante-séchante",
+    frage: "Une lavante-séchante, ça vaut le coup\u202f?",
     felder: [
       { id: "ladungen", label: "Combien de fois faites-vous une lessive par semaine\u202f?", min: 1, max: 10, step: 1, wert: 3, einheit: "× par semaine", schnitt: [2, 3, 3.5, 4] },
       { id: "buegeln", label: "Combien de vêtements repassez-vous par semaine\u202f?", min: 0, max: 20, step: 1, wert: 4, einheit: "vêtements" },
@@ -229,6 +235,7 @@ const RECHNER = {
 
   akkusauger: {
     mit: "un aspirateur balai sans fil",
+    frage: "Un aspirateur balai sans fil, ça vaut le coup\u202f?",
     felder: [
       { id: "m2", label: "Quelle est la surface de votre logement\u202f?", min: 20, max: 200, step: 5, wert: 70, einheit: "m²", schnitt: [73, 103, 114, 129] },
       { id: "saugen", label: "Combien de fois passez-vous l’aspirateur par semaine\u202f?", min: 0, max: 7, step: 1, wert: 2, einheit: "×" },
@@ -259,6 +266,7 @@ const RECHNER = {
 
   reiskocher: {
     mit: "un cuiseur à riz",
+    frage: "Un cuiseur à riz, ça vaut le coup\u202f?",
     felder: [
       { id: "bisher", label: "Comment cuisez-vous le riz aujourd’hui\u202f?", typ: "auswahl", wert: "topf",
         optionen: [
@@ -299,6 +307,7 @@ const RECHNER = {
 
   kaffeevollautomat: {
     mit: "une machine à café automatique",
+    frage: "Une machine à café automatique, ça vaut le coup\u202f?",
     felder: [
       { id: "tassen", label: "Combien de tasses de capsules buvez-vous par jour ?", hinweis: "Tout le foyer ensemble. Si vous ne buvez pas de café en capsules, réglez sur 0.", min: 0, max: 10, step: 1, wert: 2, einheit: "tasses par jour" },
       { id: "sorte", label: "Quelles capsules sont-ce le plus souvent ?", typ: "auswahl", wert: "marke",
@@ -348,6 +357,7 @@ const RECHNER = {
   },
   kochfunktion: {
     mit: "un robot cuiseur",
+    frage: "Un robot cuiseur, ça vaut le coup\u202f?",
     felder: [
       { id: "bisher", label: "Que cuisinez-vous le plus souvent ?", typ: "auswahl", wert: "gemischt",
         optionen: [
@@ -396,6 +406,7 @@ const RECHNER = {
 
   kneten: {
     mit: "un robot pâtissier",
+    frage: "Un robot pâtissier, ça vaut le coup\u202f?",
     felder: [
       { id: "bisher", label: "Comment faites-vous la pâte aujourd’hui ?", typ: "auswahl", wert: "hand",
         optionen: [
@@ -438,6 +449,7 @@ const RECHNER = {
 
   sprudler: {
     mit: "une machine à eau pétillante",
+    frage: "Une machine à eau pétillante, ça vaut le coup\u202f?",
     felder: [
       { id: "bisher", label: "Quelle eau pétillante achetez-vous aujourd’hui ?", typ: "auswahl", wert: "discount",
         optionen: [
@@ -472,6 +484,7 @@ const RECHNER = {
   },
   geschirrspueler: {
     mit: "un lave-vaisselle de table",
+    frage: "Un lave-vaisselle de table, ça vaut le coup\u202f?",
     felder: [
       { id: "mal", label: "Combien de fois faites-vous la vaisselle à la main par semaine ?", min: 1, max: 14, step: 1, wert: 7, einheit: "× par semaine" },
       { id: "minuten", label: "Combien de temps cela vous prend-il à chaque fois ?", hinweis: "Sans les grandes casseroles et poêles, vous les lavez toujours à la main.", min: 5, max: 60, step: 5, wert: 20, einheit: "minutes" }
@@ -500,6 +513,7 @@ const RECHNER = {
 
   balkonkraftwerk: {
     mit: "un kit solaire de balcon",
+    frage: "Un kit solaire de balcon, ça vaut le coup\u202f?",
     preisLabel: "Combien coûte votre kit ?",
     preisHinweis: "Le prix actuel est indiqué sur Amazon. Avec batterie, indiquez ici seulement le prix des panneaux.",
     kaufpreis: w => w.preis + w.speicher,
@@ -565,6 +579,7 @@ const RECHNER = {
   },
   sparduschkopf: {
     mit: "un pommeau économique",
+    frage: "Un pommeau de douche économique, ça vaut le coup\u202f?",
     felder: [
       { id: "warm", label: "Comment l’eau de votre douche est-elle chauffée ?", typ: "auswahl", wert: "heizung",
         optionen: [
@@ -603,6 +618,7 @@ const RECHNER = {
   },
   thermostate: {
     mit: "des têtes thermostatiques connectées",
+    frage: "Des têtes thermostatiques connectées, ça vaut le coup\u202f?",
     preisLabel: "Combien coûte une tête thermostatique\u202f?",
     preisHinweis: "Le prix actuel est indiqué sur Amazon. Je le multiplie par le nombre de vos radiateurs.",
     kaufpreis: w => w.preis * w.heizkoerper + w.zentrale,

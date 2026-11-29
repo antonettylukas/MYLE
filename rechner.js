@@ -16,6 +16,7 @@
                 extra            ein zusätzlicher Satz (optional)
   annahmen    Erklärung, womit gerechnet wird. Wird unter dem Rechner gezeigt.
   mit         Für den Knopf "Ergebnis teilen": "Mit ... spare ich ..."
+  frage       Die Frage, die der Rechner beantwortet. Steht als Überschrift über dem Rechner und in der Rechner-Übersicht (myle.life/rechner).
 */
 
 // Durchschnittlicher Strompreis pro Land, als Marken am Strompreis-Regler (Quellen in STROM_QUELLEN)
@@ -29,6 +30,7 @@ const STROM_QUELLEN = " Die Kürzel am Strompreis-Regler: Deutschland 37 Cent pr
 const RECHNER = {
   saugroboter: {
     mit: "einem Saug- und Wischroboter",
+    frage: "Lohnt sich ein Saug- und Wischroboter?",
     felder: [
       { id: "m2", label: "Wie groß ist deine Wohnung?", min: 20, max: 200, step: 5, wert: 70, einheit: "m²", schnitt: [73, 103, 114, 129] },
       { id: "saugen", label: "Wie oft saugst du pro Woche?", min: 0, max: 7, step: 1, wert: 2, einheit: "×" },
@@ -71,6 +73,7 @@ const RECHNER = {
 
   airfryer: {
     mit: "einem Airfryer",
+    frage: "Lohnt sich ein Airfryer?",
     felder: [
       { id: "bisher", label: "Womit kochst du bisher?", typ: "auswahl", wert: "pfanne",
         optionen: [
@@ -118,6 +121,7 @@ const RECHNER = {
 
   buerste: {
     mit: "einer elektrischen Putzbürste",
+    frage: "Lohnt sich eine elektrische Reinigungsbürste?",
     felder: [
       { id: "putzen", label: "Wie oft putzt du Bad, Dusche oder Fliesen?", min: 0, max: 7, step: 1, wert: 1, einheit: "× pro Woche" },
       { id: "dauer", label: "Wie lange dauert das bisher?", min: 10, max: 120, step: 5, wert: 40, einheit: "Min." }
@@ -145,6 +149,7 @@ const RECHNER = {
 
   deckel: {
     mit: "Stretchdeckeln",
+    frage: "Lohnen sich Stretchdeckel?",
     felder: [
       { id: "bisher", label: "Womit deckst du bisher ab?", typ: "auswahl", wert: "folie",
         optionen: [
@@ -182,6 +187,7 @@ const RECHNER = {
 
   kindle: {
     mit: "einem E-Reader",
+    frage: "Lohnt sich ein E-Reader?",
     felder: [
       { id: "buecher", label: "Wie viele Bücher liest du pro Jahr?", min: 1, max: 60, step: 1, wert: 12, einheit: "Bücher" },
       { id: "preisBuch", label: "Was kostet ein Buch bei dir im Schnitt?", min: 8, max: 30, step: 1, wert: 14, einheit: "€" },
@@ -213,6 +219,7 @@ const RECHNER = {
 
   waschtrockner: {
     mit: "einem Waschtrockner",
+    frage: "Lohnt sich ein Waschtrockner?",
     felder: [
       { id: "ladungen", label: "Wie oft wäschst du pro Woche?", min: 1, max: 10, step: 1, wert: 3, einheit: "× pro Woche", schnitt: [2, 3, 3.5, 4] },
       { id: "buegeln", label: "Wie viele Teile bügelst du pro Woche?", min: 0, max: 20, step: 1, wert: 4, einheit: "Teile" },
@@ -242,6 +249,7 @@ const RECHNER = {
 
   akkusauger: {
     mit: "einem Akku-Staubsauger",
+    frage: "Lohnt sich ein Akku-Staubsauger?",
     felder: [
       { id: "m2", label: "Wie groß ist deine Wohnung?", min: 20, max: 200, step: 5, wert: 70, einheit: "m²", schnitt: [73, 103, 114, 129] },
       { id: "saugen", label: "Wie oft saugst du pro Woche?", min: 0, max: 7, step: 1, wert: 2, einheit: "×" },
@@ -272,6 +280,7 @@ const RECHNER = {
 
   reiskocher: {
     mit: "einem Reiskocher",
+    frage: "Lohnt sich ein Reiskocher?",
     felder: [
       { id: "bisher", label: "Wie kochst du Reis bisher?", typ: "auswahl", wert: "topf",
         optionen: [
@@ -312,6 +321,7 @@ const RECHNER = {
 
   kaffeevollautomat: {
     mit: "einem Kaffeevollautomaten",
+    frage: "Lohnt sich ein Kaffeevollautomat?",
     felder: [
       { id: "tassen", label: "Wie viele Tassen aus Kapseln trinkt ihr am Tag?", hinweis: "Alle zusammen. Trinkt ihr keinen Kapselkaffee, stell 0 ein.", min: 0, max: 10, step: 1, wert: 2, einheit: "Tassen pro Tag" },
       { id: "sorte", label: "Welche Kapseln sind es meistens?", typ: "auswahl", wert: "marke",
@@ -361,6 +371,7 @@ const RECHNER = {
   },
   kochfunktion: {
     mit: "einer Küchenmaschine mit Kochfunktion",
+    frage: "Lohnt sich eine Küchenmaschine mit Kochfunktion?",
     felder: [
       { id: "bisher", label: "Was kochst du meistens?", typ: "auswahl", wert: "gemischt",
         optionen: [
@@ -409,6 +420,7 @@ const RECHNER = {
 
   kneten: {
     mit: "einer Küchenmaschine",
+    frage: "Lohnt sich eine Küchenmaschine zum Kneten?",
     felder: [
       { id: "bisher", label: "Wie machst du Teig bisher?", typ: "auswahl", wert: "hand",
         optionen: [
@@ -451,6 +463,7 @@ const RECHNER = {
 
   sprudler: {
     mit: "einem Wassersprudler",
+    frage: "Lohnt sich ein Wassersprudler?",
     felder: [
       { id: "bisher", label: "Welches Sprudelwasser kaufst du bisher?", typ: "auswahl", wert: "discount",
         optionen: [
@@ -485,6 +498,7 @@ const RECHNER = {
   },
   geschirrspueler: {
     mit: "einem Mini-Geschirrspüler",
+    frage: "Lohnt sich ein Mini-Geschirrspüler?",
     felder: [
       { id: "mal", label: "Wie oft spülst du pro Woche von Hand?", min: 1, max: 14, step: 1, wert: 7, einheit: "× pro Woche" },
       { id: "minuten", label: "Wie lange brauchst du jeweils dafür?", hinweis: "Ohne große Töpfe und Pfannen, die spülst du weiter von Hand.", min: 5, max: 60, step: 5, wert: 20, einheit: "Minuten" }
@@ -513,6 +527,7 @@ const RECHNER = {
 
   balkonkraftwerk: {
     mit: "einem Balkonkraftwerk",
+    frage: "Lohnt sich ein Balkonkraftwerk?",
     preisLabel: "Was kostet dein Set?",
     preisHinweis: "Den aktuellen Preis siehst du bei Amazon. Mit Speicher stell hier nur ein, was die Module kosten.",
     kaufpreis: w => w.preis + w.speicher,
@@ -578,6 +593,7 @@ const RECHNER = {
   },
   sparduschkopf: {
     mit: "einem Sparduschkopf",
+    frage: "Lohnt sich ein Sparduschkopf?",
     felder: [
       { id: "warm", label: "Wie wird euer Duschwasser warm?", typ: "auswahl", wert: "heizung",
         optionen: [
@@ -616,6 +632,7 @@ const RECHNER = {
   },
   thermostate: {
     mit: "smarten Heizkörper-Thermostaten",
+    frage: "Lohnen sich smarte Heizkörper-Thermostate?",
     preisLabel: "Was kostet ein Thermostat?",
     preisHinweis: "Den aktuellen Preis siehst du bei Amazon. Ich rechne ihn mal die Zahl deiner Heizkörper.",
     kaufpreis: w => w.preis * w.heizkoerper + w.zentrale,

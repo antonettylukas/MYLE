@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- „Mich nicht zählen“: myle.life/?nicht-zaehlen merkt sich in diesem Browser, dass er nicht in die Besucherstatistik soll
+     (für Lukas' eigene Geräte, klappt auch mit VPN). Dann blockt eine Sicherheitsregel das Statistik-Skript von Cloudflare.
+     myle.life/?wieder-zaehlen nimmt das zurück. Browser, die von Programmen gesteuert werden (Prüf-Browser der Agenten), zählen nie,
+     ebenso Linux-Computer mit Zeitzone ausserhalb Europas (so sehen die Cloud-Browser der Agenten aus). -->
+<script>(function(){var n=navigator,b=!!n.webdriver||/Headless/i.test(n.userAgent)||/Linux x86_64/.test(n.platform)&&!/Android/.test(n.userAgent)&&!/^Europe\//.test((Intl.DateTimeFormat().resolvedOptions().timeZone)||""),q=location.search,k="myle-nicht-zaehlen";try{if(/[?&]nicht-zaehlen(=|&|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]wieder-zaehlen(=|&|$)/.test(q))localStorage.removeItem(k);b=b||!!localStorage.getItem(k)}catch(e){}if(b){var m=document.createElement("meta");m.httpEquiv="Content-Security-Policy";m.content="script-src 'self' 'unsafe-inline'";document.head.appendChild(m)}})();</script>
+<!-- Hell oder dunkel: Hat man den Schalter oben rechts benutzt, gilt die gemerkte Wahl (localStorage „myle-design“),
+     sonst folgt die Seite dem Browser. Steht so weit oben, damit die Seite gleich in der richtigen Farbe erscheint. -->
+<script>try{var d=localStorage.getItem("myle-design");if(d==="hell"||d==="dunkel")document.documentElement.setAttribute("data-theme",d==="dunkel"?"dark":"light")}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Is it worth it? All household helper calculators · MYLE</title>
+<!-- Die Seite hat ein eigenes helles und dunkles Design. Die zwei Zeilen sagen Browsern und Dunkel-Erweiterungen
+     (zum Beispiel Dark Reader oder dem Nachtmodus von Brave), dass sie die Farben nicht selbst umrechnen sollen. -->
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#b5d9c9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1614" media="(prefers-color-scheme: dark)">
+<meta name="darkreader-lock">
+<meta name="description" content="All calculators for household helpers: robot vacuum, air fryer, plug-in solar kit and more. Set your values and see how much time and money you save.">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="Is it worth it? All household helper calculators">
+<meta property="og:description" content="All calculators for household helpers: robot vacuum, air fryer, plug-in solar kit and more. Set your values and see how much time and money you save.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://myle.life/en/rechner">
+<meta property="og:site_name" content="MYLE">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://myle.life/bilder/vorschau/index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://myle.life/en/rechner">
+<link rel="alternate" hreflang="de" href="https://myle.life/rechner">
+<link rel="alternate" hreflang="en" href="https://myle.life/en/rechner">
+<link rel="alternate" hreflang="fr" href="https://myle.life/fr/rechner">
+<link rel="alternate" hreflang="it" href="https://myle.life/it/rechner">
+<link rel="alternate" hreflang="x-default" href="https://myle.life/rechner">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../schriften/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../schriften/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=20261129a">
+
+<!--vr:24c48ae24200dfa8--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://myle.life/en/rechner#seite","url":"https://myle.life/en/rechner","name":"Is it worth it? All household helper calculators","description":"All calculators for household helpers: robot vacuum, air fryer, plug-in solar kit and more. Set your values and see how much time and money you save.","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://myle.life/en/#website","url":"https://myle.life/en/","name":"MYLE"},"breadcrumb":{"@id":"https://myle.life/en/rechner#brotkrumen"},"author":{"@type":"Person","@id":"https://myle.life/#lukas","name":"Lukas","url":"https://myle.life/en/#ueber-mich"}},{"@type":"BreadcrumbList","@id":"https://myle.life/en/rechner#brotkrumen","itemListElement":[{"@type":"ListItem","position":1,"name":"All helpers","item":"https://myle.life/en/"},{"@type":"ListItem","position":2,"name":"Is it worth it? Work it out yourself","item":"https://myle.life/en/rechner"}]},{"@type":"FAQPage","@id":"https://myle.life/en/rechner#fragen","url":"https://myle.life/en/rechner","inLanguage":"en","mainEntity":[{"@type":"Question","name":"How do the calculators work?","acceptedAnswer":{"@type":"Answer","text":"Each calculator compares how much time and money a job costs you today with the effort when the device takes it over. For some devices it also includes running costs such as electricity. What I calculate with is listed under each calculator."}},{"@type":"Question","name":"Which household do the starting values fit?","acceptedAnswer":{"@type":"Answer","text":"The starting values are typical values. Under some sliders there are small numbers: the average for households with 1, 2, 3 and 4 or more people. Tap one to use that value."}},{"@type":"Question","name":"When has a device paid for itself?","acceptedAnswer":{"@type":"Answer","text":"The calculator divides the purchase price by what you save per month. Time saved only counts if you set what an hour of free time is worth to you. At €0, only real money counts."}}]}]}</script><!--/vr-->
+</head>
+<!-- Diese Seite füllt sich aus rechner-seite.js (Texte), produkte.js und rechner.js (Rechner). -->
+<body data-seite="rechner-liste">
+<div id="kopf"><!--vr--><header class="top"><div class="wrap">
+<a class="logo" href="./"><span class="logo-name">MYLE</span><span class="logo-spruch"><b>m</b>ake <b>y</b>our <b>l</b>ife <b>e</b>asier</span></a>
+<nav aria-label="Main menu"><a href="./#helfer">All helpers</a><a href="ratgeber">Guides</a><a href="./#ueber-mich">About me</a><a href="#newsletter">Newsletter</a><button type="button" class="design-schalter" role="switch" aria-checked="false" aria-label="Dark mode">
+<span class="ds-spur ds-hell"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-spur ds-dunkel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span>
+<span class="ds-knopf"><span class="ds-sonne"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-mond"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span></span></button><div class="sprache">
+<button type="button" class="sprache-knopf" aria-expanded="false" aria-controls="sprache-liste" aria-label="EN, Language: English"><span class="flagge flagge-en" aria-hidden="true"></span><span class="sprache-code">EN</span><svg class="sprache-pfeil" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"></path></svg></button>
+<ul class="sprache-liste" id="sprache-liste" hidden="">
+<li><a href="/rechner" lang="de" hreflang="de"><span class="flagge flagge-de" aria-hidden="true"></span><span>Deutsch</span></a></li>
+<li><a href="/en/rechner" lang="en" hreflang="en" aria-current="true"><span class="flagge flagge-en" aria-hidden="true"></span><span>English</span></a></li>
+<li><a href="/fr/rechner" lang="fr" hreflang="fr"><span class="flagge flagge-fr" aria-hidden="true"></span><span>Français</span></a></li>
+<li><a href="/it/rechner" lang="it" hreflang="it"><span class="flagge flagge-it" aria-hidden="true"></span><span>Italiano</span></a></li>
+</ul>
+</div></nav>
+</div></header><!--/vr--></div>
+
+<main id="rechnerseite">
+  <noscript><section class="wrap leer"><p><strong>Is it worth it? Work it out yourself</strong></p><p>This page needs JavaScript. Please switch it on in your browser.</p></section></noscript>
+
+<!--vr--><nav class="wrap brotkrumen" aria-label="Breadcrumb"><a href="./#helfer">All helpers</a><span aria-hidden="true">/</span><span>Calculators</span></nav>
+<section class="wrap intro geschenk-intro">
+<span class="eyebrow">Calculators</span>
+<h1>Is it worth it? Work it out yourself</h1>
+<p>Whether a helper is worth it depends on how you live. That's why almost every recommendation on MYLE has its own calculator.</p><p>Here you'll find all 12 calculators at a glance. The numbers on the cards are worked out with the starting values. In the calculator you set how you live. Then you see how much time and money you save a year and after how many months the purchase has paid for itself.</p>
+<ul class="geschenk-sprung"><li><a class="chip" href="#gruppe-zeit">Saves time</a></li><li><a class="chip" href="#gruppe-geld">Saves money</a></li><li><a class="chip" href="#gruppe-muehe">Saves effort</a></li><li><a class="chip" href="haushalts-check">Household check: what suits me?</a></li></ul>
+</section>
+<section class="wrap p-block geschenk-gruppe" id="gruppe-zeit" aria-labelledby="gruppe-zeit-titel">
+<h2 class="p-titel" id="gruppe-zeit-titel">These helpers mainly save time</h2>
+<p class="p-intro">Sorted by the hours that add up over a year.</p>
+<div class="karten rechner-karten">
+<a class="karte geschenk" href="airfryer#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/airfryer-400.webp" srcset="/bilder/kacheln/airfryer-400.webp 400w, /bilder/kacheln/airfryer-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. 50 h a year</span>
+<span class="karte-name">Is an air fryer worth it?</span>
+<span class="karte-zeile">Off to the sofa, and almost no washing-up afterwards.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="saugroboter#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/saugroboter-400.webp" srcset="/bilder/kacheln/saugroboter-400.webp 400w, /bilder/kacheln/saugroboter-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. 50 h a year</span>
+<span class="karte-name">Is a robot vacuum and mop worth it?</span>
+<span class="karte-zeile">Cleans while you're at work.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="waschtrockner#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/waschtrockner-400.webp" srcset="/bilder/kacheln/waschtrockner-400.webp 400w, /bilder/kacheln/waschtrockner-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. 30 h a year</span>
+<span class="karte-name">Is a washer dryer worth it?</span>
+<span class="karte-zeile">In in the morning, washed and dry by the evening.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="reiskocher#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/reiskocher-400.webp" srcset="/bilder/kacheln/reiskocher-400.webp 400w, /bilder/kacheln/reiskocher-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. 17 h a year</span>
+<span class="karte-name">Is a rice cooker worth it?</span>
+<span class="karte-zeile">Press the button, it does the rest.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="akkusauger#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/akkusauger-400.webp" srcset="/bilder/kacheln/akkusauger-400.webp 400w, /bilder/kacheln/akkusauger-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. 15 h a year</span>
+<span class="karte-name">Is a cordless vacuum worth it?</span>
+<span class="karte-zeile">Take it off the wall, vacuum, hang it back.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="kuechenmaschine#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kuechenmaschine-400.webp" srcset="/bilder/kacheln/kuechenmaschine-400.webp 400w, /bilder/kacheln/kuechenmaschine-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. 8 h a year</span>
+<span class="karte-name">Is a stand mixer worth it?</span>
+<span class="karte-zeile">It kneads and mixes for you. Your hands are free.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a></div>
+</section>
+<section class="wrap p-block geschenk-gruppe" id="gruppe-geld" aria-labelledby="gruppe-geld-titel">
+<h2 class="p-titel" id="gruppe-geld-titel">These helpers mainly save money</h2>
+<p class="p-intro">Sorted by the euros that add up over a year.</p>
+<div class="karten rechner-karten">
+<a class="karte geschenk" href="kaffeevollautomat#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kaffeevollautomat-400.webp" srcset="/bilder/kacheln/kaffeevollautomat-400.webp 400w, /bilder/kacheln/kaffeevollautomat-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. €125 a year</span>
+<span class="karte-name">Is a bean-to-cup machine worth it?</span>
+<span class="karte-zeile">Freshly ground coffee and cappuccino at the push of a button, with no capsules at all.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="sparduschkopf#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/sparduschkopf-400.webp" srcset="/bilder/kacheln/sparduschkopf-400.webp 400w, /bilder/kacheln/sparduschkopf-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. €90 a year</span>
+<span class="karte-name">Is a water-saving shower head worth it?</span>
+<span class="karte-zeile">Less hot water with every shower, same length of shower.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="thermostate#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/thermostate-400.webp" srcset="/bilder/kacheln/thermostate-400.webp 400w, /bilder/kacheln/thermostate-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. €90 a year</span>
+<span class="karte-name">Are smart radiator thermostats worth it?</span>
+<span class="karte-zeile">Warm when you get home. Turned down when you're out.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="kindle#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/kindle-400.webp" srcset="/bilder/kacheln/kindle-400.webp 400w, /bilder/kacheln/kindle-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves approx. €55 a year</span>
+<span class="karte-name">Is an e-reader worth it?</span>
+<span class="karte-zeile">Thousands of books in one hand, each one there in seconds.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a></div>
+</section>
+<section class="wrap p-block geschenk-gruppe" id="gruppe-muehe" aria-labelledby="gruppe-muehe-titel">
+<h2 class="p-titel" id="gruppe-muehe-titel">These helpers mainly save effort</h2>
+<p class="p-intro">In hours and euros they don't add up to much. But they take work off your hands.</p>
+<div class="karten rechner-karten">
+<a class="karte geschenk" href="wassersprudler#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/wassersprudler-400.webp" srcset="/bilder/kacheln/wassersprudler-400.webp 400w, /bilder/kacheln/wassersprudler-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves effort</span>
+<span class="karte-name">Is a sparkling water maker worth it?</span>
+<span class="karte-zeile">Sparkling water from the tap. Never carry crates again.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a>
+<a class="karte geschenk" href="stretchdeckel#rechner">
+<div class="karte-bild"><img src="/bilder/kacheln/stretchdeckel-400.webp" srcset="/bilder/kacheln/stretchdeckel-400.webp 400w, /bilder/kacheln/stretchdeckel-800.webp 800w" sizes="(max-width: 640px) 92vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div>
+<div class="karte-text">
+<span class="geschenk-spart">saves effort</span>
+<span class="karte-name">Are stretch lids worth it?</span>
+<span class="karte-zeile">Pull it over, sealed. Never again film that sticks to itself.</span>
+<span class="karte-fuss"><span class="mehr">Work it out yourself</span></span>
+</div>
+</a></div>
+</section>
+<p class="wrap geschenk-hinweis">The hours and euros are estimates using the calculators' starting values. What I calculate with is listed under each calculator.</p>
+<section class="wrap p-block" id="fragen" aria-labelledby="fragen-titel">
+<h2 class="p-titel" id="fragen-titel">Questions and answers</h2>
+<div class="faq"><details class="frage"><summary>How do the calculators work?</summary><p>Each calculator compares how much time and money a job costs you today with the effort when the device takes it over. For some devices it also includes running costs such as electricity. What I calculate with is listed under each calculator.</p></details><details class="frage"><summary>Which household do the starting values fit?</summary><p>The starting values are typical values. Under some sliders there are small numbers: the average for households with 1, 2, 3 and 4 or more people. Tap one to use that value.</p></details><details class="frage"><summary>When has a device paid for itself?</summary><p>The calculator divides the purchase price by what you save per month. Time saved only counts if you set what an hour of free time is worth to you. At €0, only real money counts.</p></details></div>
+</section>
+<section class="wrap p-block" id="newsletter"><div data-newsletter=""></div></section><!--/vr-->
+</main>
+
+<div id="fuss"><!--vr--><footer>
+<div class="wrap"><p class="notice">* Advertising link: if you buy through it, I get a small commission. The price stays the same for you. As an Amazon Associate I earn from qualifying purchases. All savings are estimates.</p></div>
+<div class="wrap fuss-zeile">
+<span>© 2026 MYLE</span>
+<nav aria-label="Legal"><a href="./">Home</a><a href="geschenke">Gift ideas</a><a href="ratgeber">Guides</a><a href="rechner">All calculators</a><a href="haushalts-check">Household check</a><a href="impressum">Legal notice</a><a href="datenschutz">Privacy policy</a></nav>
+</div>
+</footer><!--/vr--></div>
+
+<script src="einstellungen.js?v=20261129a" defer></script>
+<script src="produkte.js?v=20261129a" defer></script>
+<script src="rechner.js?v=20261129a" defer></script>
+<script src="rechner-seite.js?v=20261129a" defer></script>
+<script src="../app.js?v=20261129a" defer></script>
+</body>
+</html>

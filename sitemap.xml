@@ -33,6 +33,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/geschenke"/>
   </url>
   <url>
+    <loc>https://myle.life/haushalts-check</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/haushalts-check"/>
+  </url>
+  <url>
     <loc>https://myle.life/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/"/>
@@ -153,6 +161,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/ratgeber"/>
   </url>
   <url>
+    <loc>https://myle.life/rechner</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/rechner"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/rechner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/rechner"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/rechner"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/rechner"/>
+  </url>
+  <url>
     <loc>https://myle.life/reinigungsbuerste</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/reinigungsbuerste"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/reinigungsbuerste"/>
@@ -263,6 +279,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/geschenke"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/geschenke"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/geschenke"/>
+  </url>
+  <url>
+    <loc>https://myle.life/en/haushalts-check</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/haushalts-check"/>
   </url>
   <url>
     <loc>https://myle.life/en/</loc>
@@ -385,6 +409,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/ratgeber"/>
   </url>
   <url>
+    <loc>https://myle.life/en/rechner</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/rechner"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/rechner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/rechner"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/rechner"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/rechner"/>
+  </url>
+  <url>
     <loc>https://myle.life/en/reinigungsbuerste</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/reinigungsbuerste"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/reinigungsbuerste"/>
@@ -495,6 +527,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/geschenke"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/geschenke"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/geschenke"/>
+  </url>
+  <url>
+    <loc>https://myle.life/fr/haushalts-check</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/haushalts-check"/>
   </url>
   <url>
     <loc>https://myle.life/fr/</loc>
@@ -617,6 +657,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/ratgeber"/>
   </url>
   <url>
+    <loc>https://myle.life/fr/rechner</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/rechner"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/rechner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/rechner"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/rechner"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/rechner"/>
+  </url>
+  <url>
     <loc>https://myle.life/fr/reinigungsbuerste</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/reinigungsbuerste"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/reinigungsbuerste"/>
@@ -727,6 +775,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/geschenke"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/geschenke"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/geschenke"/>
+  </url>
+  <url>
+    <loc>https://myle.life/it/haushalts-check</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/haushalts-check"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/haushalts-check"/>
   </url>
   <url>
     <loc>https://myle.life/it/</loc>
@@ -847,6 +903,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/ratgeber"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/ratgeber"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/ratgeber"/>
+  </url>
+  <url>
+    <loc>https://myle.life/it/rechner</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myle.life/rechner"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myle.life/en/rechner"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://myle.life/fr/rechner"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://myle.life/it/rechner"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myle.life/rechner"/>
   </url>
   <url>
     <loc>https://myle.life/it/reinigungsbuerste</loc>
