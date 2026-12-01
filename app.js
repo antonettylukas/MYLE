@@ -1574,10 +1574,6 @@
     // Passende Ratgeber (Feld produkt in ratgeber.js, kurz in ratgeber-kurz.js), unter Fragen und Antworten
     const alleRatgeber = typeof RATGEBER_KURZ !== "undefined" ? RATGEBER_KURZ : [];
     const passendeRatgeber = alleRatgeber.filter(x => x.produkt === p.id || (x.weitereProdukte || []).includes(p.id));
-    // Bis einschließlich 30.11.2026 steht der Black-Friday-Ratgeber auf jeder Produktseite (Versuch V4, Marketing 16.11.).
-    // Am 1.12. diesen Block wieder löschen und vorrendern.js laufen lassen.
-    const bf = alleRatgeber.find(x => x.id === "black-friday-echte-angebote");
-    if (bf && !passendeRatgeber.includes(bf) && new Date() < new Date("2026-12-01T00:00:00+01:00")) passendeRatgeber.push(bf);
     const spruenge = [
       ms.length && ["#modelle", t("Preisklassen", "Price ranges")],
       r && ["#rechner", t("Rechner", "Calculator")],
