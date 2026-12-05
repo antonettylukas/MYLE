@@ -1981,8 +1981,7 @@ const PRODUKTE = [
         hinweis: "Stiftung Warentest ne l’a pas encore testée, le modèle précédent Laifen Wave y a obtenu « bien » (note 2,2, numéro 12/2024). Elle n’a pas de port USB-C sur le manche et se recharge uniquement sans fil sur sa station.",
         link: amazon("laifen wave pro"),
         alternativen: [
-          { name: "Philips Sonicare 5500", preis: 80, text: "Vainqueur actuel du test chez Stiftung Warentest (« bien », note 1,7, numéro 12/2025). Elle vous avertit quand vous appuyez trop fort et a deux modes.", link: amazon("philips sonicare 5500") },
-          { name: "Oral-B iO Series 3N", preis: 70, text: "A été vainqueur du test chez Stiftung Warentest (« bien », note 1,9, numéro 12/2024). Un anneau lumineux vous montre quand vous appuyez trop fort. Trois modes, sans appli.", link: amazon("oral-b io series 3n") }
+          { name: "Philips Sonicare 5500", preis: 80, text: "Vainqueur actuel du test chez Stiftung Warentest (« bien », note 1,7, numéro 12/2025). Elle vous avertit quand vous appuyez trop fort et a deux modes.", link: amazon("philips sonicare 5500") }
         ]
       },
       {

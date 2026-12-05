@@ -586,6 +586,11 @@ const RECHNER = {
           { wert: "heizung", label: "By the heating, for example gas" },
           { wert: "strom", label: "With electricity (instantaneous heater, boiler)" }
         ] },
+      { id: "zaehler", label: "Do you pay for water by how much you use?", typ: "auswahl", wert: "ja",
+        optionen: [
+          { wert: "ja", label: "Yes, I have a water meter" },
+          { wert: "nein", label: "No, a fixed charge or no charge" }
+        ] },
       { id: "jetzt", label: "How much does your shower head let through now?", hinweis: "Let the shower run into a bucket for 30 seconds and multiply the litres by two.", min: 9, max: 20, step: 0.5, wert: 12, einheit: "litres per minute" },
       { id: "duschen", label: "How many showers are taken in your home per week?", hinweis: "Everyone together: if two people shower four times each, that's 8.", min: 1, max: 35, step: 1, wert: 8, einheit: "× per week" },
       { id: "minuten", label: "How long does the water run when showering?", hinweis: "Typically 5 to 10 minutes (surveys in Germany and Switzerland).", min: 2, max: 15, step: 1, wert: 8, einheit: "minutes" }
@@ -593,19 +598,19 @@ const RECHNER = {
     berechne(w) {
       const NEU = 8.5;                                  // Liter pro Minute, die drei Modelle liegen im Test bei 8,2 bis 8,8
       const KWH_PRO_LITER = 0.03;                       // Duschwasser von kalt auf etwa 37 Grad bringen
-      const ENERGIE = { heizung: 0.12, strom: 0.37 };   // € pro kWh
-      const WASSER = 0.004;                             // Wasser und Abwasser, € pro Liter
+      const ENERGIE = { heizung: 0.095, strom: 0.31 };  // € pro kWh in Großbritannien: Ofgem-Preisdeckel Oktober bis Dezember 2026, Gas 7,97p, Strom 26,3p, 1 £ etwa 1,19 €
+      const WASSER = 0.0057;                            // Wasser und Abwasser mit Wasserzähler, € pro Liter: England 2026/27 je nach Versorger 4,20 bis 5,50 £ pro m³, gerechnet mit 4,80 £
       const literJahr = (w.jetzt - NEU) * w.minuten * w.duschen * 52;
       const gerundet = Math.round(literJahr / 100) * 100;
       return {
         minutenProWoche: 0,
-        euroProMonat: (literJahr * (KWH_PRO_LITER * ENERGIE[w.warm] + WASSER)) / 12,
+        euroProMonat: (literJahr * (KWH_PRO_LITER * ENERGIE[w.warm] + (w.zaehler === "nein" ? 0 : WASSER))) / 12,
         extra: `That's around ${gerundet.toLocaleString("en-GB")} litres less hot water a year.`,
         vorherTitel: "Old shower head",
         vorher: [
           `Around ${Math.round(w.jetzt * w.minuten)} litres of hot water per shower (${String(w.jetzt)} litres per minute, ${w.minuten} minutes)`,
           w.warm === "strom" ? "Every litre is heated with electricity" : "The heating warms every litre",
-          "You pay for water and sewage for every litre"
+          w.zaehler === "nein" ? "Water and sewage cost the same, however much you use" : "With a water meter you pay for water and sewage for every litre"
         ],
         nachher: [
           `Around ${Math.round(NEU * w.minuten)} litres per shower (${String(NEU)} litres per minute, ${w.minuten} minutes)`,
@@ -614,7 +619,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "I compare your current shower head with a water-saving one that lets through 8.5 litres per minute. That's how much the three models here let through in the Stiftung Warentest test, 8.2 to 8.8 litres. Older shower heads often let through 10 to 15 litres per minute; I start at 12. A typical shower lasts 5 to 10 minutes: in a Civey survey for t-online (Germany, 2023) that is the largest group, in Berlin more than two thirds are done within 10 minutes (Berliner Wasserbetriebe, Berlin's water utility, 2023), and in Switzerland the average is 5.5 minutes, 7.6 with hair washing (GFS Zürich, 2024). I start at 8 minutes. If you shower for longer than 15 minutes, you save correspondingly more. For showers per week I start at 8: in Germany a household has 2 people on average (Federal Statistical Office, microcensus 2025), and most people do not shower every day (surveys by Civey for t-online, by the Link Institute for Galaxus and by Berliner Wasserbetriebe, all 2023). So I cautiously assume four showers each. Heating one litre of shower water from cold to about 37 degrees takes around 0.03 kWh. For electricity I calculate with 37 cents per kWh (German Association of Energy and Water Industries BDEW, August 2026), for the heating with the gas price of around 12 cents (Federal Statistical Office and BDEW, 2026). Water and sewage together cost about €4 per cubic metre, so 0.4 cents per litre. All prices apply to Germany; the result is a rough figure. You don't save time: you shower as long as before."
+    annahmen: "I compare your current shower head with a water-saving one that lets through 8.5 litres per minute. That's how much the three models here let through in the Stiftung Warentest test, 8.2 to 8.8 litres. Older shower heads often let through 10 to 15 litres per minute; I start at 12. A typical shower lasts 5 to 10 minutes: in a Civey survey for t-online (Germany, 2023) that is the largest group, in Berlin more than two thirds are done within 10 minutes (Berliner Wasserbetriebe, Berlin's water utility, 2023), and in Switzerland the average is 5.5 minutes, 7.6 with hair washing (GFS Zürich, 2024). I start at 8 minutes. If you shower for longer than 15 minutes, you save correspondingly more. For showers per week I start at 8: in Germany a household has 2 people on average (Federal Statistical Office, microcensus 2025), and most people do not shower every day (surveys by Civey for t-online, by the Link Institute for Galaxus and by Berliner Wasserbetriebe, all 2023). So I cautiously assume four showers each. Heating one litre of shower water from cold to about 37 degrees takes around 0.03 kWh. The prices apply to Great Britain. For electricity I calculate with 26.3p per kWh, about 31 cents, for the heating with the gas price of 7.97p, about 9.5 cents (Ofgem price cap, October to December 2026). With a water meter, water and sewage together cost £4.20 to £5.50 per cubic metre, depending on the company (Severn Trent, Thames Water and United Utilities, 2026/27); I calculate with £4.80, about €5.70, so 0.57 cents per litre. Without a water meter your water bill stays the same; then you only save the energy for heating the water. The result is a rough figure. You don't save time: you shower as long as before."
   },
   thermostate: {
     mit: "smart radiator thermostats",

@@ -2003,7 +2003,6 @@ const PRODUKTE = [
         link: amazon("laifen wave pro"),
         alternativen: [
           { name: "Philips Sonicare 5500", preis: 80, text: "Attuale vincitore del test di Stiftung Warentest (“buono”, voto 1,7, numero 12/2025). Ti avvisa quando premi troppo e ha due modalità.", link: amazon("philips sonicare 5500") },
-          { name: "Oral-B iO Series 3N", preis: 70, text: "È stato vincitore del test di Stiftung Warentest (“buono”, voto 1,9, numero 12/2024). Un anello luminoso ti mostra quando premi troppo. Tre modalità, senza app.", link: amazon("oral-b io series 3n") },
           { name: "Laifen Wave", preis: 80, text: "Il modello precedente, più economico, “buono” per Stiftung Warentest (voto 2,2, numero 12/2024). Però non ha il sensore di pressione.", link: amazon("laifen wave") }
         ]
       },
