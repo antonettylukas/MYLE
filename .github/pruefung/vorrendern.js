@@ -46,7 +46,7 @@ function starteServer(mitVr) {
 }
 
 // ---------- Im Browser: die fertigen Teile der Seite herausholen und JSON-LD bauen ----------
-function holeTeile(SITE) {
+function holeTeile({ SITE, ERST }) {
   // Videos, Rechner und Newsletter bleiben leer: Sie funktionieren nur mit JavaScript, und die Videobilder
   // wären viel zu groß. Für den Text der Seite spielen sie keine Rolle.
   const leeren = el => {
@@ -81,7 +81,9 @@ function holeTeile(SITE) {
     graph = [
       { ...website, alternateName: S.slogan ? `${S.name} – ${S.slogan}` : undefined, description: meta("description"),
         inLanguage: lang, publisher: { "@id": person["@id"] } },
-      { ...person, image: foto ? new URL(foto.getAttribute("src"), url).href : undefined }
+      { ...person, image: foto ? new URL(foto.getAttribute("src"), url).href : undefined },
+      { "@type": "Organization", "@id": `${SITE}/#organisation`, name: S.name, url: `${SITE}/`, logo: { "@type": "ImageObject", url: `${SITE}/apple-touch-icon.png` },
+        description: meta("description"), founder: { "@id": person["@id"] } }
     ];
   } else {
     const h1 = text(document.querySelector("main h1"));
@@ -96,6 +98,16 @@ function holeTeile(SITE) {
       { "@type": "BreadcrumbList", "@id": `${url}#brotkrumen`, itemListElement: [
         { "@type": "ListItem", position: 1, name: text(document.querySelector(".brotkrumen a")), item: start },
         { "@type": "ListItem", position: 2, name: h1, item: url }] },
+      typ === "ratgeber" ? (() => {
+        // Article-Schema für Ratgeber (Ahrefs 5.12.): Erstveröffentlichung aus erstveroeffentlicht.json (einmal aus Git erzeugt), Änderung aus „Zuletzt geprüft“.
+        const slug = new URL(url).pathname.replace(/^\/(en|fr|it)\//, "/").slice(1);
+        const veroeff = ERST[slug];
+        if (!veroeff) throw new Error(`erstveroeffentlicht.json: Eintrag für ${slug} fehlt`);
+        const geaendert = (document.querySelector(".geprueft time, .geprueft-datum") || { getAttribute: () => undefined }).getAttribute("datetime");
+        return { "@type": "Article", "@id": `${url}#artikel`, headline: h1, url, inLanguage: lang, mainEntityOfPage: { "@id": `${url}#seite` },
+          image: meta("og:image") || undefined, datePublished: veroeff, dateModified: geaendert && geaendert > veroeff ? geaendert : veroeff, author: person,
+          publisher: { "@type": "Organization", "@id": `${SITE}/#organisation`, name: S.name, url: `${SITE}/`, logo: { "@type": "ImageObject", url: `${SITE}/apple-touch-icon.png` } } };
+      })() : null,
       fragen.length ? { "@type": "FAQPage", "@id": `${url}#fragen`, url, inLanguage: lang, mainEntity: fragen } : null
     ].filter(Boolean);
   }
@@ -157,7 +169,7 @@ async function main() {
 
   const rendere = async ([datei, { adresse }]) => {
     const { page, fehler } = await laden(kontext, leer.basis + new URL(adresse).pathname);
-    const teile = await page.evaluate(holeTeile, SITE);
+    const teile = await page.evaluate(holeTeile, { SITE, ERST: JSON.parse(fs.readFileSync(path.join(__dirname, "erstveroeffentlicht.json"), "utf8")) });
     await page.close();
     fehler.forEach(f => probleme.push(`${datei}: Fehler im Browser: ${f}`));
     return teile;
