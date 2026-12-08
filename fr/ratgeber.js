@@ -717,10 +717,11 @@ const RATGEBER = [
   },
   {
     "id": "smarte-thermostate-ersparnis",
+    "seitenTitel": "Têtes connectées : quelle économie ?",
     "produkt": "thermostate",
     "titel": "Combien les têtes thermostatiques connectées font-elles vraiment économiser ?",
     "frage": "Combien les têtes thermostatiques connectées font-elles vraiment économiser ?",
-    "beschreibung": "Ce que disent les tests et les études sur l’économie avec des têtes thermostatiques connectées, de quoi elle dépend, ce qu’elle représente en euros et quand elle est faible.",
+    "beschreibung": "Ce que disent tests et études sur l’économie avec des têtes thermostatiques connectées, de quoi elle dépend et ce qu’elle représente en euros.",
     "kurzantwort": "En général 5 à 10 % de vos frais de chauffage, si elles baissent le chauffage selon un programme quand vous êtes sorti ou que vous dormez. On peut gagner plus si votre chauffage tourne plutôt en continu et que votre logement est mal isolé. Si vous baissez déjà de façon fiable à la main, vous économisez moins, et les promesses des fabricants, jusqu’à 30 %, sont rarement atteintes selon l’ADAC.",
     "abschnitte": [
       {
@@ -896,10 +897,11 @@ const RATGEBER = [
   },
   {
     "id": "balkonkraftwerk-winter",
+    "seitenTitel": "Centrale de balcon en hiver ?",
     "produkt": "balkonkraftwerk",
     "titel": "Une centrale solaire de balcon vaut-elle le coup en hiver ?",
     "frage": "Une centrale solaire de balcon vaut-elle le coup en hiver ?",
-    "beschreibung": "Combien d’électricité une centrale solaire de balcon fournit en hiver, pourquoi vous en consommez presque tout vous-même, ce que changent neige et gel et si une batterie en vaut la peine.",
+    "beschreibung": "Combien d’électricité une centrale solaire de balcon fournit en hiver, ce que changent neige et gel, et si une batterie en vaut la peine.",
     "kurzantwort": "Oui, elle fournit aussi du courant en hiver, mais un jour d’hiver en général seulement un demi à un kilowattheure et demi. De novembre à février, les installations solaires ne produisent qu’environ 10 à 18 % du rendement annuel, un peu plus à la verticale sur un balcon. En revanche, vous consommez presque tout ce courant d’hiver vous-même, et c’est l’année entière qui décide si votre kit est rentable.",
     "abschnitte": [
       {
@@ -1017,10 +1019,11 @@ const RATGEBER = [
   },
   {
     "id": "kaffeevollautomat-ab-wann",
+    "seitenTitel": "Machine à grains : à partir de quand ?",
     "produkt": "kaffeevollautomat",
     "titel": "À partir de quand une machine à café automatique à grains vaut-elle le coup ?",
     "frage": "À partir de quand une machine à café automatique à grains vaut-elle le coup ?",
-    "beschreibung": "À partir de combien de tasses par jour une machine à café automatique à grains devient plus avantageuse que les capsules, ce que coûte une tasse et en combien de temps elle est amortie.",
+    "beschreibung": "À partir de combien de tasses par jour une machine à café à grains devient plus avantageuse que les capsules, et quand elle est amortie.",
     "kurzantwort": "Une machine à café automatique à grains vaut le coup à partir d’environ deux tasses par jour si vous buvez jusqu’ici des capsules de marque. Vous économisez alors, selon mon calculateur, environ 10 € par mois, avec trois tasses environ 18 €. Si vous buvez des capsules bon marché de discounter ou du café filtre, elle ne rapporte guère côté argent. Elle est amortie le plus vite si vous achetez sinon souvent du café en chemin.",
     "abschnitte": [
       {
@@ -1182,7 +1185,7 @@ const RATGEBER = [
     "titel": "Une liseuse Kindle vaut-elle le coup ?",
     "frage": "Une liseuse Kindle vaut-elle le coup ?",
     "beschreibung": "Combien vous économisez sur les livres avec une Kindle, quand elle est amortie, ce qu’elle apporte d’autre et pour qui une autre liseuse convient mieux.",
-    "kurzantwort": "Une Kindle vaut le coup si vous lisez régulièrement, à partir d’environ un livre par mois. Vous économisez alors selon mon calculateur environ 34 à 56 € par an, selon que des classiques gratuits en font partie ou non. La Kindle de base est ainsi amortie après environ trois à quatre ans et demi, avec deux livres par mois après environ deux. Si vous aimez emprunter à la bibliothèque municipale, prenez une autre liseuse : l’Onleihe ne fonctionne pas sur la Kindle.",
+    "kurzantwort": "Une Kindle vaut le coup si vous lisez régulièrement, à partir d’environ un livre par mois. Vous économisez alors selon mon calculateur environ 34 à 56 € par an, selon que des classiques gratuits en font partie ou non. La Kindle de base est ainsi amortie après environ trois à quatre ans et demi, avec deux livres par mois après environ deux. Si vous aimez emprunter à la bibliothèque municipale, prenez une autre liseuse : l’Onleihe, le service de prêt de livres numériques des bibliothèques allemandes, ne fonctionne pas sur la Kindle.",
     "abschnitte": [
       {
         "titel": "Ce que vous économisez à l’achat de livres",

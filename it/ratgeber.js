@@ -717,6 +717,7 @@ const RATGEBER = [
   },
   {
     "id": "smarte-thermostate-ersparnis",
+    "seitenTitel": "Valvole smart: quanto fanno risparmiare?",
     "produkt": "thermostate",
     "titel": "Quanto fanno risparmiare davvero le valvole termostatiche smart?",
     "frage": "Quanto fanno risparmiare davvero le valvole termostatiche smart?",
@@ -1017,10 +1018,11 @@ const RATGEBER = [
   },
   {
     "id": "kaffeevollautomat-ab-wann",
+    "seitenTitel": "Macchina a chicchi: da quando conviene?",
     "produkt": "kaffeevollautomat",
     "titel": "Da quando conviene una macchina da caffè automatica a chicchi?",
     "frage": "Da quando conviene una macchina da caffè automatica a chicchi?",
-    "beschreibung": "Da quante tazze al giorno una macchina da caffè automatica a chicchi conviene rispetto alle capsule, quanto costa una tazza e quanto ci vuole per ripagarla.",
+    "beschreibung": "Da quante tazze al giorno una macchina da caffè a chicchi conviene rispetto alle capsule, quanto costa una tazza e quando si ripaga.",
     "kurzantwort": "Una macchina da caffè automatica a chicchi conviene da circa due tazze al giorno, se finora bevi capsule di marca. Secondo il mio calcolatore risparmi allora circa 10 € al mese, con tre tazze circa 18 €. Se bevi capsule economiche del discount o caffè filtro, a livello di soldi non conviene quasi. Si ripaga più in fretta se altrimenti compri spesso il caffè fuori casa.",
     "abschnitte": [
       {
@@ -1182,7 +1184,7 @@ const RATGEBER = [
     "titel": "Un Kindle conviene?",
     "frage": "Un Kindle conviene?",
     "beschreibung": "Quanto risparmi con un Kindle sull’acquisto dei libri, quando si ripaga, cos’altro porta e per chi un altro e-reader è più adatto.",
-    "kurzantwort": "Un Kindle conviene se leggi con regolarità, da circa un libro al mese. Secondo il mio calcolatore risparmi allora circa 34–56 € all’anno, a seconda che ci siano anche classici gratuiti. Il Kindle base si ripaga così dopo circa tre – quattro anni e mezzo, con due libri al mese dopo circa due. Se ti piace prendere in prestito alla biblioteca comunale, scegli un altro e-reader: l’Onleihe sul Kindle non funziona.",
+    "kurzantwort": "Un Kindle conviene se leggi con regolarità, da circa un libro al mese. Secondo il mio calcolatore risparmi allora circa 34–56 € all’anno, a seconda che ci siano anche classici gratuiti. Il Kindle base si ripaga così dopo circa tre – quattro anni e mezzo, con due libri al mese dopo circa due. Se ti piace prendere in prestito alla biblioteca comunale, scegli un altro e-reader: l’Onleihe, il servizio di prestito di e-book delle biblioteche tedesche, sul Kindle non funziona.",
     "abschnitte": [
       {
         "titel": "Cosa risparmi comprando libri",

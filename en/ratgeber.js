@@ -899,7 +899,7 @@ const RATGEBER = [
     "produkt": "balkonkraftwerk",
     "titel": "Is a plug-in solar system worth it in winter?",
     "frage": "Is a plug-in solar system worth it in winter?",
-    "beschreibung": "How much power a plug-in solar system delivers in winter, why you use almost all of it yourself, what snow and frost mean for it and whether a battery is worth it.",
+    "beschreibung": "How much power a plug-in solar system delivers in winter, why you use almost all of it yourself, what snow and frost mean and whether a battery pays off.",
     "kurzantwort": "Yes, it also delivers power in winter, but on a winter day usually only about half to one and a half kilowatt hours. From November to February, solar systems only produce about 10 to 18 percent of the annual yield, a little more when mounted vertically on a balcony. On the other hand you use the winter power almost entirely yourself, and whether your set pays off is decided over the whole year.",
     "abschnitte": [
       {
@@ -1182,7 +1182,7 @@ const RATGEBER = [
     "titel": "Is a Kindle worth it?",
     "frage": "Is a Kindle worth it?",
     "beschreibung": "How much you save on books with a Kindle, when it has paid for itself, what else it brings and for whom a different e-reader is a better fit.",
-    "kurzantwort": "A Kindle is worth it if you read regularly, from about one book a month. According to my calculator you then save around €34 to €56 a year, depending on whether free classics are among them. The basic Kindle has then paid for itself after about three to four and a half years, and with two books a month after about two. If you like borrowing from the public library, choose a different e-reader: Onleihe does not run on the Kindle.",
+    "kurzantwort": "A Kindle is worth it if you read regularly, from about one book a month. According to my calculator you then save around €34 to €56 a year, depending on whether free classics are among them. The basic Kindle has then paid for itself after about three to four and a half years, and with two books a month after about two. If you like borrowing from the public library, choose a different e-reader: Onleihe, the e-book lending service of German public libraries, does not run on the Kindle.",
     "abschnitte": [
       {
         "titel": "What you save when buying books",
