@@ -1577,6 +1577,7 @@
     const spruenge = [
       ms.length && ["#modelle", t("Preisklassen", "Price ranges")],
       r && ["#rechner", t("Rechner", "Calculator")],
+      p.id === "airfryer" && ["#umrechner", t("Backofen umrechnen", "Oven conversion")],
       p.fragen && p.fragen.length && ["#fragen", t("Fragen und Antworten", "Questions and answers")],
       passendeRatgeber.length && ["#ratgeber", t("Ratgeber", "Guides")]
     ].filter(Boolean);
@@ -1651,6 +1652,22 @@
         <p class="alle-rechner"><a class="text-link" href="rechner">${t("Alle Rechner auf einen Blick", "All calculators at a glance")}</a></p>
       </section>` : "";
 
+    // Umrechner „Backofen-Rezept in den Airfryer“ (Lukas 08.12.2026: als Block auf der Airfryer-Seite, Faustregel aus Faktencheck lauf-0212)
+    const umrechnerBlock = p.id === "airfryer" ? `
+      <section class="wrap p-block" id="umrechner" aria-labelledby="umrechner-titel">
+        <h2 class="p-titel" id="umrechner-titel">${t("Backofen-Rezept in den Airfryer umrechnen", "Convert an oven recipe for the air fryer")}</h2>
+        <p class="p-intro">${t("Gib Temperatur und Zeit aus deinem Backofen-Rezept ein. Du bekommst einen Startwert für deinen Airfryer.", "Enter the temperature and time from your oven recipe. You get a starting point for your air fryer.")}</p>
+        <div class="rechner umrechner">
+          <div class="felder">
+            <div class="feld"><div class="feld-kopf"><label for="umr-temp">${t("Temperatur im Rezept", "Temperature in the recipe")}</label><output id="umr-temp-wert" for="umr-temp">200 °C</output></div><input type="range" id="umr-temp" min="140" max="250" step="5" value="200"></div>
+            <div class="feld"><div class="feld-kopf"><label for="umr-zeit">${t("Zeit im Rezept", "Time in the recipe")}</label><output id="umr-zeit-wert" for="umr-zeit">30 min</output></div><input type="range" id="umr-zeit" min="5" max="120" step="1" value="30"></div>
+          </div>
+          <p class="umr-ergebnis" aria-live="polite"></p>
+          <p class="umr-hinweis">${t("Das ist eine Faustregel zum Start: etwa 20 Grad weniger und etwa ein Fünftel kürzer. Leg das Essen möglichst in einer Schicht in den Korb und füll ihn nicht zu voll. Schüttel oder wende es zwischendurch einmal. Vorheizen ist meist nicht nötig, höchstens ein paar Minuten. Für Tiefkühlware gilt die Regel nicht, nimm dort die Angabe auf der Packung.", "This is a rule of thumb to start with: about 20 degrees lower and about a fifth shorter. Put the food in the basket in a single layer if you can, and do not overfill it. Shake or turn it once halfway. Preheating is usually not needed, a few minutes at most. The rule does not apply to frozen food, so follow the packaging there.")}</p>
+          <p class="umr-quelle">${t("Quellen: Umrechnungsregeln von Instant Pot UK, Arla Foods UK, SBS Food, Tasting Table, der Washington Post und Ideal Home sowie das Airfryer-Kochbuch des Mid and East Antrim Borough Council (2022 bis 2026).", "Sources: conversion rules from Instant Pot UK, Arla Foods UK, SBS Food, Tasting Table, the Washington Post and Ideal Home, and the air fryer cookbook of the Mid and East Antrim Borough Council (2022 to 2026).")}</p>
+        </div>
+      </section>` : "";
+
     const fragenBlock = p.fragen && p.fragen.length ? `
       <section class="wrap p-block" id="fragen" aria-labelledby="fragen-titel">
         <h2 class="p-titel" id="fragen-titel">${t("Fragen und Antworten", "Questions and answers")}</h2>
@@ -1673,10 +1690,22 @@
 
     const ratgeberBlock = ratgeberListe(passendeRatgeber, t("Passende Ratgeber", "Related guides"), false, "ratgeber");
 
-    ziel.innerHTML = hero + sprung + erfBlock + muehBlock + modellBlock + rechnerBlock + fragenBlock + ratgeberBlock + quellenBlock + weitere +
+    ziel.innerHTML = hero + sprung + erfBlock + muehBlock + modellBlock + rechnerBlock + umrechnerBlock + fragenBlock + ratgeberBlock + quellenBlock + weitere +
       `<section class="wrap p-block" id="newsletter"><div data-newsletter></div></section>`;
 
     if (video) baueVideo(p, video, ziel.querySelector("[data-video]"));
+    // Umrechner Backofen -> Airfryer: 20 Grad weniger, ein Fünftel kürzer
+    const umr = ziel.querySelector(".umrechner");
+    if (umr) {
+      const tIn = umr.querySelector("#umr-temp"), zIn = umr.querySelector("#umr-zeit"), erg = umr.querySelector(".umr-ergebnis");
+      const rechne = () => {
+        const tv = Number(tIn.value), zv = Number(zIn.value);
+        umr.querySelector("#umr-temp-wert").textContent = `${tv} °C`;
+        umr.querySelector("#umr-zeit-wert").textContent = `${zv} min`;
+        erg.textContent = t("Stell etwa {t} Grad und {z} Minuten ein. Schau ein paar Minuten früher zum ersten Mal nach.", "Set about {t} degrees and {z} minutes. Check a few minutes earlier the first time.", { t: tv - 20, z: Math.round(zv * 0.8) });
+      };
+      tIn.addEventListener("input", rechne); zIn.addEventListener("input", rechne); rechne();
+    }
     // Umschalter der Gruppen. Der Rechner rechnet dann mit der gewählten Gruppe und umgekehrt.
     let rechnerGruppe = null;
     function zeigeGruppe(gi, vomRechner) {

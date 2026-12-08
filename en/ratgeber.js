@@ -714,5 +714,650 @@ const RATGEBER = [
       { name: "Last year's models, model names and bundles", text: "Anker (November 2025) and Stiftung Warentest on smartphone prices (July 2026) on falling prices after launch, TechRadar (November 2024), netzwelt.de (March 2023) on similar names with a different base station, Which? (November 2023) and CHOICE (November 2026) on bundles" },
       { name: "Further Black Friday guides", text: "Utopia (November 2025) with the WISO analysis, Verbraucherzentrale Südtirol (November 2023) on goods from the Far East, ZDFheute (November 2025) on price alerts, heise online on the EU check and GIGA (November 2026) on the dates and earlier promotions" }
     ]
+  },
+  {
+    "id": "smarte-thermostate-ersparnis",
+    "produkt": "thermostate",
+    "titel": "How much do smart thermostats really save?",
+    "frage": "How much do smart thermostats really save?",
+    "beschreibung": "What tests and studies say about the savings from smart radiator thermostats, what they depend on, what they mean in euros and when they save little.",
+    "kurzantwort": "Usually 5 to 10 percent of your heating costs, if they turn the heating down on a schedule while you are out or asleep. More is possible if your heating has mostly been running all day and your home is poorly insulated. If you already turn it down reliably by hand, you save less, and manufacturer claims of up to 30 percent are rarely reached, according to ADAC.",
+    "abschnitte": [
+      {
+        "titel": "What tests and studies say",
+        "absaetze": [
+          "Independent bodies come to similar figures. The German Environment Agency (Umweltbundesamt) writes that programmable thermostats can save about 10 percent of energy, and co2online puts it at around 10 percent lower heating costs. ADAC reckons with 5 to 8 percent in practice.",
+          "In 2023 Stiftung Warentest tested eleven smart thermostats. For a rather poorly insulated 70 m² flat it calculated savings of around €100 a year.",
+          "A field study by the Karlsruhe Institute of Technology (KIT) came out higher: in apartment buildings where some of the flats got smart thermostats, about 15.5 percent of heat was saved over three winter months, adjusted for the weather. Only a few flats were examined, though, and an industry partner supported the study."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Source",
+            "Savings",
+            "Applies to"
+          ],
+          "zeilen": [
+            [
+              "Umweltbundesamt",
+              "about 10 % energy",
+              "programmable thermostats"
+            ],
+            [
+              "co2online",
+              "around 10 % heating costs",
+              "programmable thermostats"
+            ],
+            [
+              "ADAC",
+              "5 to 8 % heating costs",
+              "smart thermostats in everyday use"
+            ],
+            [
+              "Stiftung Warentest",
+              "around €100 a year",
+              "70 m², rather poorly insulated"
+            ],
+            [
+              "KIT field study",
+              "around 15.5 % heat",
+              "three winter months, small sample"
+            ],
+            [
+              "Manufacturer claims",
+              "up to 30 %",
+              "rarely reached, according to ADAC"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "What it depends on in your home",
+        "absaetze": [
+          "You only save if the thermostats lower the temperature while you are out or asleep. As a rule of thumb, every degree lower saves around 6 percent of heating energy.",
+          "It brings the most if your heating has mostly been running all day, you are often out during the day and your home is poorly insulated. In a well-insulated home, turning down brings less. If you already reliably turn down every radiator yourself, the thermostats mainly save you effort.",
+          "How you pay for heating matters too. With central heating in an apartment building, only part of the costs is shared out by consumption. Then usually only half to a good two thirds of the savings reaches you. I explain how that works in the guide “Are smart thermostats worth it in a rented flat?”."
+        ]
+      },
+      {
+        "titel": "What that means in euros",
+        "absaetze": [
+          "If you pay €1,000 a year for heating, 5 to 10 percent of that is €50 to €100 a year. At €2,000 it is €100 to €200.",
+          "My calculator uses 12 percent if your heating has mostly been running all day. If you sometimes turn it down yourself, it is 8 percent, and if you always turn it down yourself, 4 percent. For the batteries it deducts about €1 per thermostat per year.",
+          "Whether the purchase price pays off quickly depends mainly on how many radiators you fit and how much you save. In its example with five thermostats, ADAC arrives at just under four years, and according to Stiftung Warentest the purchase only pays off in the long run. The convenience, on the other hand, you have from day one."
+        ]
+      },
+      {
+        "titel": "Why some save less than expected",
+        "absaetze": [
+          "A thermostat only saves if you let it work. A field trial in the USA with 1,385 households shows this: there, smart thermostats saved no energy on average, because many people kept overriding the planned temperatures by hand.",
+          "Researchers at TH Köln also write that the thermostats only save if they are used as intended. And ADAC sees them mainly as a gain in comfort, less as a money-saving miracle."
+        ]
+      },
+      {
+        "titel": "How to get more out of them",
+        "absaetze": [
+          "Set one heating schedule for weekdays and one for the weekend, and let it run. If you come home early once, turn it up briefly, and afterwards it carries on as scheduled.",
+          "Lower the temperature when you are out or asleep, but not too far: it should not fall below 16 degrees, otherwise the risk of mould rises.",
+          "Many thermostats notice when the temperature suddenly drops while you air the room, and turn down for a while. The Umweltbundesamt also advises against covering radiators and thermostats with furniture or curtains.",
+          "Then there is comfort: shortly before you get home it is already warm, while you work the heating is turned down, and you can no longer forget it."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "What smart thermostats bring you with your own heating costs, you can work out on my page about radiator thermostats. You will also find my recommendations there, with and without a hub.",
+      "knopf": "To the thermostats with calculator"
+    },
+    "wannNicht": [
+      "You already reliably turn down every radiator when you leave and at night: then you mainly save effort.",
+      "You are at home almost all day: then the schedule mainly lowers the temperature at night, and little is left over.",
+      "Your home is modern and well insulated: then turning down brings less.",
+      "You have underfloor heating: for that you need a wall-mounted room thermostat, radiator thermostats do not fit.",
+      "In your building heating costs are only shared out by floor area: then hardly any of the savings reaches you."
+    ],
+    "fragen": [
+      {
+        "f": "Do smart thermostats save more than programmable ones without an app?",
+        "a": "Most of the saving comes from the heating schedule. Simple programmable thermostats can do that too, and the roughly 10 percent from the Umweltbundesamt and co2online refer to them. Smart models make it more convenient: you change the schedule in the app, and many notice when a window is open."
+      },
+      {
+        "f": "What do the thermostats cost to run?",
+        "a": "Little. They run on batteries, usually two AA per device, which according to manufacturers last up to two years. My calculator deducts about €1 per thermostat per year for that. With some manufacturers, for example tado, individual functions cost a subscription. It is best to check that before buying."
+      },
+      {
+        "f": "Is turning down worthwhile with a heat pump too?",
+        "a": "Only in moderation: with heat pumps the night setback should be moderate, according to ADAC. If the heat pump heats through underfloor heating, you need a wall-mounted room thermostat anyway instead of radiator thermostats."
+      },
+      {
+        "f": "How do I know whether I am really saving?",
+        "a": "Compare your consumption with the previous year, ideally month by month. If you have central heating with remotely readable meters in Germany, you get a consumption report for that every month. Keep in mind that a mild winter saves even without thermostats. A single winter is therefore not yet reliable proof."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Umweltbundesamt: Richtiges Heizen schützt das Klima und den Geldbeutel (November 2026)",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel",
+        "text": "programmable thermostats can save about 10 % of energy, the worse a house is insulated, the more turning down is worth it, heating too little raises the risk of mould, furniture and curtains do not belong in front of radiators and thermostatic valves"
+      },
+      {
+        "name": "co2online: press release on programmable thermostats (October 2023)",
+        "url": "https://www.co2online.de/presse/heizkosten-senken-10-prozent-weniger-durch-programmierbare-thermostate/",
+        "text": "around ten percent lower heating costs with programmable thermostats, tenants need no permission from the landlord for this"
+      },
+      {
+        "name": "ADAC: Smart radiator thermostats (October 2026)",
+        "text": "in practice 5 to 8 percent lower heating costs, mainly worthwhile if rooms stand empty at times or heating demand is high, manufacturer claims of up to 30 percent rarely reached, only turn down moderately with heat pumps, underfloor heating needs room or wall thermostats, in the example with five thermostats paid off after just under four years, two AA batteries, subscription at tado, mainly a gain in comfort"
+      },
+      {
+        "name": "Stiftung Warentest: smart radiator thermostats tested (issue 9/2023), plus reports by IKZ and t-online",
+        "text": "eleven thermostats tested, for a rather poorly insulated 70 m² flat around €100 savings a year, the purchase only pays off in the long run, in well-insulated flats throttling brings less"
+      },
+      {
+        "name": "Karlsruhe Institute of Technology (KIT): Saving heating costs through smart control (April 2023) and working paper by Lennerts and Kropp",
+        "url": "https://www.kit.edu/kit/32405.php",
+        "text": "around 15.5 percent lower heat consumption in three winter months, compared with the consumption expected from previous years, apartment buildings of efficiency class D, small sample, supported by an industry partner"
+      },
+      {
+        "name": "Becker Friedman Institute, University of Chicago: The Human Perils of Scaling Smart Technologies (September 2022)",
+        "url": "https://bfi.uchicago.edu/insight/research-summary/the-human-perils-of-scaling-smart-technologies-evidence-from-field-experiments/",
+        "text": "field trial with 1,385 households, no measurable effect on energy consumption, because users often overrode the planned temperatures by hand"
+      },
+      {
+        "name": "TH Köln and University of Luxembourg: data collection and analysis of heating energy efficiency with smart home technologies (Symposium Energieinnovation, Graz, February 2024)",
+        "text": "savings only if the thermostats are used as intended, more precise statements need longer observation"
+      },
+      {
+        "name": "Verbraucherzentrale Hamburg: Gut geheizt durch den Winter (December 2025)",
+        "url": "https://www.vzhh.de/themen/bauen-wohnen-energie/heizung/gut-geheizt-durch-den-winter",
+        "text": "every degree lower saves about 6 percent of heating energy, it should not be colder than 16 °C, otherwise mould can form"
+      },
+      {
+        "name": "Deutsche Energie-Agentur (dena) and Stiftung Warentest",
+        "text": "around 6 percent less heating energy per degree"
+      },
+      {
+        "name": "Utopia: Smart thermostats, how much you can save (updated 2025)",
+        "text": "the savings depend on how conscientiously you already heat without smart thermostats, and on insulation, two AA batteries per thermostat"
+      },
+      {
+        "name": "Heizkostenverordnung (German heating costs ordinance), § 7",
+        "url": "https://www.gesetze-im-internet.de/heizkostenv/__7.html",
+        "text": "50 to 70 percent of the costs of central heating by consumption, the rest by floor area, details for Austria and Switzerland in the guide on rented flats"
+      },
+      {
+        "name": "My calculator",
+        "text": "12, 8 or 4 percent savings, depending on how you have been heating so far, batteries about €1 per thermostat per year, the assumptions are on the thermostat page below the calculator"
+      },
+      {
+        "name": "Manufacturer information",
+        "text": "batteries up to two years and open-window detection according to eQ-3 (Homematic IP), AVM (FRITZ!), Aqara and Eurotronic"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "balkonkraftwerk-winter",
+    "produkt": "balkonkraftwerk",
+    "titel": "Is a plug-in solar system worth it in winter?",
+    "frage": "Is a plug-in solar system worth it in winter?",
+    "beschreibung": "How much power a plug-in solar system delivers in winter, why you use almost all of it yourself, what snow and frost mean for it and whether a battery is worth it.",
+    "kurzantwort": "Yes, it also delivers power in winter, but on a winter day usually only about half to one and a half kilowatt hours. From November to February, solar systems only produce about 10 to 18 percent of the annual yield, a little more when mounted vertically on a balcony. On the other hand you use the winter power almost entirely yourself, and whether your set pays off is decided over the whole year.",
+    "abschnitte": [
+      {
+        "titel": "How much power comes in winter",
+        "absaetze": [
+          "In winter the sun is low, the days are short and often overcast. A set of around 800 watts therefore usually delivers only about half to one and a half kilowatt hours on a winter day. On a sunny summer day it is many times that.",
+          "Over the months, solar systems in Germany produce only about 10 to 18 percent of the annual yield from November to February, depending on region and orientation. December and January are the weakest months with only about 2 to 4 percent each. Most of it comes from April to September."
+        ]
+      },
+      {
+        "titel": "What that means in euros",
+        "absaetze": [
+          "At an electricity price of 37 cents per kilowatt hour, the German average, half to one and a half kilowatt hours is about 20 to 55 cents a day. Per month that is roughly €5 to €17.",
+          "That sounds small, but in winter almost every kilowatt hour counts in full. What your set delivers is usually used straight away by the fridge, router and the other appliances in the household. Almost nothing goes to the grid in winter, and in Germany you would usually get nothing for it anyway."
+        ]
+      },
+      {
+        "titel": "Vertical on the balcony has an advantage in winter",
+        "absaetze": [
+          "The low winter sun hits steeply mounted modules almost at a right angle. Vertical on the balcony railing you therefore get more out of it in winter than with flat-lying modules, and snow hardly stays on vertical modules.",
+          "Over the whole year, though, vertical modules deliver less than angled ones. For a set with about 900 watts of modules facing south, my calculator uses about 600 kilowatt hours a year on the balcony and about 850 when mounted at an angle."
+        ]
+      },
+      {
+        "titel": "Snow, frost and storms",
+        "absaetze": [
+          "Cold does not harm the modules, they even work slightly better in the cold than in the hot summer. Snow is the bigger problem: if a closed layer of snow lies on the modules, they deliver almost nothing.",
+          "Never scrape snow off with scrapers or shovels, as that can damage the cells. If you can reach it safely, gently push it off with a soft broom, otherwise leave it until it slides off or melts. Do not climb onto a snowy roof.",
+          "Before winter, check that the mount is firmly seated. In the Stiftung Warentest test, the mounts of five of eight sets buckled or broke in a simulated storm.",
+          "Watch out for shade too: with a low sun, neighbouring houses, walls and trees cast much longer shadows in winter than in summer."
+        ]
+      },
+      {
+        "titel": "Is a battery worth it for winter?",
+        "absaetze": [
+          "Hardly. In winter there is rarely any power left over during the day that a battery could take, so on many days it does not fill up. If it stands outside, it charges more slowly or pauses in frost, depending on the model.",
+          "Then there is its own consumption: my calculator deducts 35 kilowatt hours a year for that, because a battery needs a few watts around the clock. Its benefit lies mainly in the summer half of the year, when a lot is left over at midday."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "What a plug-in solar system brings you over the whole year, with and without a battery, you can work out on my plug-in solar page with your own consumption.",
+      "knopf": "To the plug-in solar system with calculator"
+    },
+    "wannNicht": [
+      "You mainly want to save power in winter: a plug-in solar system is too small for that, it delivers most of its power in summer.",
+      "Your modules stand in the shade of neighbouring houses or trees in winter: then hardly any light arrives when the sun is low.",
+      "You are thinking of buying a battery just for winter: in winter there is hardly any power left over for it to store.",
+      "Your balcony faces north: then it is hardly worth it all year round."
+    ],
+    "fragen": [
+      {
+        "f": "Do I have to take the plug-in solar system down in winter?",
+        "a": "No. Frost does not harm the modules, and in winter too it delivers power that you use almost entirely yourself. Before winter, just check that the mount is firmly seated."
+      },
+      {
+        "f": "Should I clear snow off the modules?",
+        "a": "On a balcony railing that is usually not necessary, because hardly any snow stays on vertical modules. If some does lie on them and you can reach it safely, use a soft broom. Hard tools can damage the cells."
+      },
+      {
+        "f": "Why does my set deliver so little in winter?",
+        "a": "The sun is low, the days are short, and it is often cloudy or foggy. On top of that come longer shadows and sometimes snow. That is normal and not a defect. From March the yield rises noticeably again."
+      },
+      {
+        "f": "Does this also apply in Austria and Switzerland?",
+        "a": "The figures here come from Germany. In Austria and Switzerland, different rules for output and registration also apply. They are on my plug-in solar page."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Verbraucherzentrale: Balkonkraftwerk, Solarstrom vom Balkon direkt in die Steckdose (July 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715",
+        "text": "vertical modules cut the peaks in summer and raise the usable yields in the winter half-year, the module must not be damaged or loosened by wind"
+      },
+      {
+        "name": "Energieagentur Ebersberg-München: Fachgespräch Balkonkraftwerke (July 2025)",
+        "url": "https://energieagentur-ebe-m.de/data/dokumente/Fachgespraeche_ab2021/2025_07_08_Stecker_Solar_BH.pdf",
+        "text": "900 watts facing south vertical about 720 kWh a year, angled about 1,020 kWh, the power is largely consumed in the house, small surplus in bad weather, with one or two modules a battery rarely fills up"
+      },
+      {
+        "name": "Stadtwerke Düsseldorf: PV im Winter (October 2025)",
+        "text": "October to March about 23 percent of the annual yield of a roof system, December about 1.5 and January about 2.2 percent, the colder the air, the more efficient, a closed layer of snow almost completely stops generation, snow usually slides off steep roofs"
+      },
+      {
+        "name": "Ökovolt (solar installer): Photovoltaik im Winter (September 2026)",
+        "text": "November to February about 18 percent for a south roof in southern Germany, December and January just under 4 percent each, steep modules deliver more in winter, modules lose about 0.3 to 0.4 percent of output per degree above 25 °C, leave snow alone, no shovels or scrapers, in winter a battery does not fill up on many days, in the cold many batteries charge more slowly"
+      },
+      {
+        "name": "Solantiq: Solarertrag im Winter (March 2026)",
+        "text": "in December 0.5 to 1 kWh per kWp per day, in the chart November to February about 12 percent of the year, steep modules would be ideal for winter, cold slightly raises efficiency, frost does not harm the modules, snow blocks almost completely, never step onto a snowy roof, in winter the battery fills less often"
+      },
+      {
+        "name": "balkon-kraft-werke.de: Balkonkraftwerk im Winter (October 2026) and Speicher im Winter laden (June 2026)",
+        "text": "800-watt set on an overcast January day 0.8 to 1.5 kWh, on a sunny July day 4 to 5 kWh, December and January about 2 to 3 percent of the year each, steep or vertical modules meet the low sun almost at a right angle and snow hardly stays, self-consumption in winter almost always close to 100 percent, do not scrape off, many batteries charge more slowly or pause around freezing"
+      },
+      {
+        "name": "netzwelt: Balkonkraftwerke im Winter (May 2025)",
+        "text": "600-watt set in winter usually 0.3 to 0.8 kWh a day, low temperatures improve efficiency, a layer of snow blocks the light, clear carefully with a soft broom, longer shadows from walls, neighbouring houses and trees in winter"
+      },
+      {
+        "name": "Stiftung Warentest: plug-in solar systems tested (issue 6/2025)",
+        "text": "on a balcony railing 600 to 720 kWh a year, in five of eight sets the mounts buckled or broke in a simulated storm"
+      },
+      {
+        "name": "BDEW (German Association of Energy and Water Industries): Strompreisanalyse August 2026",
+        "url": "https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_082026.pdf",
+        "text": "37 cents per kWh for households in Germany"
+      },
+      {
+        "name": "My calculator",
+        "text": "set with about 900 watts of modules and an 800-watt inverter: facing south vertical on the balcony about 600 kWh a year, angled about 850 kWh, a battery itself needs about 35 kWh a year, the assumptions are on the plug-in solar page below the calculator"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "kaffeevollautomat-ab-wann",
+    "produkt": "kaffeevollautomat",
+    "titel": "When is a bean-to-cup coffee machine worth it?",
+    "frage": "When is a bean-to-cup coffee machine worth it?",
+    "beschreibung": "From how many cups a day a bean-to-cup machine beats capsules, what a cup costs and how long it takes to pay for itself.",
+    "kurzantwort": "A bean-to-cup machine is worth it from about two cups a day if you have been drinking branded capsules. According to my calculator you then save around €10 a month, and with three cups around €18. If you drink cheap supermarket capsules or filter coffee, it hardly pays off money-wise. It pays off fastest if you otherwise often buy coffee on the go.",
+    "abschnitte": [
+      {
+        "titel": "What a cup costs",
+        "absaetze": [
+          "A branded capsule costs around 40 cents. Cheap supermarket capsules are around 20 cents; in the 2025 capsule test by Stiftung Warentest they cost 17 and 19 cents, for example.",
+          "From a bean-to-cup machine, a cup with beans, water and electricity costs about 10 to 20 cents, depending on the beans. My calculator uses 15 cents. Filter coffee is cheaper still, around 11 cents per cup according to Stiftung Warentest.",
+          "Compared with a branded capsule you therefore save around 25 cents per cup, compared with a cheap capsule only about 5 cents. Descaler, cleaner and water filter still have to come off that. My calculator deducts €5 a month for them."
+        ]
+      },
+      {
+        "titel": "From how many cups it pays off",
+        "absaetze": [
+          "This is what is left per month, according to my calculator, if you use the bean-to-cup machine instead of capsules or coffee on the go. Maintenance is already deducted. It does not count milk, because you need it with both."
+        ],
+        "tabelle": {
+          "kopf": [
+            "What you drink now",
+            "Monthly savings according to my calculator"
+          ],
+          "zeilen": [
+            [
+              "1 cup of branded capsules a day",
+              "around €3"
+            ],
+            [
+              "2 cups of branded capsules a day",
+              "around €10"
+            ],
+            [
+              "3 cups of branded capsules a day",
+              "around €18"
+            ],
+            [
+              "2 cups of cheap capsules a day",
+              "nothing"
+            ],
+            [
+              "5 coffees a week on the go",
+              "around €68"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Until the purchase price is back",
+        "absaetze": [
+          "With one cup a day, hardly anything is left, and the purchase price hardly comes back. From two cups of branded capsules it becomes noticeable, from three clearly so. Several cost guides online come to the same conclusion.",
+          "Stiftung Warentest also spread the price of the machine over every cup. For light drinkers a cup from the bean-to-cup machine then costs 39 cents on average, almost as much as a branded capsule. For heavy drinkers it is 19 cents.",
+          "Until the purchase price is back, according to these guides it takes about one and a half to three years at two to three cups a day. My calculator is more cautious: it deducts the whole purchase price, not only the extra over a capsule machine, plus maintenance.",
+          "With the machines on my page that means about three and a half to six and a half years at two cups a day, and about two to just under four at three cups. With good care a bean-to-cup machine often lasts around ten years. From two cups a day you therefore usually get the purchase price back before it has to be replaced."
+        ]
+      },
+      {
+        "titel": "Coffee on the go counts the most",
+        "absaetze": [
+          "If you often buy a coffee at the baker’s or in a café, a bean-to-cup machine pays off much faster. In June 2026 a cappuccino cost on average €3.80 in ten large German cities, according to a study by the coffee retailer Coffee Friend. My calculator cautiously uses €3.50.",
+          "If you make five of them a week at home, you save around €68 a month according to my calculator. Only count the coffees you would really drink at home, though, not meeting friends at the café.",
+          "If you take your coffee in your own cup, the disposable cups drop out too."
+        ]
+      },
+      {
+        "titel": "What else to consider",
+        "absaetze": [
+          "A bean-to-cup machine needs a few handles every day: emptying the grounds and drip tray and rinsing the milk system after milky drinks. Descaling also comes up regularly, and the machine tells you when it is due.",
+          "It also needs space: the machines on my page are 44 to 47 centimetres deep. Measure beforehand whether it fits on your worktop.",
+          "If after some years the pump, grinder or brew unit has to be repaired, that can get expensive. Regular care and descaling help to keep it from coming to that.",
+          "In return it grinds every cup fresh, makes you espresso and cappuccino at the push of a button, and the capsule waste disappears. At two cups a day that is 730 capsules a year."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "What a bean-to-cup machine brings you at your number of cups and when the purchase price is back, you can work out for every machine on my bean-to-cup page.",
+      "knopf": "To the bean-to-cup machine with calculator"
+    },
+    "wannNicht": [
+      "You drink one cup a day at most: then, according to my calculator, hardly anything is left.",
+      "You drink cheap supermarket capsules or filter coffee: then you hardly save any money with a bean-to-cup machine.",
+      "You do not want to look after the machine every day: grounds, drip tray and milk system need a few handles.",
+      "Your worktop is tight: the machines on my page are 44 to 47 centimetres deep."
+    ],
+    "fragen": [
+      {
+        "f": "Is a bean-to-cup machine also worth it compared with filter coffee?",
+        "a": "Not money-wise. According to Stiftung Warentest filter coffee is the cheapest way to make coffee, also because the machine costs little. In return a bean-to-cup machine grinds every cup fresh and makes you espresso and cappuccino at the push of a button."
+      },
+      {
+        "f": "I already have a capsule machine. Is switching worth it?",
+        "a": "From about two cups of branded capsules a day, yes, but you need some patience: until the purchase price is back it takes several years, according to my calculator. If your capsule machine is about to give up anyway, it goes faster, because you save buying a new one."
+      },
+      {
+        "f": "What does maintenance cost?",
+        "a": "My calculator deducts €5 a month for descaler, cleaner and water filter. Depending on the machine and filter it is about €30 to €120 a year, more with a water filter."
+      },
+      {
+        "f": "Do I have to include the milk?",
+        "a": "No. For a cappuccino you need milk with both machines, so my calculator leaves it out. If you have been making cappuccino with milk capsules, you save a little more than shown."
+      },
+      {
+        "f": "Does this also apply in Austria and Switzerland?",
+        "a": "The prices here apply to Germany; in Austria and Switzerland they can differ. For Switzerland the guide geldalltag.ch gives 45 to 90 rappen per capsule and 15 to 30 rappen per cup from beans. There too, a cup from the bean-to-cup machine is clearly cheaper."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Stiftung Warentest: press release of 23 November 2023 (issue 12/2023)",
+        "text": "filter coffee is cheapest, around 11 cents per cup, a bean-to-cup machine only pays off with a lot of coffee: with the price of the machine on average 39 cents per cup for light drinkers and 19 cents for heavy drinkers"
+      },
+      {
+        "name": "Stiftung Warentest: coffee capsules tested (issue 9/2025)",
+        "text": "supermarket capsules at 17 and 19 cents per capsule"
+      },
+      {
+        "name": "Coffee Friend (coffee retailer): cappuccino prices in ten large German cities (June 2026)",
+        "text": "on average 3.80 euros"
+      },
+      {
+        "name": "geldalltag.ch: Kapsel oder Vollautomat? (August 2026)",
+        "text": "capsule 45 to 90 rappen, cup from beans 15 to 30 rappen, from about two to three cups a day the bean-to-cup machine is paid off in two to three years, maintenance 60 to 120 francs a year, repairs to the brew unit or grinder can run into three figures, eight to twelve years with descaling and cleaning"
+      },
+      {
+        "name": "testranking.de: Kaffee-Kostenrechner (July 2026)",
+        "text": "from about two to three cups a day coffee from beans wins, at three cups the extra cost is back after about a year and a half, at one cup it takes much longer, capsule 39 cents"
+      },
+      {
+        "name": "kaffeebewertung.de: Kapselmaschine, Kosten im Vergleich (May 2026)",
+        "text": "Nespresso capsule around 42 cents, beans around 9 cents per cup, filter coffee 8 cents, at two cups a day paid off after about 18 months, at one cup after four years"
+      },
+      {
+        "name": "kostenlupe.de: Kaffeevollautomat Kosten (July 2026)",
+        "text": "beans around 12 cents per cup, maintenance 30 to 60 euros a year, filter coffee only a few cents, a typical repair around 118 euros, with good care around ten years"
+      },
+      {
+        "name": "haltbarkeitsinfo.de: Haltbarkeit von Kaffeevollautomaten (May 2026)",
+        "text": "with proper care on average 8 to 15 years, mid-range 8 to 12, lifespan depends on descaling and cleaning, repairs 50 to 250 euros depending on the defect"
+      },
+      {
+        "name": "Ippen Media (leinetal24): Was ein Kaffee zu Hause kostet (August 2026)",
+        "text": "capsule on average 30 to 45 cents, from the bean-to-cup machine a little over ten cents per cup, the bean-to-cup machine needs the most care and a lot of space"
+      },
+      {
+        "name": "vollebohne.de, vollbohne.de and reparaturoderneu.de (2026)",
+        "text": "prices for capsules, beans, descaler, cleaner and water filter, below about one and a half cups a day a bean-to-cup machine hardly pays off"
+      },
+      {
+        "name": "Manufacturer information and manuals",
+        "text": "daily care, descaling indicator and dimensions according to De'Longhi, Melitta, Siemens and Nivona"
+      },
+      {
+        "name": "My calculator",
+        "text": "branded capsule 40 cents, supermarket capsule 20 cents, cup from the bean-to-cup machine 15 cents, maintenance 5 euros a month, coffee on the go 3.50 euros, milk not counted, the assumptions are on the bean-to-cup page below the calculator"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "kindle-lohnt-sich",
+    "produkt": "kindle",
+    "titel": "Is a Kindle worth it?",
+    "frage": "Is a Kindle worth it?",
+    "beschreibung": "How much you save on books with a Kindle, when it has paid for itself, what else it brings and for whom a different e-reader is a better fit.",
+    "kurzantwort": "A Kindle is worth it if you read regularly, from about one book a month. According to my calculator you then save around €34 to €56 a year, depending on whether free classics are among them. The basic Kindle has then paid for itself after about three to four and a half years, and with two books a month after about two. If you like borrowing from the public library, choose a different e-reader: Onleihe does not run on the Kindle.",
+    "abschnitte": [
+      {
+        "titel": "What you save when buying books",
+        "absaetze": [
+          "In Germany e-books are on average about 20 percent cheaper than the printed book. My calculator uses €14 per book, a mix of paperbacks and hardbacks. That is just under €3 less per book.",
+          "Books you read for free bring more. Many classics are available free, for example in the Kindle store and at Project Gutenberg, and each of them saves the full price.",
+          "This is how much a Kindle saves you per year according to my calculator, and how long it takes until the basic Kindle has paid for itself. It is calculated with €14 per book."
+        ],
+        "tabelle": {
+          "kopf": [
+            "What you read",
+            "Savings per year according to my calculator",
+            "Basic Kindle paid off after"
+          ],
+          "zeilen": [
+            [
+              "6 books a year",
+              "around €17",
+              "a good 9 years"
+            ],
+            [
+              "12 books a year",
+              "around €34",
+              "around 4.5 years"
+            ],
+            [
+              "12 books, 2 of them free",
+              "around €56",
+              "just under 3 years"
+            ],
+            [
+              "24 books, 2 of them free",
+              "around €90",
+              "just under 2 years"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "When it hardly pays off money-wise",
+        "absaetze": [
+          "If you only read a few books a year, it takes many years until the Kindle has paid for itself, according to my calculator. Then you buy it more for comfort than for the money.",
+          "The Paperwhite and Colorsoft cost more, so it takes correspondingly longer. At one book a month with two free classics, the Paperwhite has paid for itself after just under four years according to my calculator.",
+          "You do not need a subscription like Kindle Unlimited for that. It is only worth it if you read a lot and like the selection."
+        ]
+      },
+      {
+        "titel": "What else a Kindle brings",
+        "absaetze": [
+          "A new book is on the device within seconds, with no trip to the shop. My calculator counts 15 minutes per book for that.",
+          "The basic Kindle is lighter than a paperback and holds thousands of books. On holiday your suitcase stays lighter, and your shelf stays free: at twelve books a year that is 30 centimetres and 3.6 kilos less, according to my calculator.",
+          "You set the type as large as you like. With the light you read in bed in the evening without switching on the lamp, but warm light only comes with the Paperwhite.",
+          "E-ink reads similarly to paper. In a study in the journal PLOS ONE, an LCD screen tired the eyes more than e-ink.",
+          "According to Amazon the battery lasts 6 to 12 weeks depending on the model if you read about half an hour a day and Wi-Fi is off."
+        ]
+      },
+      {
+        "titel": "What to know beforehand",
+        "absaetze": [
+          "Books from the public library do not run on the Kindle, because Onleihe does not support it. If you borrow a lot there, a different e-reader is the better choice.",
+          "You cannot lend e-books to friends or resell them. Sharing only works through the family library in your own household.",
+          "E-books from other shops only work without copy protection; you send those to the device with “Send to Kindle” by app or email.",
+          "Images and comics do not look good in greyscale. There are colour devices for that, but they cost more.",
+          "When buying, check whether “with ads” is stated. That version shows offers on the lock screen and the home page and is a little cheaper."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "What a Kindle brings you with your books and when it has paid for itself, you can work out on my Kindle page with your own book price.",
+      "knopf": "To the Kindle with calculator"
+    },
+    "wannNicht": [
+      "You borrow your books from the public library: Onleihe does not run on the Kindle, but it does on a PocketBook or Tolino.",
+      "You only read a few books a year: then, according to my calculator, the Kindle only pays for itself after many years.",
+      "You like passing on books you have read or selling them: that is not possible with e-books.",
+      "You mainly read comics or books with many pictures: they do not look good in greyscale."
+    ],
+    "fragen": [
+      {
+        "f": "Can I read library books on the Kindle?",
+        "a": "No, the Onleihe of the public libraries does not work on the Kindle. With PocketBook and Tolino you borrow directly on the device, with Kobo via the computer."
+      },
+      {
+        "f": "Are there free books for the Kindle?",
+        "a": "Yes, mainly classics whose copyright has expired. You find them free in the Kindle store and at Project Gutenberg, there without registration and without copy protection."
+      },
+      {
+        "f": "Do I need Kindle Unlimited?",
+        "a": "No. It is an optional subscription with a large selection of books. It is only worth it if you read a lot and like the selection. Try it first, there is often a free trial month."
+      },
+      {
+        "f": "How long does the battery last?",
+        "a": "According to Amazon a Kindle lasts 6 to 12 weeks depending on the model if you read about half an hour a day and Wi-Fi is off. With a lot of light and Wi-Fi the battery is empty sooner."
+      },
+      {
+        "f": "Does the calculation also apply in Austria and Switzerland?",
+        "a": "The 20 percent applies to Germany; in Austria and Switzerland the gap can be different. You set the book price in the calculator yourself."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "ZDFheute: E-Book-Reader im Test, mit Kaufberatung (August 2025)",
+        "url": "https://www.zdfheute.de/ratgeber/buch-ebook-reader-test-kaufberatung-100.html",
+        "text": "e-books are on average 20 percent cheaper than printed editions, Onleihe only works with Tolino and PocketBook, the e-paper is easy on the eyes"
+      },
+      {
+        "name": "Perlentaucher and Statista (2016)",
+        "text": "publishers’ rule of thumb: the e-book about 20 percent below the printed book, bestseller e-books in 2016 on average 19 percent below the hardcover"
+      },
+      {
+        "name": "Onleihe: compatibility list for e-book readers (as of August 2017)",
+        "url": "https://cms.onleihe.de/opencms/sites/default/divibib-customer/common/de/eBookReaderKompatibilitaetsliste_Onleihe.pdf",
+        "text": "Kindle readers are a closed system and not compatible, on the Tolino you borrow directly"
+      },
+      {
+        "name": "Quick guide “Onleihe 3 auf dem PocketBook” (ekz)",
+        "url": "https://medienwelten.ekz.de/_files_media/downloads/kurzleitung_-_onleihe_3_auf_dem_pocketbook_2319.pdf",
+        "text": "PocketBook e-readers have direct access to Onleihe"
+      },
+      {
+        "name": "GIGA (October 2025), bluepick and testberichte.de",
+        "text": "Onleihe does not run on any Kindle, because Kindle readers do not support its copy protection, with PocketBook you borrow without a detour via the computer"
+      },
+      {
+        "name": "Court of Justice of the European Union: press release 159/19 on the Tom Kabinet ruling (December 2019)",
+        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2019-12/cp190159de.pdf",
+        "text": "anyone who resells used e-books needs the authors’ consent"
+      },
+      {
+        "name": "GIGA and Macwelt",
+        "text": "you cannot simply pass Kindle books on to friends, sharing only works through the family library in your own household"
+      },
+      {
+        "name": "PLOS ONE: Benedetto et al., E-Readers and Visual Fatigue (December 2013)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0083676",
+        "text": "e-ink reads similarly to paper, an LCD screen tired the eyes more"
+      },
+      {
+        "name": "Project Gutenberg: help for tablets, phones and e-readers",
+        "url": "https://www.gutenberg.org/help/mobile.html",
+        "text": "free e-books without registration and without copy protection, also for the Kindle"
+      },
+      {
+        "name": "GIGA and schieb.de",
+        "text": "public-domain classics are free in the Kindle store"
+      },
+      {
+        "name": "GIGA (August 2025), GSMArena, Liliputing, The eBook Reader, netzwelt and mobiflip",
+        "text": "with Send to Kindle, e-books without copy protection reach the device by app or email, the version with ads shows offers on the lock screen and home page, Kindle Unlimited keeps coming with free months to try"
+      },
+      {
+        "name": "Tests and reports on the Kindle models: Notebookcheck, WinFuture, t-online, t3n, TechRadar, Gizmodo, Tom's Guide, allesebook and ComputerBase",
+        "text": "size and weight, warm light only from the Paperwhite"
+      },
+      {
+        "name": "Tests of the colour e-readers: Der Standard, Galaxus, netzwelt, PC Games Hardware, TechRadar, Expert Reviews, homeandsmart, bluepick, ifun.de, GamePro and mobiflip",
+        "text": "they cost more, good for comics, children’s books and pictures, for plain novels a device without colour is enough"
+      },
+      {
+        "name": "GameStar (August 2024) and SlashGear (October 2025)",
+        "text": "an e-book is usually 1 to 5 MB, so a few thousand books fit on 16 GB"
+      },
+      {
+        "name": "Publisher details at Thalia (October 2026)",
+        "text": "paperbacks of 384 to 400 pages weigh 301 to 318 g and are 2.5 cm thick, for the calculator"
+      },
+      {
+        "name": "Manufacturer information",
+        "text": "battery, light, ads and family library according to Amazon, borrowing via the computer according to Kobo, Onleihe on the Tolino according to a Tolino press release (April 2026)"
+      },
+      {
+        "name": "My calculator",
+        "text": "€14 per book estimated, e-books 20 percent cheaper, free books save the full price, 15 minutes per book for shop or order, paperback 300 g and 2.5 cm, the assumptions are on the Kindle page below the calculator"
+      }
+    ],
+    "geprueft": "2026-12-02"
   }
 ];

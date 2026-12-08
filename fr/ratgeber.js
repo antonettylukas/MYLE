@@ -714,5 +714,650 @@ const RATGEBER = [
       { name: "Modèles de l’année précédente, noms de modèles et lots", text: "Anker (novembre 2025) et Stiftung Warentest sur les prix des smartphones (juillet 2026) sur la baisse des prix après le lancement, TechRadar (novembre 2024), netzwelt.de (mars 2023) sur des noms similaires avec une autre station, Which? (novembre 2023) et CHOICE (novembre 2026) sur les lots" },
       { name: "Autres guides sur le Black Friday", text: "Utopia (novembre 2025) avec l’analyse de WISO, Verbraucherzentrale Südtirol (novembre 2023) sur les marchandises d’Extrême-Orient, ZDFheute (novembre 2025) sur l’alerte de prix, heise online sur le contrôle européen et GIGA (novembre 2026) sur les dates et les promotions précédentes" }
     ]
+  },
+  {
+    "id": "smarte-thermostate-ersparnis",
+    "produkt": "thermostate",
+    "titel": "Combien les têtes thermostatiques connectées font-elles vraiment économiser ?",
+    "frage": "Combien les têtes thermostatiques connectées font-elles vraiment économiser ?",
+    "beschreibung": "Ce que disent les tests et les études sur l’économie avec des têtes thermostatiques connectées, de quoi elle dépend, ce qu’elle représente en euros et quand elle est faible.",
+    "kurzantwort": "En général 5 à 10 % de vos frais de chauffage, si elles baissent le chauffage selon un programme quand vous êtes sorti ou que vous dormez. On peut gagner plus si votre chauffage tourne plutôt en continu et que votre logement est mal isolé. Si vous baissez déjà de façon fiable à la main, vous économisez moins, et les promesses des fabricants, jusqu’à 30 %, sont rarement atteintes selon l’ADAC.",
+    "abschnitte": [
+      {
+        "titel": "Ce que disent les tests et les études",
+        "absaetze": [
+          "Des organismes indépendants arrivent à des valeurs proches. L’Agence fédérale allemande de l’environnement (Umweltbundesamt) indique que des thermostats programmables peuvent économiser environ 10 % d’énergie, co2online parle d’environ 10 % de frais de chauffage en moins. L’ADAC compte 5 à 8 % dans la pratique.",
+          "En 2023, la Stiftung Warentest a testé onze têtes thermostatiques connectées. Pour un logement de 70 m² plutôt mal isolé, elle a calculé une économie d’environ 100 € par an.",
+          "Une étude de terrain de l’Institut de technologie de Karlsruhe (KIT) donne un chiffre plus élevé : dans des immeubles où une partie des logements a reçu des têtes connectées, environ 15,5 % de chaleur ont été économisés sur trois mois d’hiver, corrigés de la météo. Mais seuls quelques logements ont été étudiés, et un partenaire industriel a soutenu l’étude."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Source",
+            "Économie",
+            "Valable pour"
+          ],
+          "zeilen": [
+            [
+              "Umweltbundesamt",
+              "environ 10 % d’énergie",
+              "thermostats programmables"
+            ],
+            [
+              "co2online",
+              "environ 10 % de frais de chauffage",
+              "thermostats programmables"
+            ],
+            [
+              "ADAC",
+              "5 à 8 % de frais de chauffage",
+              "têtes connectées au quotidien"
+            ],
+            [
+              "Stiftung Warentest",
+              "environ 100 € par an",
+              "70 m², plutôt mal isolé"
+            ],
+            [
+              "Étude de terrain du KIT",
+              "environ 15,5 % de chaleur",
+              "trois mois d’hiver, petit échantillon"
+            ],
+            [
+              "Promesses des fabricants",
+              "jusqu’à 30 %",
+              "rarement atteint selon l’ADAC"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "De quoi cela dépend chez vous",
+        "absaetze": [
+          "On n’économise que si les têtes baissent la température pendant que vous êtes sorti ou que vous dormez. En règle générale, chaque degré en moins économise environ 6 % d’énergie de chauffage.",
+          "C’est le plus rentable si votre chauffage tourne plutôt en continu, si vous êtes souvent absent la journée et si votre logement est mal isolé. Dans un logement bien isolé, baisser rapporte moins. Si vous baissez déjà de façon fiable chaque radiateur vous-même, les têtes vous épargnent surtout de la peine.",
+          "La façon dont vous payez le chauffage compte aussi. Avec un chauffage central dans un immeuble, seule une partie des frais est répartie selon la consommation. Dans ce cas, il ne vous revient en général que la moitié à bien deux tiers de l’économie. J’explique comment cela fonctionne dans le guide « Les têtes thermostatiques connectées valent-elles le coup en location ? »."
+        ]
+      },
+      {
+        "titel": "Ce que cela représente en euros",
+        "absaetze": [
+          "Si vous payez 1 000 € par an pour le chauffage, 5 à 10 % représentent 50 à 100 € par an. Pour 2 000 €, cela fait 100 à 200 €.",
+          "Mon calculateur compte 12 % si votre chauffage tourne plutôt en continu. Si vous baissez parfois vous-même, c’est 8 %, et si vous baissez toujours vous-même, 4 %. Pour les piles, il déduit environ 1 € par tête et par an.",
+          "Le fait que le prix d’achat soit vite amorti dépend surtout du nombre de radiateurs équipés et de ce que vous économisez. Dans son exemple avec cinq têtes, l’ADAC arrive à un peu moins de quatre ans, et selon la Stiftung Warentest, l’achat ne s’amortit qu’à long terme. Le confort, lui, vous l’avez dès le premier jour."
+        ]
+      },
+      {
+        "titel": "Pourquoi certains économisent moins que prévu",
+        "absaetze": [
+          "Une tête thermostatique n’économise que si vous la laissez travailler. Un essai de terrain aux États-Unis avec 1 385 foyers le montre : les têtes connectées n’y ont en moyenne pas économisé d’énergie, car beaucoup de gens corrigeaient sans cesse à la main les températures programmées.",
+          "Des chercheurs de la TH Köln écrivent eux aussi que les têtes n’économisent que si on les utilise comme prévu. Et l’ADAC y voit surtout un gain de confort, moins un miracle d’économie."
+        ]
+      },
+      {
+        "titel": "Comment en tirer davantage",
+        "absaetze": [
+          "Réglez un programme de chauffage pour les jours de semaine et un pour le week-end, et laissez-le tourner. Si vous rentrez une fois plus tôt, montez un peu, puis le programme reprend.",
+          "Baissez la température quand vous êtes sorti ou que vous dormez, mais pas trop : elle ne devrait pas descendre sous 16 degrés, sinon le risque de moisissures augmente.",
+          "Beaucoup de têtes remarquent que la température chute d’un coup quand vous aérez, et baissent alors pendant un moment. L’Umweltbundesamt conseille en outre de ne pas couvrir les radiateurs et les têtes avec des meubles ou des rideaux.",
+          "Il y a aussi le confort : peu avant que vous rentriez, il fait déjà chaud, pendant que vous travaillez le chauffage est baissé, et vous ne pouvez plus l’oublier."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Ce que les têtes thermostatiques connectées vous rapportent avec vos propres frais de chauffage, vous le calculez sur ma page des têtes de radiateur. Vous y trouverez aussi mes recommandations, avec et sans centrale.",
+      "knopf": "Vers les têtes thermostatiques avec calculateur"
+    },
+    "wannNicht": [
+      "Vous baissez déjà de façon fiable chaque radiateur quand vous partez et la nuit : vous économisez alors surtout de la peine.",
+      "Vous êtes presque toute la journée à la maison : le programme baisse alors surtout la nuit, et il reste peu.",
+      "Votre logement est moderne et bien isolé : baisser rapporte alors moins.",
+      "Vous avez un chauffage au sol : il vous faut alors un thermostat d’ambiance mural, les têtes pour radiateur ne conviennent pas.",
+      "Dans votre immeuble, les frais de chauffage sont répartis seulement selon la surface : il ne vous revient alors presque rien de l’économie."
+    ],
+    "fragen": [
+      {
+        "f": "Les têtes connectées économisent-elles plus que des têtes programmables sans appli ?",
+        "a": "On économise surtout grâce au programme de chauffage. De simples têtes programmables le font aussi, et c’est à elles que se rapportent les quelque 10 % de l’Umweltbundesamt et de co2online. Les modèles connectés rendent cela plus pratique : vous modifiez le programme dans l’appli, et beaucoup remarquent qu’une fenêtre est ouverte."
+      },
+      {
+        "f": "Que coûtent les têtes en fonctionnement ?",
+        "a": "Peu. Elles fonctionnent avec des piles, en général deux AA par appareil, qui durent jusqu’à deux ans selon les fabricants. Mon calculateur déduit environ 1 € par tête et par an pour cela. Chez certains fabricants, par exemple tado, certaines fonctions sont payantes par abonnement. Le mieux est de vérifier avant l’achat."
+      },
+      {
+        "f": "Baisser vaut-il aussi le coup avec une pompe à chaleur ?",
+        "a": "Seulement avec mesure : avec une pompe à chaleur, l’abaissement de nuit doit rester modéré selon l’ADAC. Si la pompe à chaleur chauffe par un chauffage au sol, il vous faut de toute façon un thermostat d’ambiance mural au lieu de têtes sur les radiateurs."
+      },
+      {
+        "f": "Comment savoir si j’économise vraiment ?",
+        "a": "Comparez votre consommation avec l’année précédente, de préférence mois par mois. Si vous avez en Allemagne un chauffage central avec des compteurs relevables à distance, vous recevez pour cela chaque mois une information sur la consommation. Pensez qu’un hiver doux économise aussi sans têtes. Un seul hiver n’est donc pas encore une preuve sûre."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Umweltbundesamt : Richtiges Heizen schützt das Klima und den Geldbeutel (novembre 2026)",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel",
+        "text": "des thermostats programmables peuvent économiser environ 10 % d’énergie, plus une maison est mal isolée, plus baisser est utile, trop peu chauffer augmente le risque de moisissures, meubles et rideaux n’ont pas leur place devant les radiateurs et les robinets thermostatiques"
+      },
+      {
+        "name": "co2online : communiqué de presse sur les thermostats programmables (octobre 2023)",
+        "url": "https://www.co2online.de/presse/heizkosten-senken-10-prozent-weniger-durch-programmierbare-thermostate/",
+        "text": "environ dix pour cent de frais de chauffage en moins avec des thermostats programmables, les locataires n’ont pas besoin de l’accord du propriétaire"
+      },
+      {
+        "name": "ADAC : têtes de radiateur connectées (octobre 2026)",
+        "text": "dans la pratique 5 à 8 % de frais de chauffage en moins, surtout utile si des pièces restent vides par moments ou si le besoin de chauffage est élevé, promesses des fabricants jusqu’à 30 % rarement atteintes, avec une pompe à chaleur baisser seulement modérément, un chauffage au sol demande des thermostats d’ambiance ou muraux, dans l’exemple avec cinq têtes amorti en un peu moins de quatre ans, deux piles AA, abonnement chez tado, surtout un gain de confort"
+      },
+      {
+        "name": "Stiftung Warentest : têtes de radiateur connectées testées (numéro 9/2023), avec des articles d’IKZ et de t-online",
+        "text": "onze têtes testées, pour un logement de 70 m² plutôt mal isolé environ 100 € d’économie par an, l’achat ne s’amortit qu’à long terme, dans les logements bien isolés, réduire rapporte moins"
+      },
+      {
+        "name": "Institut de technologie de Karlsruhe (KIT) : économiser du chauffage grâce à une régulation intelligente (avril 2023) et document de travail de Lennerts et Kropp",
+        "url": "https://www.kit.edu/kit/32405.php",
+        "text": "environ 15,5 pour cent de consommation de chaleur en moins sur trois mois d’hiver, par rapport à la consommation attendue d’après les années précédentes, immeubles de classe d’efficacité D, petit échantillon, soutenu par un partenaire industriel"
+      },
+      {
+        "name": "Becker Friedman Institute, université de Chicago : The Human Perils of Scaling Smart Technologies (septembre 2022)",
+        "url": "https://bfi.uchicago.edu/insight/research-summary/the-human-perils-of-scaling-smart-technologies-evidence-from-field-experiments/",
+        "text": "essai de terrain avec 1 385 foyers, aucun effet mesurable sur la consommation d’énergie, parce que les utilisateurs corrigeaient souvent à la main les températures programmées (en anglais)"
+      },
+      {
+        "name": "TH Köln et université du Luxembourg : relevé de données et analyse de l’efficacité énergétique du chauffage avec des technologies de maison connectée (Symposium Energieinnovation, Graz, février 2024)",
+        "text": "économies seulement si les têtes sont utilisées comme prévu, pour des conclusions plus précises il faut des observations plus longues"
+      },
+      {
+        "name": "Verbraucherzentrale Hamburg : Gut geheizt durch den Winter (décembre 2025)",
+        "url": "https://www.vzhh.de/themen/bauen-wohnen-energie/heizung/gut-geheizt-durch-den-winter",
+        "text": "chaque degré en moins économise environ 6 % d’énergie de chauffage, il ne devrait pas faire plus froid que 16 °C, sinon des moisissures peuvent se former"
+      },
+      {
+        "name": "Deutsche Energie-Agentur (dena) et Stiftung Warentest",
+        "text": "environ 6 % d’énergie de chauffage en moins par degré"
+      },
+      {
+        "name": "Utopia : Smarte Thermostate, so viel kannst du sparen (mis à jour 2025)",
+        "text": "l’économie dépend de la rigueur avec laquelle vous chauffez déjà sans têtes connectées, et de l’isolation, deux piles AA par tête"
+      },
+      {
+        "name": "Heizkostenverordnung (ordonnance allemande sur les frais de chauffage), § 7",
+        "url": "https://www.gesetze-im-internet.de/heizkostenv/__7.html",
+        "text": "50 à 70 pour cent des frais d’un chauffage central selon la consommation, le reste selon la surface, détails pour l’Autriche et la Suisse dans le guide sur la location"
+      },
+      {
+        "name": "Mon calculateur",
+        "text": "12, 8 ou 4 pour cent d’économie, selon la façon dont vous chauffez jusqu’ici, piles environ 1 € par tête et par an, les hypothèses figurent sur la page des thermostats sous le calculateur"
+      },
+      {
+        "name": "Indications des fabricants",
+        "text": "piles jusqu’à deux ans et détection de fenêtre ouverte selon eQ-3 (Homematic IP), AVM (FRITZ!), Aqara et Eurotronic"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "balkonkraftwerk-winter",
+    "produkt": "balkonkraftwerk",
+    "titel": "Une centrale solaire de balcon vaut-elle le coup en hiver ?",
+    "frage": "Une centrale solaire de balcon vaut-elle le coup en hiver ?",
+    "beschreibung": "Combien d’électricité une centrale solaire de balcon fournit en hiver, pourquoi vous en consommez presque tout vous-même, ce que changent neige et gel et si une batterie en vaut la peine.",
+    "kurzantwort": "Oui, elle fournit aussi du courant en hiver, mais un jour d’hiver en général seulement un demi à un kilowattheure et demi. De novembre à février, les installations solaires ne produisent qu’environ 10 à 18 % du rendement annuel, un peu plus à la verticale sur un balcon. En revanche, vous consommez presque tout ce courant d’hiver vous-même, et c’est l’année entière qui décide si votre kit est rentable.",
+    "abschnitte": [
+      {
+        "titel": "Combien d’électricité arrive en hiver",
+        "absaetze": [
+          "En hiver, le soleil est bas, les jours sont courts et souvent gris. Un kit d’environ 800 watts ne fournit donc en général qu’un demi à un kilowattheure et demi par jour d’hiver. Par une journée d’été ensoleillée, c’est un multiple.",
+          "Sur l’ensemble des mois, les installations solaires en Allemagne ne produisent de novembre à février qu’environ 10 à 18 % du rendement annuel, selon la région et l’orientation. Décembre et janvier sont les mois les plus faibles, avec seulement environ 2 à 4 % chacun. La plus grande partie vient d’avril à septembre."
+        ]
+      },
+      {
+        "titel": "Ce que cela représente en euros",
+        "absaetze": [
+          "Avec un prix de l’électricité de 37 centimes par kilowattheure, la moyenne allemande, un demi à un kilowattheure et demi représentent environ 20 à 55 centimes par jour. Par mois, cela fait grosso modo 5 à 17 €.",
+          "Cela paraît peu, mais en hiver presque chaque kilowattheure compte en entier. Car ce que fournit votre kit, le réfrigérateur, la box et les autres appareils du foyer le consomment en général tout de suite. Presque rien ne part sur le réseau en hiver, et en Allemagne vous n’auriez en général rien en échange de toute façon."
+        ]
+      },
+      {
+        "titel": "À la verticale sur le balcon, un avantage en hiver",
+        "absaetze": [
+          "Le soleil bas de l’hiver frappe les modules très inclinés presque à angle droit. À la verticale sur la rambarde du balcon, vous en tirez donc plus en hiver qu’avec des modules posés à plat, et la neige ne reste guère sur des modules verticaux.",
+          "Sur toute l’année, cependant, les modules verticaux fournissent moins que des modules inclinés. Pour un kit avec environ 900 watts de modules orientés au sud, mon calculateur compte environ 600 kilowattheures par an au balcon et environ 850 en position inclinée."
+        ]
+      },
+      {
+        "titel": "Neige, gel et tempête",
+        "absaetze": [
+          "Le froid n’abîme pas les modules, ils fonctionnent même un peu mieux par temps froid qu’en plein été. La neige est le plus gros problème : si une couche de neige fermée recouvre les modules, ils ne fournissent presque rien.",
+          "Ne grattez jamais la neige avec des grattoirs ou des pelles, cela peut endommager les cellules. Si vous y accédez sans danger, poussez-la doucement avec un balai souple, sinon laissez-la jusqu’à ce qu’elle glisse ou fonde. Ne montez pas sur un toit enneigé.",
+          "Avant l’hiver, vérifiez que la fixation tient bien. Dans le test de la Stiftung Warentest, les fixations de cinq kits sur huit ont plié ou cassé lors d’une tempête simulée.",
+          "Faites aussi attention à l’ombre : quand le soleil est bas, les maisons voisines, les murs et les arbres projettent en hiver des ombres bien plus longues qu’en été."
+        ]
+      },
+      {
+        "titel": "Une batterie vaut-elle le coup pour l’hiver ?",
+        "absaetze": [
+          "Guère. En hiver, il reste rarement du courant en journée qu’une batterie pourrait absorber, elle ne se remplit donc pas tous les jours. Si elle est dehors, elle charge plus lentement ou fait une pause par temps de gel, selon le modèle.",
+          "Il y a aussi sa propre consommation : mon calculateur déduit pour cela 35 kilowattheures par an, car une batterie a besoin de quelques watts jour et nuit. Son utilité se situe surtout dans le semestre d’été, quand il reste beaucoup de courant à midi."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Ce que vous rapporte une centrale solaire de balcon sur toute l’année, avec et sans batterie, vous le calculez sur ma page de la centrale solaire de balcon avec votre propre consommation.",
+      "knopf": "Vers la centrale solaire de balcon avec calculateur"
+    },
+    "wannNicht": [
+      "Vous voulez surtout économiser du courant en hiver : une centrale de balcon est trop petite pour cela, elle fournit l’essentiel de son courant en été.",
+      "Vos modules sont en hiver à l’ombre de maisons voisines ou d’arbres : il n’arrive alors presque pas de lumière quand le soleil est bas.",
+      "Vous pensez acheter une batterie juste pour l’hiver : en hiver, il reste presque pas de courant à stocker.",
+      "Votre balcon est orienté au nord : cela ne vaut alors guère le coup de toute l’année."
+    ],
+    "fragen": [
+      {
+        "f": "Dois-je démonter la centrale de balcon en hiver ?",
+        "a": "Non. Le gel n’abîme pas les modules, et en hiver aussi elle fournit du courant que vous consommez presque entièrement vous-même. Avant l’hiver, vérifiez seulement que la fixation tient bien."
+      },
+      {
+        "f": "Dois-je déneiger les modules ?",
+        "a": "Sur une rambarde de balcon, ce n’est en général pas nécessaire, car la neige ne reste guère sur des modules verticaux. S’il y en a quand même et que vous y accédez sans danger, prenez un balai souple. Des outils durs peuvent abîmer les cellules."
+      },
+      {
+        "f": "Pourquoi mon kit fournit-il si peu en hiver ?",
+        "a": "Le soleil est bas, les jours sont courts, et il est souvent nuageux ou brumeux. S’y ajoutent des ombres plus longues et parfois de la neige. C’est normal et non un défaut. À partir de mars, le rendement remonte nettement."
+      },
+      {
+        "f": "Est-ce aussi valable en Autriche et en Suisse ?",
+        "a": "Les chiffres ici viennent d’Allemagne. En Autriche et en Suisse, d’autres règles s’appliquent en outre pour la puissance et la déclaration. Elles figurent sur ma page de la centrale solaire de balcon."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Verbraucherzentrale : Balkonkraftwerk, Solarstrom vom Balkon direkt in die Steckdose (juillet 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715",
+        "text": "les modules verticaux écrêtent les pics en été et augmentent les rendements utilisables au semestre d’hiver, le module ne doit pas être abîmé ni détaché par le vent"
+      },
+      {
+        "name": "Energieagentur Ebersberg-München : Fachgespräch Balkonkraftwerke (juillet 2025)",
+        "url": "https://energieagentur-ebe-m.de/data/dokumente/Fachgespraeche_ab2021/2025_07_08_Stecker_Solar_BH.pdf",
+        "text": "900 watts au sud à la verticale environ 720 kWh par an, incliné environ 1 020 kWh, le courant est en grande partie consommé dans la maison, faible surplus par mauvais temps, avec un ou deux modules une batterie se remplit rarement"
+      },
+      {
+        "name": "Stadtwerke Düsseldorf : PV im Winter (octobre 2025)",
+        "text": "d’octobre à mars environ 23 pour cent du rendement annuel d’une installation de toit, décembre environ 1,5 et janvier environ 2,2 pour cent, plus l’air est froid, plus c’est efficace, une couche de neige fermée arrête presque complètement la production, sur les toits pentus la neige glisse en général"
+      },
+      {
+        "name": "Ökovolt (installateur solaire) : Photovoltaik im Winter (septembre 2026)",
+        "text": "de novembre à février environ 18 pour cent pour un toit orienté au sud dans le sud de l’Allemagne, décembre et janvier chacun un peu moins de 4 pour cent, les modules très inclinés fournissent plus en hiver, les modules perdent environ 0,3 à 0,4 pour cent de puissance par degré au-dessus de 25 °C, laisser la neige, pas de pelles ni de grattoirs, en hiver une batterie ne se remplit pas bien des jours, par temps froid beaucoup de batteries chargent plus lentement"
+      },
+      {
+        "name": "Solantiq : Solarertrag im Winter (mars 2026)",
+        "text": "en décembre 0,5 à 1 kWh par kWc et par jour, dans le diagramme de novembre à février environ 12 pour cent de l’année, des modules très inclinés seraient idéaux pour l’hiver, le froid augmente légèrement le rendement, le gel n’abîme pas les modules, la neige bloque presque complètement, ne jamais monter sur un toit enneigé, en hiver la batterie se remplit moins souvent"
+      },
+      {
+        "name": "balkon-kraft-werke.de : Balkonkraftwerk im Winter (octobre 2026) et Speicher im Winter laden (juin 2026)",
+        "text": "kit de 800 watts un jour gris de janvier 0,8 à 1,5 kWh, un jour de juillet ensoleillé 4 à 5 kWh, décembre et janvier chacun environ 2 à 3 pour cent de l’année, des modules inclinés ou verticaux reçoivent le soleil bas presque à angle droit et la neige ne reste guère, autoconsommation en hiver presque toujours proche de 100 pour cent, ne pas gratter, beaucoup de batteries chargent plus lentement ou font une pause autour de zéro"
+      },
+      {
+        "name": "netzwelt : Balkonkraftwerke im Winter (mai 2025)",
+        "text": "kit de 600 watts en hiver en général 0,3 à 0,8 kWh par jour, les basses températures améliorent le rendement, une couche de neige bloque la lumière, déneiger prudemment avec un balai souple, ombres plus longues de murs, de maisons voisines et d’arbres en hiver"
+      },
+      {
+        "name": "Stiftung Warentest : centrales solaires de balcon testées (numéro 6/2025)",
+        "text": "à la rambarde de balcon 600 à 720 kWh par an, pour cinq kits sur huit les fixations ont plié ou cassé lors d’une tempête simulée"
+      },
+      {
+        "name": "BDEW (Fédération allemande de l’énergie et de l’eau) : Strompreisanalyse août 2026",
+        "url": "https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_082026.pdf",
+        "text": "37 centimes par kWh pour les ménages en Allemagne"
+      },
+      {
+        "name": "Mon calculateur",
+        "text": "kit avec environ 900 watts de modules et un onduleur de 800 watts : au sud à la verticale sur le balcon environ 600 kWh par an, incliné environ 850 kWh, une batterie consomme elle-même environ 35 kWh par an, les hypothèses figurent sur la page de la centrale de balcon sous le calculateur"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "kaffeevollautomat-ab-wann",
+    "produkt": "kaffeevollautomat",
+    "titel": "À partir de quand une machine à café automatique à grains vaut-elle le coup ?",
+    "frage": "À partir de quand une machine à café automatique à grains vaut-elle le coup ?",
+    "beschreibung": "À partir de combien de tasses par jour une machine à café automatique à grains devient plus avantageuse que les capsules, ce que coûte une tasse et en combien de temps elle est amortie.",
+    "kurzantwort": "Une machine à café automatique à grains vaut le coup à partir d’environ deux tasses par jour si vous buvez jusqu’ici des capsules de marque. Vous économisez alors, selon mon calculateur, environ 10 € par mois, avec trois tasses environ 18 €. Si vous buvez des capsules bon marché de discounter ou du café filtre, elle ne rapporte guère côté argent. Elle est amortie le plus vite si vous achetez sinon souvent du café en chemin.",
+    "abschnitte": [
+      {
+        "titel": "Ce que coûte une tasse",
+        "absaetze": [
+          "Une capsule de marque coûte environ 40 centimes. Les capsules bon marché de discounter tournent autour de 20 centimes ; dans le test de capsules de la Stiftung Warentest en 2025, elles coûtaient par exemple 17 et 19 centimes.",
+          "Avec une machine automatique à grains, une tasse avec grains, eau et électricité coûte environ 10 à 20 centimes selon les grains. Mon calculateur retient 15 centimes. Le café filtre est encore moins cher, environ 11 centimes la tasse selon la Stiftung Warentest.",
+          "Par rapport à une capsule de marque, vous économisez donc environ 25 centimes par tasse, par rapport à une capsule bon marché seulement environ 5 centimes. À cela s’ajoutent encore détartrant, nettoyant et filtre à eau. Mon calculateur déduit pour cela 5 € par mois."
+        ]
+      },
+      {
+        "titel": "À partir de combien de tasses c’est rentable",
+        "absaetze": [
+          "Voici ce qu’il reste par mois selon mon calculateur si vous prenez la machine à grains plutôt que des capsules ou du café en chemin. L’entretien est déjà déduit. Il ne compte pas le lait, car vous en avez besoin dans les deux cas."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Ce que vous buvez jusqu’ici",
+            "Économie par mois selon mon calculateur"
+          ],
+          "zeilen": [
+            [
+              "1 tasse de capsules de marque par jour",
+              "environ 3 €"
+            ],
+            [
+              "2 tasses de capsules de marque par jour",
+              "environ 10 €"
+            ],
+            [
+              "3 tasses de capsules de marque par jour",
+              "environ 18 €"
+            ],
+            [
+              "2 tasses de capsules bon marché par jour",
+              "rien"
+            ],
+            [
+              "5 cafés par semaine en chemin",
+              "environ 68 €"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Jusqu’à ce que le prix d’achat soit récupéré",
+        "absaetze": [
+          "Avec une tasse par jour, il ne reste presque rien, et le prix d’achat ne revient guère. À partir de deux tasses de capsules de marque, cela se remarque, à partir de trois nettement. Plusieurs guides de coûts en ligne arrivent à la même conclusion.",
+          "La Stiftung Warentest a aussi réparti le prix de l’appareil sur chaque tasse. Pour les petits buveurs, une tasse de la machine à grains coûte ainsi en moyenne 39 centimes, presque autant qu’une capsule de marque. Pour les gros buveurs, c’est 19 centimes.",
+          "Pour récupérer le prix d’achat, il faut selon ces guides environ un an et demi à trois ans avec deux à trois tasses par jour. Mon calculateur est plus prudent : il déduit le prix d’achat entier, pas seulement le surcoût par rapport à une machine à capsules, et en plus l’entretien.",
+          "Avec les appareils de ma page, cela prend ainsi environ trois ans et demi à six ans et demi à deux tasses par jour, et environ deux à un peu moins de quatre ans à trois tasses. Avec un bon entretien, une machine automatique dure souvent environ dix ans. À partir de deux tasses par jour, vous récupérez donc en général le prix d’achat avant de devoir la remplacer."
+        ]
+      },
+      {
+        "titel": "Le café en chemin compte le plus",
+        "absaetze": [
+          "Si vous achetez souvent un café chez le boulanger ou au café, une machine à grains est rentabilisée bien plus vite. En juin 2026, un cappuccino coûtait en moyenne 3,80 € dans dix grandes villes allemandes, selon une étude du torréfacteur Coffee Friend. Mon calculateur retient prudemment 3,50 €.",
+          "Si vous en faites cinq par semaine à la maison, vous économisez selon mon calculateur environ 68 € par mois. Ne comptez toutefois que les cafés que vous boiriez vraiment à la maison, pas le rendez-vous avec des amis au café.",
+          "Si vous emportez votre café dans votre propre gobelet, les gobelets jetables disparaissent aussi."
+        ]
+      },
+      {
+        "titel": "Ce qu’il faut encore prendre en compte",
+        "absaetze": [
+          "Une machine automatique demande chaque jour quelques gestes : vider le marc et le bac d’égouttage et rincer le système de lait après les boissons au lait. S’y ajoute régulièrement le détartrage, l’appareil vous indique quand c’est le moment.",
+          "Elle demande aussi de la place : les appareils de ma page font 44 à 47 centimètres de profondeur. Mesurez avant si elle tient sur votre plan de travail.",
+          "Si, après des années, la pompe, le broyeur ou le groupe d’infusion doit être réparé, cela peut coûter cher. Un entretien régulier et le détartrage aident à ne pas en arriver là.",
+          "En contrepartie, elle moud chaque tasse fraîche, vous prépare espresso et cappuccino d’une pression, et les déchets de capsules disparaissent. À deux tasses par jour, cela fait 730 capsules par an."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Ce que vous rapporte une machine automatique à grains selon votre nombre de tasses et quand le prix d’achat est récupéré, vous le calculez pour chaque appareil sur ma page de la machine à grains.",
+      "knopf": "Vers la machine à grains avec calculateur"
+    },
+    "wannNicht": [
+      "Vous buvez au plus une tasse par jour : il ne reste alors presque rien selon mon calculateur.",
+      "Vous buvez des capsules bon marché de discounter ou du café filtre : vous n’économisez alors guère d’argent avec une machine à grains.",
+      "Vous ne voulez pas vous occuper de la machine chaque jour : marc, bac d’égouttage et système de lait demandent quelques gestes.",
+      "Votre plan de travail est juste : les appareils de ma page font 44 à 47 centimètres de profondeur."
+    ],
+    "fragen": [
+      {
+        "f": "Une machine à grains vaut-elle aussi le coup face au café filtre ?",
+        "a": "Pas côté argent. Selon la Stiftung Warentest, le café filtre est la façon la moins chère de faire du café, aussi parce que la machine coûte peu. En revanche, une machine à grains moud chaque tasse fraîche et vous prépare espresso et cappuccino d’une pression."
+      },
+      {
+        "f": "J’ai déjà une machine à capsules. Le changement vaut-il le coup ?",
+        "a": "À partir d’environ deux tasses de capsules de marque par jour, oui, mais il faut un peu de patience : récupérer le prix d’achat prend selon mon calculateur plusieurs années. Si votre machine à capsules va de toute façon bientôt lâcher, c’est plus rapide, car vous économisez une nouvelle machine."
+      },
+      {
+        "f": "Que coûte l’entretien ?",
+        "a": "Mon calculateur déduit 5 € par mois pour détartrant, nettoyant et filtre à eau. Selon l’appareil et le filtre, cela fait environ 30 à 120 € par an, plutôt plus avec un filtre à eau."
+      },
+      {
+        "f": "Dois-je compter le lait ?",
+        "a": "Non. Pour un cappuccino, il vous faut du lait avec les deux machines, mon calculateur l’omet donc. Si vous faisiez jusqu’ici le cappuccino avec des capsules de lait, vous économisez un peu plus que ce qui est affiché."
+      },
+      {
+        "f": "Est-ce aussi valable en Autriche et en Suisse ?",
+        "a": "Les prix ici valent pour l’Allemagne, en Autriche et en Suisse ils peuvent être différents. Pour la Suisse, le guide geldalltag.ch indique 45 à 90 centimes par capsule et 15 à 30 centimes par tasse à partir de grains. Là aussi, la tasse de la machine à grains est donc nettement moins chère."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Stiftung Warentest : communiqué de presse du 23 novembre 2023 (numéro 12/2023)",
+        "text": "le café filtre est le moins cher, environ 11 centimes la tasse, une machine à grains ne vaut le coup qu’avec beaucoup de café : avec le prix de l’appareil en moyenne 39 centimes la tasse pour les petits buveurs et 19 centimes pour les gros buveurs"
+      },
+      {
+        "name": "Stiftung Warentest : capsules de café testées (numéro 9/2025)",
+        "text": "capsules de discounter à 17 et 19 centimes la capsule"
+      },
+      {
+        "name": "Coffee Friend (torréfacteur) : prix du cappuccino dans dix grandes villes allemandes (juin 2026)",
+        "text": "en moyenne 3,80 euros"
+      },
+      {
+        "name": "geldalltag.ch : Kapsel oder Vollautomat ? (août 2026)",
+        "text": "capsule 45 à 90 centimes, tasse à partir de grains 15 à 30 centimes, à partir d’environ deux à trois tasses par jour la machine à grains est amortie en deux à trois ans, entretien 60 à 120 francs par an, des réparations du groupe d’infusion ou du broyeur peuvent atteindre trois chiffres, huit à douze ans avec détartrage et nettoyage"
+      },
+      {
+        "name": "testranking.de : Kaffee-Kostenrechner (juillet 2026)",
+        "text": "à partir d’environ deux à trois tasses par jour le café en grains gagne, à trois tasses le surcoût est récupéré après environ un an et demi, à une tasse cela prend nettement plus longtemps, capsule 39 centimes"
+      },
+      {
+        "name": "kaffeebewertung.de : Kapselmaschine, Kosten im Vergleich (mai 2026)",
+        "text": "capsule Nespresso environ 42 centimes, grains environ 9 centimes la tasse, café filtre 8 centimes, à deux tasses par jour amorti après environ 18 mois, à une tasse après quatre ans"
+      },
+      {
+        "name": "kostenlupe.de : Kaffeevollautomat Kosten (juillet 2026)",
+        "text": "grains environ 12 centimes la tasse, entretien 30 à 60 euros par an, café filtre seulement quelques centimes, une réparation typique environ 118 euros, avec un bon entretien environ dix ans"
+      },
+      {
+        "name": "haltbarkeitsinfo.de : Haltbarkeit von Kaffeevollautomaten (mai 2026)",
+        "text": "avec un entretien correct en moyenne 8 à 15 ans, milieu de gamme 8 à 12, la durée de vie dépend du détartrage et du nettoyage, réparations de 50 à 250 euros selon la panne"
+      },
+      {
+        "name": "Ippen Media (leinetal24) : Was ein Kaffee zu Hause kostet (août 2026)",
+        "text": "capsule en moyenne 30 à 45 centimes, avec la machine à grains un peu plus de dix centimes la tasse, la machine à grains demande le plus d’entretien et beaucoup de place"
+      },
+      {
+        "name": "vollebohne.de, vollbohne.de et reparaturoderneu.de (2026)",
+        "text": "prix des capsules, des grains, du détartrant, du nettoyant et du filtre à eau, en dessous d’environ une tasse et demie par jour une machine à grains ne rapporte guère"
+      },
+      {
+        "name": "Indications des fabricants et notices",
+        "text": "entretien quotidien, affichage pour le détartrage et dimensions selon De'Longhi, Melitta, Siemens et Nivona"
+      },
+      {
+        "name": "Mon calculateur",
+        "text": "capsule de marque 40 centimes, capsule de discounter 20 centimes, tasse de la machine à grains 15 centimes, entretien 5 euros par mois, café en chemin 3,50 euros, lait non compté, les hypothèses figurent sur la page de la machine à grains sous le calculateur"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "kindle-lohnt-sich",
+    "produkt": "kindle",
+    "titel": "Une liseuse Kindle vaut-elle le coup ?",
+    "frage": "Une liseuse Kindle vaut-elle le coup ?",
+    "beschreibung": "Combien vous économisez sur les livres avec une Kindle, quand elle est amortie, ce qu’elle apporte d’autre et pour qui une autre liseuse convient mieux.",
+    "kurzantwort": "Une Kindle vaut le coup si vous lisez régulièrement, à partir d’environ un livre par mois. Vous économisez alors selon mon calculateur environ 34 à 56 € par an, selon que des classiques gratuits en font partie ou non. La Kindle de base est ainsi amortie après environ trois à quatre ans et demi, avec deux livres par mois après environ deux. Si vous aimez emprunter à la bibliothèque municipale, prenez une autre liseuse : l’Onleihe ne fonctionne pas sur la Kindle.",
+    "abschnitte": [
+      {
+        "titel": "Ce que vous économisez à l’achat de livres",
+        "absaetze": [
+          "En Allemagne, les livres numériques sont en moyenne environ 20 % moins chers que le livre imprimé. Mon calculateur retient 14 € par livre, un mélange de poches et de livres reliés. Cela fait un peu moins de 3 € de moins par livre.",
+          "Les livres que vous lisez gratuitement rapportent plus. Beaucoup de classiques sont gratuits, par exemple dans la boutique Kindle et chez Project Gutenberg, et chacun économise le prix entier.",
+          "Voici ce qu’une Kindle vous fait économiser par an selon mon calculateur, et le temps qu’il faut pour que la Kindle de base soit amortie. Le calcul retient 14 € par livre."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Ce que vous lisez",
+            "Économie par an selon mon calculateur",
+            "Kindle de base amortie après"
+          ],
+          "zeilen": [
+            [
+              "6 livres par an",
+              "environ 17 €",
+              "bien 9 ans"
+            ],
+            [
+              "12 livres par an",
+              "environ 34 €",
+              "environ 4,5 ans"
+            ],
+            [
+              "12 livres, dont 2 gratuits",
+              "environ 56 €",
+              "un peu moins de 3 ans"
+            ],
+            [
+              "24 livres, dont 2 gratuits",
+              "environ 90 €",
+              "un peu moins de 2 ans"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Quand elle ne rapporte guère côté argent",
+        "absaetze": [
+          "Si vous ne lisez que quelques livres par an, il faut selon mon calculateur de nombreuses années pour que la Kindle soit amortie. Vous l’achetez alors plutôt pour le confort que pour l’argent.",
+          "La Paperwhite et la Colorsoft coûtent plus cher, il faut donc plus longtemps. Avec un livre par mois et deux classiques gratuits, la Paperwhite est amortie selon mon calculateur après un peu moins de quatre ans.",
+          "Vous n’avez pas besoin pour cela d’un abonnement comme Kindle Unlimited. Il ne vaut le coup que si vous lisez beaucoup et que le choix vous plaît."
+        ]
+      },
+      {
+        "titel": "Ce qu’une Kindle apporte d’autre",
+        "absaetze": [
+          "Un nouveau livre est sur l’appareil en quelques secondes, sans trajet jusqu’à la librairie. Mon calculateur compte pour cela 15 minutes par livre.",
+          "La Kindle de base est plus légère qu’un livre de poche et contient des milliers de livres. En vacances, votre valise reste plus légère, et votre étagère reste libre : avec douze livres par an, cela fait selon mon calculateur 30 centimètres et 3,6 kilos de moins.",
+          "Vous réglez la taille du texte comme vous voulez. Avec la lumière, vous lisez le soir au lit sans allumer la lampe, mais la lumière chaude n’existe qu’avec la Paperwhite.",
+          "L’encre électronique se lit comme du papier. Dans une étude de la revue PLOS ONE, un écran LCD fatiguait davantage les yeux que l’encre électronique.",
+          "Selon Amazon, la batterie tient de 6 à 12 semaines selon le modèle si vous lisez environ une demi-heure par jour et que le Wi-Fi est coupé."
+        ]
+      },
+      {
+        "titel": "Ce qu’il faut savoir avant",
+        "absaetze": [
+          "Les livres de la bibliothèque municipale ne fonctionnent pas sur la Kindle, car l’Onleihe ne la prend pas en charge. Si vous y empruntez beaucoup, une autre liseuse est le meilleur choix.",
+          "Vous ne pouvez pas prêter les livres numériques à des amis ni les revendre. Le partage ne passe que par la bibliothèque familiale de votre propre foyer.",
+          "Les livres numériques d’autres boutiques ne fonctionnent que sans protection anti-copie, vous les envoyez sur l’appareil avec « Send to Kindle » par appli ou par e-mail.",
+          "Les images et les bandes dessinées ne rendent pas bien en niveaux de gris. Il existe pour cela des appareils en couleur, mais ils coûtent plus cher.",
+          "À l’achat, regardez si « avec publicité » est indiqué. Cette version affiche des offres sur l’écran de verrouillage et sur la page d’accueil et est un peu moins chère."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Ce qu’une Kindle vous rapporte avec vos livres et quand elle est amortie, vous le calculez sur ma page de la Kindle avec votre propre prix de livre.",
+      "knopf": "Vers la Kindle avec calculateur"
+    },
+    "wannNicht": [
+      "Vous empruntez vos livres à la bibliothèque municipale : l’Onleihe ne fonctionne pas sur la Kindle, mais bien sur une PocketBook ou une Tolino.",
+      "Vous ne lisez que quelques livres par an : la Kindle n’est alors amortie selon mon calculateur qu’après de nombreuses années.",
+      "Vous aimez transmettre les livres lus ou les vendre : ce n’est pas possible avec les livres numériques.",
+      "Vous lisez surtout des bandes dessinées ou des livres avec beaucoup d’images : ils ne rendent pas bien en niveaux de gris."
+    ],
+    "fragen": [
+      {
+        "f": "Puis-je lire des livres de la bibliothèque sur la Kindle ?",
+        "a": "Non, l’Onleihe des bibliothèques municipales ne fonctionne pas sur la Kindle. Avec PocketBook et Tolino, vous empruntez directement sur l’appareil, avec Kobo via l’ordinateur."
+      },
+      {
+        "f": "Existe-t-il des livres gratuits pour la Kindle ?",
+        "a": "Oui, surtout des classiques dont le droit d’auteur a expiré. Vous les trouvez gratuitement dans la boutique Kindle et chez Project Gutenberg, là sans inscription et sans protection anti-copie."
+      },
+      {
+        "f": "Ai-je besoin de Kindle Unlimited ?",
+        "a": "Non. C’est un abonnement facultatif avec un grand choix de livres. Il ne vaut le coup que si vous lisez beaucoup et que le choix vous plaît. Testez-le d’abord, il y a souvent un mois d’essai gratuit."
+      },
+      {
+        "f": "Combien de temps la batterie tient-elle ?",
+        "a": "Selon Amazon, une Kindle tient de 6 à 12 semaines selon le modèle si vous lisez environ une demi-heure par jour et que le Wi-Fi est coupé. Avec beaucoup de lumière et le Wi-Fi, la batterie est vide plus tôt."
+      },
+      {
+        "f": "Le calcul vaut-il aussi en Autriche et en Suisse ?",
+        "a": "Les 20 % valent pour l’Allemagne, en Autriche et en Suisse l’écart peut être différent. Le prix du livre, vous le réglez vous-même dans le calculateur."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "ZDFheute : E-Book-Reader im Test, mit Kaufberatung (août 2025)",
+        "url": "https://www.zdfheute.de/ratgeber/buch-ebook-reader-test-kaufberatung-100.html",
+        "text": "les livres numériques sont en moyenne 20 pour cent moins chers que les éditions imprimées, l’Onleihe ne fonctionne qu’avec Tolino et PocketBook, le papier électronique est agréable pour les yeux"
+      },
+      {
+        "name": "Perlentaucher et Statista (2016)",
+        "text": "règle empirique des éditeurs : le livre numérique environ 20 pour cent sous le livre imprimé, livres numériques à succès en 2016 en moyenne 19 pour cent sous le livre relié"
+      },
+      {
+        "name": "Onleihe : liste de compatibilité des liseuses (état août 2017)",
+        "url": "https://cms.onleihe.de/opencms/sites/default/divibib-customer/common/de/eBookReaderKompatibilitaetsliste_Onleihe.pdf",
+        "text": "les liseuses Kindle sont un système fermé et non compatibles, avec la Tolino vous empruntez directement"
+      },
+      {
+        "name": "Guide rapide « Onleihe 3 auf dem PocketBook » (ekz)",
+        "url": "https://medienwelten.ekz.de/_files_media/downloads/kurzleitung_-_onleihe_3_auf_dem_pocketbook_2319.pdf",
+        "text": "les liseuses PocketBook ont un accès direct à l’Onleihe"
+      },
+      {
+        "name": "GIGA (octobre 2025), bluepick et testberichte.de",
+        "text": "l’Onleihe ne fonctionne sur aucune Kindle, car les liseuses Kindle ne prennent pas en charge sa protection anti-copie, avec PocketBook vous empruntez sans détour par l’ordinateur"
+      },
+      {
+        "name": "Cour de justice de l’Union européenne : communiqué de presse 159/19 sur l’arrêt Tom Kabinet (décembre 2019)",
+        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2019-12/cp190159de.pdf",
+        "text": "qui revend des livres numériques d’occasion a besoin de l’accord des auteurs"
+      },
+      {
+        "name": "GIGA et Macwelt",
+        "text": "vous ne pouvez pas simplement transmettre des livres Kindle à des amis, le partage ne passe que par la bibliothèque familiale de votre propre foyer"
+      },
+      {
+        "name": "PLOS ONE : Benedetto et al., E-Readers and Visual Fatigue (décembre 2013)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0083676",
+        "text": "l’encre électronique se lit comme du papier, un écran LCD fatiguait davantage les yeux (en anglais)"
+      },
+      {
+        "name": "Project Gutenberg : aide pour tablettes, téléphones et liseuses",
+        "url": "https://www.gutenberg.org/help/mobile.html",
+        "text": "livres numériques gratuits sans inscription et sans protection anti-copie, aussi pour la Kindle (en anglais)"
+      },
+      {
+        "name": "GIGA et schieb.de",
+        "text": "les classiques du domaine public sont gratuits dans la boutique Kindle"
+      },
+      {
+        "name": "GIGA (août 2025), GSMArena, Liliputing, The eBook Reader, netzwelt et mobiflip",
+        "text": "avec Send to Kindle, les livres numériques sans protection anti-copie arrivent sur l’appareil par appli ou e-mail, la version avec publicité affiche des offres sur l’écran de verrouillage et la page d’accueil, Kindle Unlimited propose régulièrement des mois gratuits pour essayer"
+      },
+      {
+        "name": "Tests et articles sur les modèles Kindle : Notebookcheck, WinFuture, t-online, t3n, TechRadar, Gizmodo, Tom's Guide, allesebook et ComputerBase",
+        "text": "taille et poids, lumière chaude seulement à partir de la Paperwhite"
+      },
+      {
+        "name": "Tests des liseuses couleur : Der Standard, Galaxus, netzwelt, PC Games Hardware, TechRadar, Expert Reviews, homeandsmart, bluepick, ifun.de, GamePro et mobiflip",
+        "text": "elles coûtent plus cher, bien pour les bandes dessinées, les livres pour enfants et les images, pour de simples romans un appareil sans couleur suffit"
+      },
+      {
+        "name": "GameStar (août 2024) et SlashGear (octobre 2025)",
+        "text": "un livre numérique fait en général 1 à 5 Mo, sur 16 Go tiennent donc quelques milliers de livres"
+      },
+      {
+        "name": "Indications des éditeurs chez Thalia (octobre 2026)",
+        "text": "les livres de poche de 384 à 400 pages pèsent 301 à 318 g et font 2,5 cm d’épaisseur, pour le calculateur"
+      },
+      {
+        "name": "Indications des fabricants",
+        "text": "batterie, lumière, publicité et bibliothèque familiale selon Amazon, emprunt via l’ordinateur selon Kobo, Onleihe sur la Tolino selon un communiqué de presse de Tolino (avril 2026)"
+      },
+      {
+        "name": "Mon calculateur",
+        "text": "14 € par livre estimés, livres numériques 20 pour cent moins chers, les livres gratuits économisent le prix entier, 15 minutes par livre pour la librairie ou la commande, livre de poche 300 g et 2,5 cm, les hypothèses figurent sur la page de la Kindle sous le calculateur"
+      }
+    ],
+    "geprueft": "2026-12-02"
   }
 ];

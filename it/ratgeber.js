@@ -714,5 +714,650 @@ const RATGEBER = [
       { name: "Modelli dell’anno prima, nomi dei modelli e set", text: "Anker (novembre 2025) e Stiftung Warentest sui prezzi degli smartphone (luglio 2026) sul calo dei prezzi dopo il lancio, TechRadar (novembre 2024), netzwelt.de (marzo 2023) su nomi simili con un’altra base, Which? (novembre 2023) e CHOICE (novembre 2026) sui set" },
       { name: "Altre guide sul Black Friday", text: "Utopia (novembre 2025) con l’analisi di WISO, Verbraucherzentrale Südtirol (novembre 2023) sulla merce dall’Estremo Oriente, ZDFheute (novembre 2025) sull’avviso di prezzo, heise online sul controllo dell’UE e GIGA (novembre 2026) sulle date e le promozioni precedenti" }
     ]
+  },
+  {
+    "id": "smarte-thermostate-ersparnis",
+    "produkt": "thermostate",
+    "titel": "Quanto fanno risparmiare davvero le valvole termostatiche smart?",
+    "frage": "Quanto fanno risparmiare davvero le valvole termostatiche smart?",
+    "beschreibung": "Cosa dicono test e studi sul risparmio con le valvole termostatiche smart, da cosa dipende, cosa significa in euro e quando si risparmia poco.",
+    "kurzantwort": "Di solito dal 5 al 10 per cento dei tuoi costi di riscaldamento, se abbassano la temperatura secondo un programma mentre sei fuori o dormi. Si può risparmiare di più se il tuo riscaldamento finora è quasi sempre acceso e la casa è isolata male. Se già abbassi tu a mano in modo affidabile, risparmi meno, e le promesse dei produttori fino al 30 per cento secondo l’ADAC si raggiungono di rado.",
+    "abschnitte": [
+      {
+        "titel": "Cosa dicono test e studi",
+        "absaetze": [
+          "Enti indipendenti arrivano a valori simili. L’Agenzia federale tedesca per l’ambiente (Umweltbundesamt) scrive che i termostati programmabili possono far risparmiare circa il 10 per cento di energia, co2online parla di circa il 10 per cento di costi di riscaldamento in meno. L’ADAC calcola nella pratica dal 5 all’8 per cento.",
+          "Nel 2023 la Stiftung Warentest ha testato undici valvole termostatiche smart. Per un appartamento di 70 m² piuttosto mal isolato ha calcolato un risparmio di circa 100 € all’anno.",
+          "Più alto è il risultato di uno studio sul campo del Karlsruher Institut für Technologie (KIT): in condomìni in cui una parte degli appartamenti ha ricevuto valvole smart, in tre mesi invernali si è risparmiato circa il 15,5 per cento di calore, corretto in base al meteo. Sono stati però esaminati pochi appartamenti, e lo studio è stato sostenuto da un partner industriale."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Fonte",
+            "Risparmio",
+            "Vale per"
+          ],
+          "zeilen": [
+            [
+              "Umweltbundesamt",
+              "circa 10 % di energia",
+              "termostati programmabili"
+            ],
+            [
+              "co2online",
+              "circa 10 % di costi di riscaldamento",
+              "termostati programmabili"
+            ],
+            [
+              "ADAC",
+              "dal 5 all’8 % di costi di riscaldamento",
+              "valvole smart nella vita di tutti i giorni"
+            ],
+            [
+              "Stiftung Warentest",
+              "circa 100 € all’anno",
+              "70 m², piuttosto mal isolato"
+            ],
+            [
+              "Studio sul campo del KIT",
+              "circa 15,5 % di calore",
+              "tre mesi invernali, campione piccolo"
+            ],
+            [
+              "Promesse dei produttori",
+              "fino al 30 %",
+              "raramente raggiunto secondo l’ADAC"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Da cosa dipende a casa tua",
+        "absaetze": [
+          "Si risparmia solo se le valvole abbassano la temperatura mentre sei fuori o dormi. Come regola pratica, ogni grado in meno fa risparmiare circa il 6 per cento di energia per il riscaldamento.",
+          "Si risparmia di più se il riscaldamento finora è quasi sempre acceso, se di giorno sei spesso fuori e se la casa è isolata male. In una casa ben isolata abbassare porta meno. Se già adesso abbassi in modo affidabile ogni termosifone da solo, le valvole ti risparmiano soprattutto fatica.",
+          "Conta anche come paghi il riscaldamento. Con un riscaldamento centralizzato in un condominio, solo una parte dei costi viene ripartita in base al consumo. In questo caso a te arriva di solito solo dalla metà a ben due terzi del risparmio. Come funziona lo spiego nella guida “Le valvole termostatiche smart convengono in una casa in affitto?”."
+        ]
+      },
+      {
+        "titel": "Cosa significa in euro",
+        "absaetze": [
+          "Se spendi 1.000 € all’anno di riscaldamento, dal 5 al 10 per cento sono da 50 a 100 € all’anno. Con 2.000 € sono da 100 a 200 €.",
+          "Il mio calcolatore usa il 12 per cento se il tuo riscaldamento finora è quasi sempre acceso. Se a volte abbassi tu, è l’8 per cento, se abbassi sempre tu, il 4 per cento. Per le batterie sottrae circa 1 € per valvola all’anno.",
+          "Se il prezzo d’acquisto si ripaga in fretta dipende soprattutto da quanti termosifoni equipaggi e da quanto risparmi. Nel suo esempio con cinque valvole l’ADAC arriva a poco meno di quattro anni, e secondo la Stiftung Warentest l’acquisto si ripaga solo a lungo termine. La comodità, invece, ce l’hai dal primo giorno."
+        ]
+      },
+      {
+        "titel": "Perché alcuni risparmiano meno del previsto",
+        "absaetze": [
+          "Una valvola risparmia solo se la lasci lavorare. Lo mostra un esperimento sul campo negli USA con 1.385 famiglie: lì le valvole smart in media non hanno fatto risparmiare energia, perché molti correggevano continuamente a mano le temperature programmate.",
+          "Anche i ricercatori della TH Köln scrivono che le valvole fanno risparmiare solo se vengono usate come previsto. E l’ADAC le vede soprattutto come un guadagno di comfort, meno come un miracolo di risparmio."
+        ]
+      },
+      {
+        "titel": "Come ottenere di più",
+        "absaetze": [
+          "Imposta un programma di riscaldamento per i giorni feriali e uno per il fine settimana e lascialo andare. Se una volta torni prima, alza un attimo, poi si riprende secondo il programma.",
+          "Abbassa la temperatura quando sei fuori o dormi, ma non troppo: non dovrebbe scendere sotto i 16 gradi, altrimenti aumenta il rischio di muffa.",
+          "Molte valvole notano quando la temperatura cala all’improvviso mentre arieggi, e abbassano per un po’. L’Umweltbundesamt consiglia inoltre di non coprire termosifoni e valvole con mobili o tende.",
+          "A questo si aggiunge il comfort: poco prima che torni a casa è già caldo, mentre lavori il riscaldamento è abbassato, e non puoi più dimenticartene."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Cosa ti portano le valvole termostatiche smart con i tuoi costi di riscaldamento lo calcoli sulla mia pagina delle valvole per termosifoni. Lì trovi anche i miei consigli, con e senza centralina.",
+      "knopf": "Alle valvole termostatiche con calcolatore"
+    },
+    "wannNicht": [
+      "Abbassi già in modo affidabile ogni termosifone quando esci e di notte: allora risparmi soprattutto fatica.",
+      "Sei a casa quasi tutto il giorno: allora il programma abbassa soprattutto di notte e resta poco.",
+      "La tua casa è moderna e ben isolata: allora abbassare porta meno.",
+      "Hai il riscaldamento a pavimento: ti serve un termostato ambiente a parete, le valvole per termosifoni non vanno bene.",
+      "Nel tuo palazzo i costi di riscaldamento sono ripartiti solo in base alla superficie: allora del risparmio ti arriva quasi nulla."
+    ],
+    "fragen": [
+      {
+        "f": "Le valvole smart fanno risparmiare più di quelle programmabili senza app?",
+        "a": "Si risparmia soprattutto grazie al programma di riscaldamento. Lo fanno anche semplici valvole programmabili, ed è a loro che si riferisce il circa 10 per cento di Umweltbundesamt e co2online. I modelli smart lo rendono più comodo: modifichi il programma nell’app, e molti notano quando una finestra è aperta."
+      },
+      {
+        "f": "Quanto costano le valvole in esercizio?",
+        "a": "Poco. Funzionano a batterie, di solito due AA per dispositivo, che secondo i produttori durano fino a due anni. Il mio calcolatore sottrae per questo circa 1 € per valvola all’anno. Presso alcuni produttori, per esempio tado, singole funzioni costano un abbonamento. Conviene controllarlo prima dell’acquisto."
+      },
+      {
+        "f": "Abbassare conviene anche con una pompa di calore?",
+        "a": "Solo con moderazione: con le pompe di calore l’abbassamento notturno dovrebbe essere moderato, secondo l’ADAC. Se la pompa di calore riscalda con un riscaldamento a pavimento, ti serve comunque un termostato ambiente a parete invece delle valvole sui termosifoni."
+      },
+      {
+        "f": "Come capisco se risparmio davvero?",
+        "a": "Confronta il tuo consumo con l’anno precedente, meglio mese per mese. Se in Germania hai un riscaldamento centralizzato con contatori leggibili da remoto, ricevi ogni mese un’informazione sul consumo. Ricorda che un inverno mite fa risparmiare anche senza valvole. Un singolo inverno non è quindi ancora una prova sicura."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Umweltbundesamt: Richtiges Heizen schützt das Klima und den Geldbeutel (novembre 2026)",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel",
+        "text": "i termostati programmabili possono far risparmiare circa il 10 % di energia, quanto peggio è isolata una casa, tanto più conviene abbassare, riscaldare troppo poco aumenta il rischio di muffa, mobili e tende non vanno davanti a termosifoni e valvole termostatiche"
+      },
+      {
+        "name": "co2online: comunicato stampa sui termostati programmabili (ottobre 2023)",
+        "url": "https://www.co2online.de/presse/heizkosten-senken-10-prozent-weniger-durch-programmierbare-thermostate/",
+        "text": "circa dieci per cento di costi di riscaldamento in meno con termostati programmabili, gli inquilini non hanno bisogno del permesso del proprietario"
+      },
+      {
+        "name": "ADAC: valvole smart per termosifoni (ottobre 2026)",
+        "text": "nella pratica dal 5 all’8 per cento di costi di riscaldamento in meno, utili soprattutto se le stanze restano a volte vuote o il fabbisogno di calore è alto, promesse dei produttori fino al 30 per cento raramente raggiunte, con le pompe di calore abbassare solo moderatamente, il riscaldamento a pavimento richiede termostati ambiente o a parete, nell’esempio con cinque valvole ripagate dopo poco meno di quattro anni, due batterie AA, abbonamento da tado, soprattutto un guadagno di comfort"
+      },
+      {
+        "name": "Stiftung Warentest: valvole smart per termosifoni in prova (numero 9/2023), con articoli di IKZ e t-online",
+        "text": "undici valvole testate, per un appartamento di 70 m² piuttosto mal isolato circa 100 € di risparmio all’anno, l’acquisto si ripaga solo a lungo termine, negli appartamenti ben isolati ridurre porta meno"
+      },
+      {
+        "name": "Karlsruher Institut für Technologie (KIT): risparmiare riscaldamento con un controllo intelligente (aprile 2023) e working paper di Lennerts e Kropp",
+        "url": "https://www.kit.edu/kit/32405.php",
+        "text": "circa 15,5 per cento di consumo di calore in meno in tre mesi invernali, rispetto al consumo atteso in base agli anni precedenti, condomìni di classe di efficienza D, campione piccolo, sostenuto da un partner industriale"
+      },
+      {
+        "name": "Becker Friedman Institute, University of Chicago: The Human Perils of Scaling Smart Technologies (settembre 2022)",
+        "url": "https://bfi.uchicago.edu/insight/research-summary/the-human-perils-of-scaling-smart-technologies-evidence-from-field-experiments/",
+        "text": "esperimento sul campo con 1.385 famiglie, nessun effetto misurabile sul consumo di energia, perché gli utenti correggevano spesso a mano le temperature programmate (in inglese)"
+      },
+      {
+        "name": "TH Köln e Università del Lussemburgo: raccolta dati e analisi dell’efficienza energetica del riscaldamento con tecnologie smart home (Symposium Energieinnovation, Graz, febbraio 2024)",
+        "text": "risparmi solo se le valvole vengono usate come previsto, per affermazioni più precise servono osservazioni più lunghe"
+      },
+      {
+        "name": "Verbraucherzentrale Hamburg: Gut geheizt durch den Winter (dicembre 2025)",
+        "url": "https://www.vzhh.de/themen/bauen-wohnen-energie/heizung/gut-geheizt-durch-den-winter",
+        "text": "ogni grado in meno fa risparmiare circa il 6 per cento di energia per il riscaldamento, non dovrebbe fare più freddo di 16 °C, altrimenti può formarsi muffa"
+      },
+      {
+        "name": "Deutsche Energie-Agentur (dena) e Stiftung Warentest",
+        "text": "circa 6 per cento di energia per il riscaldamento in meno per grado"
+      },
+      {
+        "name": "Utopia: Smarte Thermostate, so viel kannst du sparen (aggiornato 2025)",
+        "text": "il risparmio dipende da quanto scrupolosamente già riscaldi senza valvole smart, e dall’isolamento, due batterie AA per valvola"
+      },
+      {
+        "name": "Heizkostenverordnung (regolamento tedesco sui costi di riscaldamento), § 7",
+        "url": "https://www.gesetze-im-internet.de/heizkostenv/__7.html",
+        "text": "dal 50 al 70 per cento dei costi di un riscaldamento centralizzato in base al consumo, il resto in base alla superficie, dettagli per Austria e Svizzera nella guida sull’affitto"
+      },
+      {
+        "name": "Il mio calcolatore",
+        "text": "12, 8 o 4 per cento di risparmio, a seconda di come hai riscaldato finora, batterie circa 1 € per valvola all’anno, le ipotesi sono nella pagina dei termostati sotto il calcolatore"
+      },
+      {
+        "name": "Indicazioni dei produttori",
+        "text": "batterie fino a due anni e riconoscimento della finestra aperta secondo eQ-3 (Homematic IP), AVM (FRITZ!), Aqara ed Eurotronic"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "balkonkraftwerk-winter",
+    "produkt": "balkonkraftwerk",
+    "titel": "Un impianto solare da balcone conviene in inverno?",
+    "frage": "Un impianto solare da balcone conviene in inverno?",
+    "beschreibung": "Quanta corrente produce in inverno un impianto solare da balcone, perché la usi quasi tutta tu, cosa cambiano neve e gelo e se una batteria conviene.",
+    "kurzantwort": "Sì, produce corrente anche in inverno, ma in una giornata invernale di solito solo da mezzo a un chilowattora e mezzo. Da novembre a febbraio gli impianti solari producono solo circa il 10–18 per cento della resa annua, un po’ di più in verticale sul balcone. In compenso la corrente invernale la usi quasi tutta tu, e se il tuo kit conviene lo decide l’intero anno.",
+    "abschnitte": [
+      {
+        "titel": "Quanta corrente arriva in inverno",
+        "absaetze": [
+          "In inverno il sole è basso, le giornate sono corte e spesso grigie. Un kit da circa 800 watt produce perciò di solito solo da mezzo a un chilowattora e mezzo in una giornata invernale. In una giornata estiva di sole è un multiplo.",
+          "Sull’arco dei mesi, in Germania gli impianti solari producono da novembre a febbraio solo circa il 10–18 per cento della resa annua, a seconda della regione e dell’orientamento. Dicembre e gennaio sono i mesi più deboli con solo circa il 2–4 per cento ciascuno. La maggior parte la produce un impianto solare da aprile a settembre."
+        ]
+      },
+      {
+        "titel": "Cosa significa in euro",
+        "absaetze": [
+          "Con un prezzo dell’elettricità di 37 centesimi per chilowattora, la media tedesca, da mezzo a un chilowattora e mezzo sono circa 20–55 centesimi al giorno. Al mese sono grosso modo 5–17 €.",
+          "Sembra poco, ma in inverno quasi ogni chilowattora conta per intero. Perché quello che produce il tuo kit, frigorifero, router e gli altri apparecchi di casa lo consumano di solito subito. In inverno quasi nulla va in rete, e in Germania di solito non ne avresti comunque niente."
+        ]
+      },
+      {
+        "titel": "In verticale sul balcone c’è un vantaggio in inverno",
+        "absaetze": [
+          "Il sole basso d’inverno colpisce i moduli molto inclinati quasi ad angolo retto. In verticale sulla ringhiera del balcone d’inverno ne ricavi quindi di più che con moduli piatti, e sui moduli verticali la neve quasi non resta.",
+          "Su tutto l’anno, però, i moduli verticali producono meno di quelli inclinati. Per un kit con circa 900 watt di moduli rivolti a sud, il mio calcolatore conta circa 600 chilowattora all’anno sul balcone e circa 850 se inclinato."
+        ]
+      },
+      {
+        "titel": "Neve, gelo e tempesta",
+        "absaetze": [
+          "Il freddo non danneggia i moduli, anzi con il freddo lavorano un po’ meglio che nella calda estate. Il problema più grande è la neve: se uno strato chiuso di neve copre i moduli, producono quasi nulla.",
+          "Non raschiare mai la neve con raschietti o pale, può danneggiare le celle. Se ci arrivi in sicurezza, spingila giù con delicatezza con una scopa morbida, altrimenti lasciala finché non scivola o si scioglie. Non salire su un tetto innevato.",
+          "Prima dell’inverno controlla che il supporto sia ben saldo. Nel test della Stiftung Warentest i supporti di cinque kit su otto si sono piegati o rotti in una tempesta simulata.",
+          "Fai attenzione anche all’ombra: con il sole basso, case vicine, muri e alberi d’inverno proiettano ombre molto più lunghe che d’estate."
+        ]
+      },
+      {
+        "titel": "Una batteria conviene per l’inverno?",
+        "absaetze": [
+          "Poco. In inverno di giorno resta raramente corrente che una batteria potrebbe accogliere, perciò in molti giorni non si riempie. Se sta all’aperto, con il gelo carica più lentamente o si ferma, a seconda del modello.",
+          "A questo si aggiunge il suo consumo: il mio calcolatore sottrae per questo 35 chilowattora all’anno, perché una batteria ha bisogno di qualche watt giorno e notte. La sua utilità sta soprattutto nel semestre estivo, quando a mezzogiorno ne avanza molta."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Cosa ti porta un impianto solare da balcone su tutto l’anno, con e senza batteria, lo calcoli sulla mia pagina dell’impianto da balcone con il tuo consumo.",
+      "knopf": "All’impianto solare da balcone con calcolatore"
+    },
+    "wannNicht": [
+      "Vuoi risparmiare corrente soprattutto in inverno: per questo un impianto da balcone è troppo piccolo, la maggior parte della corrente la produce d’estate.",
+      "I tuoi moduli d’inverno stanno all’ombra di case vicine o di alberi: allora con il sole basso arriva quasi nessuna luce.",
+      "Pensi di comprare una batteria solo per l’inverno: in inverno avanza quasi nessuna corrente da immagazzinare.",
+      "Il tuo balcone è rivolto a nord: allora non conviene quasi in nessun periodo dell’anno."
+    ],
+    "fragen": [
+      {
+        "f": "Devo smontare l’impianto da balcone in inverno?",
+        "a": "No. Il gelo non danneggia i moduli, e anche in inverno produce corrente che usi quasi tutta tu. Prima dell’inverno controlla solo che il supporto sia ben saldo."
+      },
+      {
+        "f": "Devo togliere la neve dai moduli?",
+        "a": "Sulla ringhiera del balcone di solito non serve, perché sui moduli verticali la neve quasi non resta. Se ce n’è comunque e ci arrivi in sicurezza, usa una scopa morbida. Gli attrezzi duri possono danneggiare le celle."
+      },
+      {
+        "f": "Perché il mio kit in inverno produce così poco?",
+        "a": "Il sole è basso, le giornate sono corte e spesso è nuvoloso o c’è nebbia. A questo si aggiungono ombre più lunghe e a volte neve. È normale e non è un difetto. Da marzo la resa risale nettamente."
+      },
+      {
+        "f": "Vale anche in Austria e in Svizzera?",
+        "a": "I numeri qui vengono dalla Germania. In Austria e in Svizzera valgono inoltre regole diverse per potenza e registrazione. Sono nella mia pagina sull’impianto da balcone."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Verbraucherzentrale: Balkonkraftwerk, Solarstrom vom Balkon direkt in die Steckdose (luglio 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715",
+        "text": "i moduli verticali tagliano i picchi d’estate e aumentano le rese utilizzabili nel semestre invernale, il modulo non deve essere danneggiato né staccato dal vento"
+      },
+      {
+        "name": "Energieagentur Ebersberg-München: Fachgespräch Balkonkraftwerke (luglio 2025)",
+        "url": "https://energieagentur-ebe-m.de/data/dokumente/Fachgespraeche_ab2021/2025_07_08_Stecker_Solar_BH.pdf",
+        "text": "900 watt a sud in verticale circa 720 kWh all’anno, inclinato circa 1.020 kWh, la corrente viene in gran parte consumata in casa, con maltempo poco surplus, con uno o due moduli una batteria si riempie di rado"
+      },
+      {
+        "name": "Stadtwerke Düsseldorf: PV im Winter (ottobre 2025)",
+        "text": "da ottobre a marzo circa 23 per cento della resa annua di un impianto sul tetto, dicembre circa 1,5 e gennaio circa 2,2 per cento, più l’aria è fredda, più è efficiente, uno strato chiuso di neve ferma quasi del tutto la produzione, sui tetti ripidi la neve di solito scivola via"
+      },
+      {
+        "name": "Ökovolt (installatore solare): Photovoltaik im Winter (settembre 2026)",
+        "text": "da novembre a febbraio circa 18 per cento per un tetto a sud nel sud della Germania, dicembre e gennaio ciascuno poco meno del 4 per cento, i moduli ripidi producono di più in inverno, i moduli perdono circa 0,3–0,4 per cento di potenza per ogni grado sopra i 25 °C, lasciare la neve, niente pale né raschietti, in inverno una batteria in molti giorni non si riempie, con il freddo molte batterie caricano più lentamente"
+      },
+      {
+        "name": "Solantiq: Solarertrag im Winter (marzo 2026)",
+        "text": "a dicembre da 0,5 a 1 kWh per kWp al giorno, nel grafico da novembre a febbraio circa 12 per cento dell’anno, per l’inverno sarebbero ideali moduli ripidi, il freddo aumenta leggermente il rendimento, il gelo non danneggia i moduli, la neve blocca quasi del tutto, non salire mai su un tetto innevato, in inverno la batteria si riempie più di rado"
+      },
+      {
+        "name": "balkon-kraft-werke.de: Balkonkraftwerk im Winter (ottobre 2026) e Speicher im Winter laden (giugno 2026)",
+        "text": "kit da 800 watt in una giornata grigia di gennaio da 0,8 a 1,5 kWh, in una giornata di sole di luglio da 4 a 5 kWh, dicembre e gennaio ciascuno circa 2–3 per cento dell’anno, moduli ripidi o verticali ricevono il sole basso quasi ad angolo retto e la neve quasi non resta, autoconsumo in inverno quasi sempre vicino al 100 per cento, non raschiare, molte batterie caricano più lentamente o si fermano intorno allo zero"
+      },
+      {
+        "name": "netzwelt: Balkonkraftwerke im Winter (maggio 2025)",
+        "text": "kit da 600 watt in inverno di solito da 0,3 a 0,8 kWh al giorno, le basse temperature migliorano il rendimento, uno strato di neve blocca la luce, togliere con cautela con una scopa morbida, ombre più lunghe di muri, case vicine e alberi in inverno"
+      },
+      {
+        "name": "Stiftung Warentest: impianti solari da balcone in prova (numero 6/2025)",
+        "text": "alla ringhiera del balcone da 600 a 720 kWh all’anno, in cinque kit su otto i supporti si sono piegati o rotti in una tempesta simulata"
+      },
+      {
+        "name": "BDEW (Federazione tedesca dell’energia e dell’acqua): Strompreisanalyse agosto 2026",
+        "url": "https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_082026.pdf",
+        "text": "37 centesimi per kWh per le famiglie in Germania"
+      },
+      {
+        "name": "Il mio calcolatore",
+        "text": "kit con circa 900 watt di moduli e un inverter da 800 watt: a sud in verticale sul balcone circa 600 kWh all’anno, inclinato circa 850 kWh, una batteria consuma essa stessa circa 35 kWh all’anno, le ipotesi sono nella pagina dell’impianto da balcone sotto il calcolatore"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "kaffeevollautomat-ab-wann",
+    "produkt": "kaffeevollautomat",
+    "titel": "Da quando conviene una macchina da caffè automatica a chicchi?",
+    "frage": "Da quando conviene una macchina da caffè automatica a chicchi?",
+    "beschreibung": "Da quante tazze al giorno una macchina da caffè automatica a chicchi conviene rispetto alle capsule, quanto costa una tazza e quanto ci vuole per ripagarla.",
+    "kurzantwort": "Una macchina da caffè automatica a chicchi conviene da circa due tazze al giorno, se finora bevi capsule di marca. Secondo il mio calcolatore risparmi allora circa 10 € al mese, con tre tazze circa 18 €. Se bevi capsule economiche del discount o caffè filtro, a livello di soldi non conviene quasi. Si ripaga più in fretta se altrimenti compri spesso il caffè fuori casa.",
+    "abschnitte": [
+      {
+        "titel": "Quanto costa una tazza",
+        "absaetze": [
+          "Una capsula di marca costa circa 40 centesimi. Le capsule economiche del discount stanno intorno ai 20 centesimi; nel test sulle capsule della Stiftung Warentest del 2025 costavano per esempio 17 e 19 centesimi.",
+          "Da una macchina automatica a chicchi, una tazza con chicchi, acqua e corrente costa circa 10–20 centesimi, a seconda dei chicchi. Il mio calcolatore usa 15 centesimi. Il caffè filtro è ancora più economico, circa 11 centesimi a tazza secondo la Stiftung Warentest.",
+          "Rispetto a una capsula di marca risparmi quindi circa 25 centesimi a tazza, rispetto a una capsula economica solo circa 5 centesimi. Da questo vanno ancora tolti decalcificante, detergente e filtro dell’acqua. Il mio calcolatore sottrae per questo 5 € al mese."
+        ]
+      },
+      {
+        "titel": "Da quante tazze conviene",
+        "absaetze": [
+          "Questo è quanto resta al mese secondo il mio calcolatore se usi la macchina a chicchi invece di capsule o caffè fuori casa. La manutenzione è già sottratta. Il latte non lo conta, perché serve in entrambi i casi."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Cosa bevi finora",
+            "Risparmio al mese secondo il mio calcolatore"
+          ],
+          "zeilen": [
+            [
+              "1 tazza di capsule di marca al giorno",
+              "circa 3 €"
+            ],
+            [
+              "2 tazze di capsule di marca al giorno",
+              "circa 10 €"
+            ],
+            [
+              "3 tazze di capsule di marca al giorno",
+              "circa 18 €"
+            ],
+            [
+              "2 tazze di capsule economiche al giorno",
+              "niente"
+            ],
+            [
+              "5 caffè a settimana fuori casa",
+              "circa 68 €"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Finché il prezzo d’acquisto è recuperato",
+        "absaetze": [
+          "Con una tazza al giorno resta quindi quasi niente, e il prezzo d’acquisto non rientra quasi. Da due tazze di capsule di marca si nota, da tre chiaramente. A questa conclusione arrivano diverse guide ai costi in rete.",
+          "La Stiftung Warentest ha anche ripartito il prezzo dell’apparecchio su ogni tazza. Per chi beve poco, una tazza dalla macchina a chicchi costa così in media 39 centesimi, quasi quanto una capsula di marca. Per chi beve molto sono 19 centesimi.",
+          "Per recuperare il prezzo d’acquisto, secondo queste guide ci vogliono con due o tre tazze al giorno circa un anno e mezzo – tre anni. Il mio calcolatore è più prudente: sottrae l’intero prezzo d’acquisto, non solo la differenza rispetto a una macchina a capsule, e in più la manutenzione.",
+          "Con gli apparecchi sulla mia pagina ci vogliono così con due tazze al giorno circa tre anni e mezzo – sei anni e mezzo, con tre tazze circa due – poco meno di quattro. Con una buona cura una macchina automatica dura spesso circa dieci anni. Da due tazze al giorno recuperi quindi di solito il prezzo d’acquisto prima di doverla sostituire."
+        ]
+      },
+      {
+        "titel": "Il caffè fuori casa conta di più",
+        "absaetze": [
+          "Se compri spesso un caffè dal fornaio o al bar, una macchina a chicchi si ripaga molto più in fretta. A giugno 2026 un cappuccino costava in media 3,80 € in dieci grandi città tedesche, secondo uno studio del rivenditore di caffè Coffee Friend. Il mio calcolatore usa con prudenza 3,50 €.",
+          "Se a casa ne fai cinque alla settimana, secondo il mio calcolatore risparmi circa 68 € al mese. Conta però solo i caffè che berresti davvero a casa, non l’incontro con gli amici al bar.",
+          "Se porti il tuo caffè nella tua tazza, spariscono anche i bicchieri usa e getta."
+        ]
+      },
+      {
+        "titel": "Cos’altro considerare",
+        "absaetze": [
+          "Una macchina automatica richiede ogni giorno qualche gesto: svuotare i fondi e la vaschetta raccogligocce e sciacquare il sistema del latte dopo le bevande al latte. A questo si aggiunge regolarmente la decalcificazione, l’apparecchio ti indica quando è il momento.",
+          "Richiede anche spazio: gli apparecchi sulla mia pagina sono profondi da 44 a 47 centimetri. Misura prima se sta sul tuo piano di lavoro.",
+          "Se dopo anni bisogna riparare la pompa, il macinacaffè o il gruppo di infusione, può costare caro. Una cura regolare e la decalcificazione aiutano a non arrivarci.",
+          "In compenso macina ogni tazza fresca, ti prepara espresso e cappuccino con la pressione di un tasto, e i rifiuti delle capsule spariscono. Con due tazze al giorno sono 730 capsule all’anno."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Cosa ti porta una macchina automatica a chicchi con le tue tazze e quando il prezzo d’acquisto è recuperato lo calcoli per ogni apparecchio sulla mia pagina della macchina a chicchi.",
+      "knopf": "Alla macchina a chicchi con calcolatore"
+    },
+    "wannNicht": [
+      "Bevi al massimo una tazza al giorno: allora secondo il mio calcolatore resta quasi niente.",
+      "Bevi capsule economiche del discount o caffè filtro: allora con una macchina a chicchi risparmi quasi nulla.",
+      "Non vuoi occuparti ogni giorno della macchina: fondi, vaschetta raccogligocce e sistema del latte richiedono qualche gesto.",
+      "Il tuo piano di lavoro è stretto: gli apparecchi sulla mia pagina sono profondi da 44 a 47 centimetri."
+    ],
+    "fragen": [
+      {
+        "f": "Una macchina a chicchi conviene anche rispetto al caffè filtro?",
+        "a": "A livello di soldi no. Secondo la Stiftung Warentest il caffè filtro è il modo più economico di fare il caffè, anche perché la macchina costa poco. In compenso una macchina a chicchi macina ogni tazza fresca e ti prepara espresso e cappuccino con la pressione di un tasto."
+      },
+      {
+        "f": "Ho già una macchina a capsule. Conviene passare?",
+        "a": "Da circa due tazze di capsule di marca al giorno sì, ma serve un po’ di pazienza: per recuperare il prezzo d’acquisto ci vogliono secondo il mio calcolatore alcuni anni. Se la tua macchina a capsule sta comunque per smettere, è più veloce, perché risparmi l’acquisto di una nuova."
+      },
+      {
+        "f": "Quanto costa la manutenzione?",
+        "a": "Il mio calcolatore sottrae 5 € al mese per decalcificante, detergente e filtro dell’acqua. A seconda dell’apparecchio e del filtro sono circa 30–120 € all’anno, più o meno con filtro dell’acqua."
+      },
+      {
+        "f": "Devo contare anche il latte?",
+        "a": "No. Per un cappuccino serve il latte con entrambe le macchine, perciò il mio calcolatore lo omette. Se finora facevi il cappuccino con capsule di latte, risparmi un po’ più di quanto indicato."
+      },
+      {
+        "f": "Vale anche in Austria e in Svizzera?",
+        "a": "I prezzi qui valgono per la Germania, in Austria e in Svizzera possono essere diversi. Per la Svizzera la guida geldalltag.ch indica da 45 a 90 centesimi per capsula e da 15 a 30 centesimi per tazza da chicchi. Anche lì la tazza dalla macchina a chicchi è quindi nettamente più economica."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Stiftung Warentest: comunicato stampa del 23 novembre 2023 (numero 12/2023)",
+        "text": "il caffè filtro è il più economico, circa 11 centesimi a tazza, una macchina a chicchi conviene solo con molto caffè: con il prezzo dell’apparecchio in media 39 centesimi a tazza per chi beve poco e 19 centesimi per chi beve molto"
+      },
+      {
+        "name": "Stiftung Warentest: capsule di caffè in prova (numero 9/2025)",
+        "text": "capsule da discount a 17 e 19 centesimi a capsula"
+      },
+      {
+        "name": "Coffee Friend (rivenditore di caffè): prezzi del cappuccino in dieci grandi città tedesche (giugno 2026)",
+        "text": "in media 3,80 euro"
+      },
+      {
+        "name": "geldalltag.ch: Kapsel oder Vollautomat? (agosto 2026)",
+        "text": "capsula da 45 a 90 centesimi, tazza da chicchi da 15 a 30 centesimi, da circa due-tre tazze al giorno la macchina a chicchi è ripagata in due-tre anni, manutenzione da 60 a 120 franchi all’anno, riparazioni al gruppo di infusione o al macinacaffè possono arrivare a tre cifre, da otto a dodici anni con decalcificazione e pulizia"
+      },
+      {
+        "name": "testranking.de: Kaffee-Kostenrechner (luglio 2026)",
+        "text": "da circa due-tre tazze al giorno vince il caffè da chicchi, con tre tazze la differenza di prezzo rientra dopo circa un anno e mezzo, con una tazza ci vuole molto di più, capsula 39 centesimi"
+      },
+      {
+        "name": "kaffeebewertung.de: Kapselmaschine, Kosten im Vergleich (maggio 2026)",
+        "text": "capsula Nespresso circa 42 centesimi, chicchi circa 9 centesimi a tazza, caffè filtro 8 centesimi, con due tazze al giorno ripagata dopo circa 18 mesi, con una tazza dopo quattro anni"
+      },
+      {
+        "name": "kostenlupe.de: Kaffeevollautomat Kosten (luglio 2026)",
+        "text": "chicchi circa 12 centesimi a tazza, manutenzione da 30 a 60 euro all’anno, caffè filtro solo pochi centesimi, una riparazione tipica circa 118 euro, con una buona cura circa dieci anni"
+      },
+      {
+        "name": "haltbarkeitsinfo.de: Haltbarkeit von Kaffeevollautomaten (maggio 2026)",
+        "text": "con una cura adeguata in media da 8 a 15 anni, fascia media da 8 a 12, la durata dipende da decalcificazione e pulizia, riparazioni da 50 a 250 euro a seconda del guasto"
+      },
+      {
+        "name": "Ippen Media (leinetal24): Was ein Kaffee zu Hause kostet (agosto 2026)",
+        "text": "capsula in media da 30 a 45 centesimi, dalla macchina a chicchi poco più di dieci centesimi a tazza, la macchina a chicchi richiede più manutenzione e molto spazio"
+      },
+      {
+        "name": "vollebohne.de, vollbohne.de e reparaturoderneu.de (2026)",
+        "text": "prezzi di capsule, chicchi, decalcificante, detergente e filtro dell’acqua, sotto circa una tazza e mezza al giorno una macchina a chicchi conviene quasi no"
+      },
+      {
+        "name": "Indicazioni dei produttori e istruzioni",
+        "text": "cura quotidiana, indicazione per la decalcificazione e dimensioni secondo De'Longhi, Melitta, Siemens e Nivona"
+      },
+      {
+        "name": "Il mio calcolatore",
+        "text": "capsula di marca 40 centesimi, capsula da discount 20 centesimi, tazza dalla macchina a chicchi 15 centesimi, manutenzione 5 euro al mese, caffè fuori casa 3,50 euro, latte non conteggiato, le ipotesi sono nella pagina della macchina a chicchi sotto il calcolatore"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "kindle-lohnt-sich",
+    "produkt": "kindle",
+    "titel": "Un Kindle conviene?",
+    "frage": "Un Kindle conviene?",
+    "beschreibung": "Quanto risparmi con un Kindle sull’acquisto dei libri, quando si ripaga, cos’altro porta e per chi un altro e-reader è più adatto.",
+    "kurzantwort": "Un Kindle conviene se leggi con regolarità, da circa un libro al mese. Secondo il mio calcolatore risparmi allora circa 34–56 € all’anno, a seconda che ci siano anche classici gratuiti. Il Kindle base si ripaga così dopo circa tre – quattro anni e mezzo, con due libri al mese dopo circa due. Se ti piace prendere in prestito alla biblioteca comunale, scegli un altro e-reader: l’Onleihe sul Kindle non funziona.",
+    "abschnitte": [
+      {
+        "titel": "Cosa risparmi comprando libri",
+        "absaetze": [
+          "In Germania gli e-book costano in media circa il 20 per cento in meno del libro stampato. Il mio calcolatore usa 14 € a libro, un mix di tascabili e libri rilegati. Sono poco meno di 3 € in meno a libro.",
+          "Di più fanno risparmiare i libri che leggi gratis. Molti classici sono gratuiti, per esempio nello store Kindle e su Project Gutenberg, e ciascuno fa risparmiare il prezzo intero.",
+          "Tanto ti fa risparmiare un Kindle all’anno secondo il mio calcolatore, e tanto ci vuole perché il Kindle base si ripaghi. Il calcolo usa 14 € a libro."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Cosa leggi",
+            "Risparmio all’anno secondo il mio calcolatore",
+            "Kindle base ripagato dopo"
+          ],
+          "zeilen": [
+            [
+              "6 libri all’anno",
+              "circa 17 €",
+              "ben 9 anni"
+            ],
+            [
+              "12 libri all’anno",
+              "circa 34 €",
+              "circa 4,5 anni"
+            ],
+            [
+              "12 libri, di cui 2 gratuiti",
+              "circa 56 €",
+              "poco meno di 3 anni"
+            ],
+            [
+              "24 libri, di cui 2 gratuiti",
+              "circa 90 €",
+              "poco meno di 2 anni"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Quando a livello di soldi conviene poco",
+        "absaetze": [
+          "Se leggi solo pochi libri all’anno, secondo il mio calcolatore ci vogliono molti anni perché il Kindle si ripaghi. Allora lo compri più per la comodità che per i soldi.",
+          "Paperwhite e Colorsoft costano di più, perciò ci vuole più tempo. Con un libro al mese e due classici gratuiti, il Paperwhite si ripaga secondo il mio calcolatore dopo poco meno di quattro anni.",
+          "Per questo non ti serve un abbonamento come Kindle Unlimited. Conviene solo se leggi molto e ti piace la scelta."
+        ]
+      },
+      {
+        "titel": "Cos’altro porta un Kindle",
+        "absaetze": [
+          "Un nuovo libro è sull’apparecchio in pochi secondi, senza andare in libreria. Il mio calcolatore conta per questo 15 minuti a libro.",
+          "Il Kindle base è più leggero di un tascabile e contiene migliaia di libri. In vacanza la valigia resta più leggera e la tua libreria resta libera: con dodici libri all’anno sono secondo il mio calcolatore 30 centimetri e 3,6 chili in meno.",
+          "Imposti il carattere grande quanto vuoi. Con la luce leggi la sera a letto senza accendere la lampada, ma la luce calda c’è solo con il Paperwhite.",
+          "L’inchiostro elettronico si legge in modo simile alla carta. In uno studio sulla rivista PLOS ONE, uno schermo LCD affaticava gli occhi più dell’inchiostro elettronico.",
+          "Secondo Amazon la batteria dura da 6 a 12 settimane a seconda del modello, se leggi circa mezz’ora al giorno e il Wi-Fi è spento."
+        ]
+      },
+      {
+        "titel": "Cosa sapere prima",
+        "absaetze": [
+          "I libri della biblioteca comunale sul Kindle non funzionano, perché l’Onleihe non lo supporta. Se lì prendi in prestito molto, un altro e-reader è la scelta migliore.",
+          "Gli e-book non puoi prestarli agli amici né rivenderli. Condividere si può solo tramite la biblioteca familiare nella tua famiglia.",
+          "Gli e-book di altri negozi funzionano solo senza protezione anticopia, li invii all’apparecchio con “Send to Kindle” tramite app o e-mail.",
+          "Immagini e fumetti in scala di grigi non rendono bene. Per questo ci sono apparecchi a colori, che però costano di più.",
+          "Quando compri, controlla se c’è scritto “con pubblicità”. Questa versione mostra offerte nella schermata di blocco e nella home ed è un po’ più economica."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Cosa ti porta un Kindle con i tuoi libri e quando si ripaga lo calcoli sulla mia pagina del Kindle con il tuo prezzo dei libri.",
+      "knopf": "Al Kindle con calcolatore"
+    },
+    "wannNicht": [
+      "Prendi in prestito i libri dalla biblioteca comunale: l’Onleihe sul Kindle non funziona, con un PocketBook o un Tolino sì.",
+      "Leggi solo pochi libri all’anno: allora il Kindle si ripaga secondo il mio calcolatore solo dopo molti anni.",
+      "Ti piace passare i libri letti o venderli: con gli e-book non si può.",
+      "Leggi soprattutto fumetti o libri con molte immagini: in scala di grigi non rendono bene."
+    ],
+    "fragen": [
+      {
+        "f": "Posso leggere sul Kindle i libri della biblioteca?",
+        "a": "No, l’Onleihe delle biblioteche comunali sul Kindle non funziona. Con PocketBook e Tolino prendi in prestito direttamente sull’apparecchio, con Kobo tramite il computer."
+      },
+      {
+        "f": "Ci sono libri gratuiti per il Kindle?",
+        "a": "Sì, soprattutto classici il cui diritto d’autore è scaduto. Li trovi gratis nello store Kindle e su Project Gutenberg, lì senza registrazione e senza protezione anticopia."
+      },
+      {
+        "f": "Mi serve Kindle Unlimited?",
+        "a": "No. È un abbonamento facoltativo con una vasta scelta di libri. Conviene solo se leggi molto e ti piace la scelta. Provalo prima, spesso c’è un mese di prova gratuito."
+      },
+      {
+        "f": "Quanto dura la batteria?",
+        "a": "Secondo Amazon un Kindle dura da 6 a 12 settimane a seconda del modello, se leggi circa mezz’ora al giorno e il Wi-Fi è spento. Con molta luce e Wi-Fi la batteria si scarica prima."
+      },
+      {
+        "f": "Il calcolo vale anche in Austria e in Svizzera?",
+        "a": "Il 20 per cento vale per la Germania, in Austria e in Svizzera la differenza può essere diversa. Il prezzo del libro lo imposti tu nel calcolatore."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "ZDFheute: E-Book-Reader im Test, mit Kaufberatung (agosto 2025)",
+        "url": "https://www.zdfheute.de/ratgeber/buch-ebook-reader-test-kaufberatung-100.html",
+        "text": "gli e-book costano in media il 20 per cento in meno delle edizioni stampate, l’Onleihe funziona solo con Tolino e PocketBook, la carta elettronica è delicata per gli occhi"
+      },
+      {
+        "name": "Perlentaucher e Statista (2016)",
+        "text": "regola empirica degli editori: l’e-book circa il 20 per cento sotto il libro stampato, e-book bestseller nel 2016 in media il 19 per cento sotto il rilegato"
+      },
+      {
+        "name": "Onleihe: elenco di compatibilità degli e-reader (aggiornato ad agosto 2017)",
+        "url": "https://cms.onleihe.de/opencms/sites/default/divibib-customer/common/de/eBookReaderKompatibilitaetsliste_Onleihe.pdf",
+        "text": "gli e-reader Kindle sono un sistema chiuso e non compatibili, sul Tolino prendi in prestito direttamente"
+      },
+      {
+        "name": "Guida rapida “Onleihe 3 auf dem PocketBook” (ekz)",
+        "url": "https://medienwelten.ekz.de/_files_media/downloads/kurzleitung_-_onleihe_3_auf_dem_pocketbook_2319.pdf",
+        "text": "gli e-reader PocketBook hanno accesso diretto all’Onleihe"
+      },
+      {
+        "name": "GIGA (ottobre 2025), bluepick e testberichte.de",
+        "text": "l’Onleihe non funziona su nessun Kindle, perché gli e-reader Kindle non supportano la sua protezione anticopia, con PocketBook prendi in prestito senza passare dal computer"
+      },
+      {
+        "name": "Corte di giustizia dell’Unione europea: comunicato stampa 159/19 sulla sentenza Tom Kabinet (dicembre 2019)",
+        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2019-12/cp190159de.pdf",
+        "text": "chi rivende e-book usati ha bisogno del consenso degli autori"
+      },
+      {
+        "name": "GIGA e Macwelt",
+        "text": "i libri Kindle non si possono semplicemente passare agli amici, condividere si può solo tramite la biblioteca familiare nella propria famiglia"
+      },
+      {
+        "name": "PLOS ONE: Benedetto e altri, E-Readers and Visual Fatigue (dicembre 2013)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0083676",
+        "text": "l’inchiostro elettronico si legge in modo simile alla carta, uno schermo LCD affaticava di più gli occhi (in inglese)"
+      },
+      {
+        "name": "Project Gutenberg: aiuto per tablet, telefoni ed e-reader",
+        "url": "https://www.gutenberg.org/help/mobile.html",
+        "text": "e-book gratuiti senza registrazione e senza protezione anticopia, anche per il Kindle (in inglese)"
+      },
+      {
+        "name": "GIGA e schieb.de",
+        "text": "i classici di pubblico dominio sono gratuiti nello store Kindle"
+      },
+      {
+        "name": "GIGA (agosto 2025), GSMArena, Liliputing, The eBook Reader, netzwelt e mobiflip",
+        "text": "con Send to Kindle gli e-book senza protezione anticopia arrivano all’apparecchio tramite app o e-mail, la versione con pubblicità mostra offerte nella schermata di blocco e nella home, Kindle Unlimited offre di continuo mesi gratuiti per provare"
+      },
+      {
+        "name": "Test e articoli sui modelli Kindle: Notebookcheck, WinFuture, t-online, t3n, TechRadar, Gizmodo, Tom's Guide, allesebook e ComputerBase",
+        "text": "dimensioni e peso, luce calda solo dal Paperwhite"
+      },
+      {
+        "name": "Test degli e-reader a colori: Der Standard, Galaxus, netzwelt, PC Games Hardware, TechRadar, Expert Reviews, homeandsmart, bluepick, ifun.de, GamePro e mobiflip",
+        "text": "costano di più, ottimi per fumetti, libri per bambini e immagini, per semplici romanzi basta un apparecchio senza colore"
+      },
+      {
+        "name": "GameStar (agosto 2024) e SlashGear (ottobre 2025)",
+        "text": "un e-book ha di solito da 1 a 5 MB, su 16 GB ci stanno quindi alcune migliaia di libri"
+      },
+      {
+        "name": "Indicazioni degli editori da Thalia (ottobre 2026)",
+        "text": "i tascabili da 384 a 400 pagine pesano da 301 a 318 g e sono spessi 2,5 cm, per il calcolatore"
+      },
+      {
+        "name": "Indicazioni dei produttori",
+        "text": "batteria, luce, pubblicità e biblioteca familiare secondo Amazon, prestito tramite il computer secondo Kobo, Onleihe sul Tolino secondo un comunicato stampa di Tolino (aprile 2026)"
+      },
+      {
+        "name": "Il mio calcolatore",
+        "text": "14 € a libro stimati, e-book il 20 per cento più economici, i libri gratuiti fanno risparmiare il prezzo intero, 15 minuti a libro per negozio o ordine, tascabile 300 g e 2,5 cm, le ipotesi sono nella pagina del Kindle sotto il calcolatore"
+      }
+    ],
+    "geprueft": "2026-12-02"
   }
 ];

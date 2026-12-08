@@ -243,5 +243,14 @@ const UI_TEXTE = {
   "Alle Rechner": "Tous les calculateurs",
   "Haushalts-Check": "Bilan maison",
   "Alle Rechner auf einen Blick": "Tous les calculateurs en un coup d’œil",
-  "Oder mach den Haushalts-Check: fünf kurze Fragen": "Ou faites le bilan maison\u202f: cinq questions courtes"
+  "Oder mach den Haushalts-Check: fünf kurze Fragen": "Ou faites le bilan maison\u202f: cinq questions courtes",
+  // Umrechner Backofen -> Airfryer (8.12.2026)
+  "Backofen-Rezept in den Airfryer umrechnen": "Convertir une recette de four pour l’airfryer",
+  "Gib Temperatur und Zeit aus deinem Backofen-Rezept ein. Du bekommst einen Startwert für deinen Airfryer.": "Saisissez la température et la durée de votre recette de four. Vous obtenez une valeur de départ pour votre airfryer.",
+  "Temperatur im Rezept": "Température dans la recette",
+  "Zeit im Rezept": "Durée dans la recette",
+  "Das ist eine Faustregel zum Start: etwa 20 Grad weniger und etwa ein Fünftel kürzer. Leg das Essen möglichst in einer Schicht in den Korb und füll ihn nicht zu voll. Schüttel oder wende es zwischendurch einmal. Vorheizen ist meist nicht nötig, höchstens ein paar Minuten. Für Tiefkühlware gilt die Regel nicht, nimm dort die Angabe auf der Packung.": "C’est une règle empirique pour démarrer : environ 20 degrés de moins et environ un cinquième de temps en moins. Mettez si possible les aliments en une seule couche dans le panier et ne le remplissez pas trop. Secouez ou retournez une fois en cours de cuisson. Le préchauffage n’est en général pas nécessaire, quelques minutes au plus. La règle ne s’applique pas aux produits surgelés, suivez alors l’indication de l’emballage.",
+  "Quellen: Umrechnungsregeln von Instant Pot UK, Arla Foods UK, SBS Food, Tasting Table, der Washington Post und Ideal Home sowie das Airfryer-Kochbuch des Mid and East Antrim Borough Council (2022 bis 2026).": "Sources : règles de conversion d’Instant Pot UK, d’Arla Foods UK, de SBS Food, de Tasting Table, du Washington Post et d’Ideal Home, ainsi que le livre de cuisine airfryer du Mid and East Antrim Borough Council (2022 à 2026).",
+  "Backofen umrechnen": "Convertir le four",
+  "Stell etwa {t} Grad und {z} Minuten ein. Schau ein paar Minuten früher zum ersten Mal nach.": "Réglez environ {t} degrés et {z} minutes. La première fois, jetez un œil quelques minutes plus tôt."
 };

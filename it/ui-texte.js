@@ -243,5 +243,14 @@ const UI_TEXTE = {
   "Alle Rechner": "Tutti i calcolatori",
   "Haushalts-Check": "Check di casa",
   "Alle Rechner auf einen Blick": "Tutti i calcolatori in un colpo d’occhio",
-  "Oder mach den Haushalts-Check: fünf kurze Fragen": "Oppure fai il check di casa: cinque domande brevi"
+  "Oder mach den Haushalts-Check: fünf kurze Fragen": "Oppure fai il check di casa: cinque domande brevi",
+  // Umrechner Backofen -> Airfryer (8.12.2026)
+  "Backofen-Rezept in den Airfryer umrechnen": "Convertire una ricetta da forno per l’airfryer",
+  "Gib Temperatur und Zeit aus deinem Backofen-Rezept ein. Du bekommst einen Startwert für deinen Airfryer.": "Inserisci temperatura e tempo della tua ricetta da forno. Ottieni un valore di partenza per il tuo airfryer.",
+  "Temperatur im Rezept": "Temperatura nella ricetta",
+  "Zeit im Rezept": "Tempo nella ricetta",
+  "Das ist eine Faustregel zum Start: etwa 20 Grad weniger und etwa ein Fünftel kürzer. Leg das Essen möglichst in einer Schicht in den Korb und füll ihn nicht zu voll. Schüttel oder wende es zwischendurch einmal. Vorheizen ist meist nicht nötig, höchstens ein paar Minuten. Für Tiefkühlware gilt die Regel nicht, nimm dort die Angabe auf der Packung.": "È una regola pratica per cominciare: circa 20 gradi in meno e circa un quinto di tempo in meno. Metti se possibile il cibo in un solo strato nel cestello e non riempirlo troppo. Scuoti o gira una volta a metà cottura. Il preriscaldamento di solito non serve, al massimo pochi minuti. La regola non vale per i surgelati, lì segui l’indicazione sulla confezione.",
+  "Quellen: Umrechnungsregeln von Instant Pot UK, Arla Foods UK, SBS Food, Tasting Table, der Washington Post und Ideal Home sowie das Airfryer-Kochbuch des Mid and East Antrim Borough Council (2022 bis 2026).": "Fonti: regole di conversione di Instant Pot UK, Arla Foods UK, SBS Food, Tasting Table, del Washington Post e di Ideal Home, oltre al ricettario per airfryer del Mid and East Antrim Borough Council (dal 2022 al 2026).",
+  "Backofen umrechnen": "Convertire il forno",
+  "Stell etwa {t} Grad und {z} Minuten ein. Schau ein paar Minuten früher zum ersten Mal nach.": "Imposta circa {t} gradi e {z} minuti. La prima volta controlla qualche minuto prima."
 };

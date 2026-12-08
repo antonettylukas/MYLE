@@ -510,6 +510,9 @@ a { color: var(--accent); }
 .rechner-details[open] > summary::before { transform: rotate(45deg); }
 .rechner-details[open] > .rechner { border-radius: 0 0 var(--radius) var(--radius); border-top: 0; }
 .rechner { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.umr-ergebnis { margin: 0; font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+.umr-hinweis { margin: 0; }
+.umr-quelle { margin: 0; font-size: 0.85rem; color: var(--muted); }
 .rechner h3 { font-family: var(--font-display); font-size: 1.35rem; margin: 0; letter-spacing: -0.01em; }
 .felder { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px 24px; margin: 0; }
 .feld { display: flex; flex-direction: column; gap: 6px; border: 0; padding: 0; margin: 0; min-width: 0; }

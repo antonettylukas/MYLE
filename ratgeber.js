@@ -794,5 +794,654 @@ const RATGEBER = [
       { name: "Vorjahresmodelle, Modellnamen und Sets", text: "Anker (November 2025) und Stiftung Warentest zu Smartphone-Preisen (Juli 2026) zu sinkenden Preisen nach dem Marktstart, TechRadar (November 2024), netzwelt.de (März 2023) zu ähnlichen Namen mit anderer Station, Which? (November 2023) und CHOICE (November 2026) zu Sets" },
       { name: "Weitere Ratgeber zum Black Friday", text: "Utopia (November 2025) mit der WISO-Auswertung, Verbraucherzentrale Südtirol (November 2023) zu Ware aus Fernost, ZDFheute (November 2025) zum Preisalarm, heise online zur EU-Prüfung und GIGA (November 2026) zu den Terminen und früheren Aktionen" }
     ]
+  },
+  {
+    "id": "smarte-thermostate-ersparnis",
+    "produkt": "thermostate",
+    "titel": "Wie viel sparen smarte Thermostate wirklich?",
+    "frage": "Wie viel sparen smarte Thermostate wirklich?",
+    "beschreibung": "Was Tests und Studien zur Ersparnis mit smarten Thermostaten sagen, wovon sie bei dir abhängt, was sie in Euro bringt und wann sie wenig sparen.",
+    "kurzantwort": "Meist 5 bis 10 Prozent deiner Heizkosten, wenn sie nach einem Heizplan runterdrehen, während du weg bist oder schläfst. Mehr ist drin, wenn deine Heizung bisher meist durchläuft und deine Wohnung schlecht gedämmt ist. Drehst du schon zuverlässig selbst runter, sparst du weniger, und Herstellerangaben von bis zu 30 Prozent werden laut ADAC selten erreicht.",
+    "abschnitte": [
+      {
+        "titel": "Was Tests und Studien sagen",
+        "absaetze": [
+          "Unabhängige Stellen kommen auf ähnliche Werte. Das Umweltbundesamt schreibt, dass programmierbare Thermostate etwa 10 Prozent Energie sparen können, co2online nennt rund 10 Prozent weniger Heizkosten. Der ADAC rechnet in der Praxis mit 5 bis 8 Prozent.",
+          "Die Stiftung Warentest hat 2023 elf smarte Thermostate getestet. Für eine eher schlecht gedämmte Wohnung mit 70 m² rechnete sie mit rund 100 € Ersparnis im Jahr.",
+          "Höher lag eine Feldstudie des Karlsruher Instituts für Technologie (KIT): In Mehrfamilienhäusern, in denen ein Teil der Wohnungen smarte Thermostate bekam, wurden in drei Wintermonaten rund 15,5 Prozent Wärme eingespart, bereinigt um das Wetter. Untersucht wurden aber nur wenige Wohnungen, und ein Industriepartner hat die Studie unterstützt."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Quelle",
+            "Ersparnis",
+            "Gilt für"
+          ],
+          "zeilen": [
+            [
+              "Umweltbundesamt",
+              "etwa 10 % Energie",
+              "programmierbare Thermostate"
+            ],
+            [
+              "co2online",
+              "rund 10 % Heizkosten",
+              "programmierbare Thermostate"
+            ],
+            [
+              "ADAC",
+              "5 bis 8 % Heizkosten",
+              "smarte Thermostate im Alltag"
+            ],
+            [
+              "Stiftung Warentest",
+              "rund 100 € im Jahr",
+              "70 m², eher schlecht gedämmt"
+            ],
+            [
+              "KIT-Feldstudie",
+              "rund 15,5 % Wärme",
+              "drei Wintermonate, kleine Stichprobe"
+            ],
+            [
+              "Herstellerangaben",
+              "bis zu 30 %",
+              "laut ADAC selten erreicht"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Wovon es bei dir abhängt",
+        "absaetze": [
+          "Gespart wird nur, wenn die Thermostate die Temperatur senken, während du weg bist oder schläfst. Als Faustregel spart jedes Grad weniger rund 6 Prozent Heizenergie.",
+          "Am meisten bringt es, wenn deine Heizung bisher meist durchläuft, du tagsüber oft weg bist und deine Wohnung schlecht gedämmt ist. In einer gut gedämmten Wohnung bringt das Absenken weniger. Drehst du schon jetzt jeden Heizkörper zuverlässig selbst runter, sparen dir die Thermostate vor allem Mühe.",
+          "Wichtig ist auch, wie du deine Heizung bezahlst. Bei einer Zentralheizung im Mehrfamilienhaus wird nur ein Teil der Kosten nach Verbrauch verteilt. Dann kommt meist nur die Hälfte bis gut zwei Drittel der Ersparnis bei dir an. Wie das genau geht, erkläre ich im Ratgeber „Lohnen sich smarte Thermostate in der Mietwohnung?“."
+        ]
+      },
+      {
+        "titel": "Was das in Euro heißt",
+        "absaetze": [
+          "Zahlst du 1.000 € im Jahr fürs Heizen, sind 5 bis 10 Prozent davon 50 bis 100 € im Jahr. Bei 2.000 € sind es 100 bis 200 €.",
+          "Mein Rechner rechnet mit 12 Prozent, wenn deine Heizung bisher meist durchläuft. Drehst du manchmal selbst runter, sind es 8 Prozent, drehst du immer selbst runter, 4 Prozent. Für die Batterien zieht er etwa 1 € pro Thermostat und Jahr ab.",
+          "Ob sich der Kaufpreis schnell bezahlt macht, hängt vor allem davon ab, wie viele Heizkörper du ausstattest und wie viel du sparst. Der ADAC kommt in seinem Beispiel mit fünf Thermostaten auf knapp vier Jahre, laut Stiftung Warentest rechnet sich die Anschaffung erst langfristig. Die Bequemlichkeit hast du dagegen vom ersten Tag an."
+        ]
+      },
+      {
+        "titel": "Warum manche weniger sparen als gedacht",
+        "absaetze": [
+          "Ein Thermostat spart nur, wenn du es arbeiten lässt. Das zeigt ein Feldversuch in den USA mit 1.385 Haushalten: Dort sparten smarte Thermostate im Schnitt keine Energie, weil viele die geplanten Temperaturen immer wieder von Hand übersteuerten.",
+          "Auch Forschende der TH Köln schreiben, dass die Thermostate nur sparen, wenn sie wie vorgesehen genutzt werden. Und der ADAC sieht in ihnen vor allem einen Gewinn an Komfort, weniger ein Sparwunder."
+        ]
+      },
+      {
+        "titel": "So holst du mehr heraus",
+        "absaetze": [
+          "Stell einen Heizplan für die Werktage und einen fürs Wochenende ein und lass ihn laufen. Kommst du einmal früher heim, drehst du kurz höher, danach geht es wieder nach Plan weiter.",
+          "Senk die Temperatur ab, wenn du weg bist oder schläfst, aber nicht zu weit: Unter 16 Grad sollte es nicht fallen, sonst steigt das Risiko für Schimmel.",
+          "Viele Thermostate merken, wenn beim Lüften die Temperatur plötzlich fällt, und drehen dann eine Weile runter. Das Umweltbundesamt rät außerdem, Heizkörper und Thermostate nicht mit Möbeln oder Vorhängen zu verdecken.",
+          "Dazu kommt der Komfort: Kurz bevor du heimkommst, ist es schon warm, während du arbeitest, ist die Heizung runtergedreht, und vergessen kannst du es auch nicht mehr."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Was dir smarte Thermostate mit deinen eigenen Heizkosten bringen, rechnest du auf meiner Seite zu den Heizkörper-Thermostaten aus. Dort findest du auch meine Empfehlungen, mit und ohne Zentrale.",
+      "knopf": "Zu den Thermostaten mit Rechner",
+      "link": "/thermostate"
+    },
+    "wannNicht": [
+      "Du drehst schon jeden Heizkörper zuverlässig runter, wenn du gehst und nachts: Dann sparst du vor allem Mühe.",
+      "Du bist fast den ganzen Tag zu Hause: Dann senkt der Plan vor allem nachts ab, und es bleibt wenig übrig.",
+      "Deine Wohnung ist modern und gut gedämmt: Dann bringt das Absenken weniger.",
+      "Du hast eine Fußbodenheizung: Dafür brauchst du ein Raumthermostat an der Wand, Thermostate für den Heizkörper passen nicht.",
+      "In deinem Haus werden die Heizkosten nur nach Fläche verteilt: Dann kommt von der Ersparnis kaum etwas bei dir an."
+    ],
+    "fragen": [
+      {
+        "f": "Sparen smarte Thermostate mehr als programmierbare ohne App?",
+        "a": "Gespart wird vor allem durch den Heizplan. Den können auch einfache programmierbare Thermostate, und auf sie beziehen sich die rund 10 Prozent von Umweltbundesamt und co2online. Smarte Modelle machen es bequemer: Du änderst den Plan in der App, und viele merken, wenn ein Fenster offen ist."
+      },
+      {
+        "f": "Was kosten die Thermostate im Betrieb?",
+        "a": "Wenig. Sie laufen mit Batterien, meist zwei AA pro Gerät, die laut Herstellern bis zu zwei Jahre halten. Mein Rechner zieht dafür etwa 1 € pro Thermostat und Jahr ab. Bei manchen Herstellern, zum Beispiel tado, kosten einzelne Funktionen ein Abo. Das prüfst du am besten vor dem Kauf."
+      },
+      {
+        "f": "Lohnt sich das Absenken auch mit einer Wärmepumpe?",
+        "a": "Nur in Maßen: Bei Wärmepumpen sollte die Nachtabsenkung laut ADAC moderat ausfallen. Heizt die Wärmepumpe über eine Fußbodenheizung, brauchst du ohnehin ein Raumthermostat an der Wand statt Thermostaten am Heizkörper."
+      },
+      {
+        "f": "Wie merke ich, ob ich wirklich spare?",
+        "a": "Vergleich deinen Verbrauch mit dem Vorjahr, am besten Monat für Monat. Hast du in Deutschland eine Zentralheizung mit fernablesbaren Zählern, bekommst du dafür jeden Monat eine Verbrauchsinfo. Denk daran, dass ein milder Winter auch ohne Thermostate spart. Ein einzelner Winter ist darum noch kein sicherer Beweis."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Umweltbundesamt: Richtiges Heizen schützt das Klima und den Geldbeutel (November 2026)",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiges-heizen-schuetzt-das-klima-den-geldbeutel",
+        "text": "programmierbare Thermostate können etwa 10 % Energie sparen, je schlechter ein Haus gedämmt ist, desto mehr lohnt sich das Herunterdrehen, zu wenig heizen erhöht die Schimmelgefahr, Möbel und Vorhänge gehören nicht vor Heizkörper und Thermostatventile"
+      },
+      {
+        "name": "co2online: Pressemitteilung zu programmierbaren Thermostaten (Oktober 2023)",
+        "url": "https://www.co2online.de/presse/heizkosten-senken-10-prozent-weniger-durch-programmierbare-thermostate/",
+        "text": "rund zehn Prozent weniger Heizkosten mit programmierbaren Thermostaten, Mieter brauchen dafür keine Genehmigung des Vermieters"
+      },
+      {
+        "name": "ADAC: Smarte Heizkörperthermostate (Oktober 2026)",
+        "text": "in der Praxis 5 bis 8 Prozent weniger Heizkosten, vor allem sinnvoll, wenn Räume zeitweise leer stehen oder der Heizbedarf hoch ist, Herstellerangaben von bis zu 30 Prozent selten erreicht, bei Wärmepumpen nur moderat absenken, Fußbodenheizung braucht Raum- oder Wandthermostate, im Beispiel mit fünf Thermostaten nach knapp vier Jahren bezahlt, zwei AA-Batterien, Abo bei tado, vor allem ein Komfort-Gewinn"
+      },
+      {
+        "name": "Stiftung Warentest: Smarte Heizkörperthermostate im Test (Heft 9/2023), dazu Berichte von IKZ und t-online",
+        "text": "elf Thermostate getestet, für eine eher schlecht gedämmte Wohnung mit 70 m² rund 100 € Ersparnis im Jahr, die Anschaffung rechnet sich erst langfristig, in gut gedämmten Wohnungen bringt das Drosseln weniger"
+      },
+      {
+        "name": "Karlsruher Institut für Technologie (KIT): Heizkosten sparen durch intelligente Steuerung (April 2023) und Working Paper von Lennerts und Kropp",
+        "url": "https://www.kit.edu/kit/32405.php",
+        "text": "rund 15,5 Prozent weniger Wärmeverbrauch in drei Wintermonaten, verglichen mit dem nach den Vorjahren erwarteten Verbrauch, Mehrfamilienhäuser der Effizienzklasse D, kleine Stichprobe, unterstützt von einem Industriepartner"
+      },
+      {
+        "name": "Becker Friedman Institute, University of Chicago: The Human Perils of Scaling Smart Technologies (September 2022)",
+        "url": "https://bfi.uchicago.edu/insight/research-summary/the-human-perils-of-scaling-smart-technologies-evidence-from-field-experiments/",
+        "text": "Feldversuch mit 1.385 Haushalten, kein messbarer Effekt auf den Energieverbrauch, weil die Nutzer die geplanten Temperaturen oft von Hand übersteuerten (auf Englisch)"
+      },
+      {
+        "name": "TH Köln und Universität Luxemburg: Datenerhebung und Analyse der Heizenergieeffizienz mit Smart Home Technologien (Symposium Energieinnovation, Graz, Februar 2024)",
+        "text": "Einsparungen nur, wenn die Thermostate wie vorgesehen genutzt werden, für genauere Aussagen braucht es längere Beobachtungen"
+      },
+      {
+        "name": "Verbraucherzentrale Hamburg: Gut geheizt durch den Winter (Dezember 2025)",
+        "url": "https://www.vzhh.de/themen/bauen-wohnen-energie/heizung/gut-geheizt-durch-den-winter",
+        "text": "jedes Grad weniger spart etwa 6 Prozent Heizenergie, kälter als 16 °C sollte es nicht sein, sonst kann sich Schimmel bilden"
+      },
+      {
+        "name": "Deutsche Energie-Agentur (dena) und Stiftung Warentest",
+        "text": "rund 6 Prozent weniger Heizenergie pro Grad"
+      },
+      {
+        "name": "Utopia: Smarte Thermostate, so viel kannst du sparen (aktualisiert 2025)",
+        "text": "die Ersparnis hängt davon ab, wie gewissenhaft du schon ohne smarte Thermostate heizt, und von der Dämmung, zwei AA-Batterien pro Thermostat"
+      },
+      {
+        "name": "Heizkostenverordnung, § 7",
+        "url": "https://www.gesetze-im-internet.de/heizkostenv/__7.html",
+        "text": "50 bis 70 Prozent der Kosten einer zentralen Heizung nach Verbrauch, der Rest nach Fläche, Details für Österreich und die Schweiz im Ratgeber zur Mietwohnung"
+      },
+      {
+        "name": "Mein Rechner",
+        "text": "12, 8 oder 4 Prozent Ersparnis, je nachdem, wie du bisher heizt, Batterien etwa 1 € pro Thermostat und Jahr, die Annahmen stehen auf der Thermostat-Seite unter dem Rechner"
+      },
+      {
+        "name": "Herstellerangaben",
+        "text": "Batterien bis zu zwei Jahre und Erkennung offener Fenster laut eQ-3 (Homematic IP), AVM (FRITZ!), Aqara und Eurotronic"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "balkonkraftwerk-winter",
+    "produkt": "balkonkraftwerk",
+    "titel": "Lohnt sich ein Balkonkraftwerk im Winter?",
+    "frage": "Lohnt sich ein Balkonkraftwerk im Winter?",
+    "beschreibung": "Wie viel Strom ein Balkonkraftwerk im Winter liefert, warum du ihn fast ganz selbst nutzt, was Schnee und Frost ausmachen und ob sich ein Speicher lohnt.",
+    "kurzantwort": "Ja, es liefert auch im Winter Strom, an einem Wintertag aber meist nur etwa eine halbe bis anderthalb Kilowattstunden. Von November bis Februar kommen bei Solaranlagen nur etwa 10 bis 18 Prozent des Jahresertrags zusammen, senkrecht am Balkon etwas mehr. Dafür nutzt du den Winterstrom fast ganz selbst, und ob sich dein Set lohnt, entscheidet das ganze Jahr.",
+    "abschnitte": [
+      {
+        "titel": "So viel Strom kommt im Winter",
+        "absaetze": [
+          "Im Winter steht die Sonne tief, die Tage sind kurz und oft trüb. Ein Set mit rund 800 Watt liefert an einem Wintertag darum meist nur etwa eine halbe bis anderthalb Kilowattstunden. An einem sonnigen Sommertag ist es ein Vielfaches.",
+          "Über die Monate gerechnet kommen bei Solaranlagen in Deutschland von November bis Februar nur etwa 10 bis 18 Prozent des Jahresertrags zusammen, je nach Region und Ausrichtung. Dezember und Januar sind die schwächsten Monate mit je nur etwa 2 bis 4 Prozent. Den größten Teil liefert eine Solaranlage von April bis September."
+        ]
+      },
+      {
+        "titel": "Was das in Euro heißt",
+        "absaetze": [
+          "Bei einem Strompreis von 37 Cent pro Kilowattstunde, dem Schnitt in Deutschland, sind eine halbe bis anderthalb Kilowattstunden etwa 20 bis 55 Cent am Tag. Im Monat sind das grob 5 bis 17 €.",
+          "Das klingt wenig, aber im Winter zählt fast jede Kilowattstunde voll. Denn was dein Set liefert, verbrauchen Kühlschrank, Router und die übrigen Geräte im Haushalt meist sofort. Ins Netz geht im Winter kaum etwas, und davon hättest du in Deutschland meist ohnehin nichts."
+        ]
+      },
+      {
+        "titel": "Senkrecht am Balkon hat im Winter einen Vorteil",
+        "absaetze": [
+          "Die tiefe Wintersonne trifft steil stehende Module fast im rechten Winkel. Senkrecht am Balkongeländer holst du darum im Winter mehr heraus als mit flach liegenden Modulen, und Schnee bleibt an senkrechten Modulen kaum liegen.",
+          "Übers ganze Jahr liefern senkrechte Module aber weniger als schräg aufgestellte. Mein Rechner rechnet bei einem Set mit rund 900 Watt Modulen nach Süden mit rund 600 Kilowattstunden im Jahr am Balkon und rund 850 schräg aufgestellt."
+        ]
+      },
+      {
+        "titel": "Schnee, Frost und Sturm",
+        "absaetze": [
+          "Kälte schadet den Modulen nicht, sie arbeiten bei Kälte sogar etwas besser als im heißen Sommer. Schnee ist das größere Problem: Liegt eine geschlossene Schneedecke auf den Modulen, liefern sie fast nichts.",
+          "Kratz Schnee nie mit Schabern oder Schaufeln ab, das kann die Zellen beschädigen. Kommst du gefahrlos dran, schieb ihn vorsichtig mit einem weichen Besen herunter, sonst lass ihn liegen, bis er abrutscht oder taut. Auf ein verschneites Dach steigst du nicht.",
+          "Prüf vor dem Winter, ob die Halterung fest sitzt. Im Test der Stiftung Warentest knickten bei fünf von acht Sets die Halterungen im simulierten Sturm ein oder brachen.",
+          "Achte auch auf Schatten: Bei tiefer Sonne werfen Nachbarhäuser, Mauern und Bäume im Winter deutlich längere Schatten als im Sommer."
+        ]
+      },
+      {
+        "titel": "Lohnt sich ein Speicher für den Winter?",
+        "absaetze": [
+          "Kaum. Im Winter bleibt tagsüber selten Strom übrig, den ein Speicher aufnehmen könnte, darum wird er an vielen Tagen nicht voll. Steht er draußen, lädt er bei Frost je nach Modell langsamer oder macht eine Pause.",
+          "Dazu kommt sein eigener Verbrauch: Mein Rechner zieht dafür 35 Kilowattstunden im Jahr ab, weil ein Speicher rund um die Uhr ein paar Watt braucht. Seinen Nutzen hat er vor allem im Sommerhalbjahr, wenn mittags viel übrig bleibt."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Was dir ein Balkonkraftwerk übers ganze Jahr bringt, mit und ohne Speicher, rechnest du auf meiner Seite zum Balkonkraftwerk mit deinem eigenen Verbrauch aus.",
+      "knopf": "Zum Balkonkraftwerk mit Rechner",
+      "link": "/balkonkraftwerk"
+    },
+    "wannNicht": [
+      "Du willst vor allem im Winter Strom sparen: Dafür ist ein Balkonkraftwerk zu klein, den meisten Strom liefert es im Sommer.",
+      "Deine Module stehen im Winter im Schatten von Nachbarhäusern oder Bäumen: Dann kommt bei tiefer Sonne kaum Licht an.",
+      "Du überlegst, nur für den Winter einen Speicher zu kaufen: Im Winter bleibt kaum Strom übrig, den er speichern könnte.",
+      "Dein Balkon zeigt nach Norden: Dann lohnt es sich das ganze Jahr kaum."
+    ],
+    "fragen": [
+      {
+        "f": "Muss ich das Balkonkraftwerk im Winter abbauen?",
+        "a": "Nein. Frost schadet den Modulen nicht, und auch im Winter liefert es Strom, den du fast ganz selbst nutzt. Prüf vor dem Winter nur, ob die Halterung fest sitzt."
+      },
+      {
+        "f": "Soll ich Schnee von den Modulen räumen?",
+        "a": "Am Balkongeländer ist das meist nicht nötig, weil an senkrechten Modulen kaum Schnee liegen bleibt. Liegt doch welcher drauf und kommst du gefahrlos dran, nimm einen weichen Besen. Harte Werkzeuge können die Zellen beschädigen."
+      },
+      {
+        "f": "Warum liefert mein Set im Winter so wenig?",
+        "a": "Die Sonne steht tief, die Tage sind kurz, und oft ist es bewölkt oder neblig. Dazu kommen längere Schatten und manchmal Schnee. Das ist normal und kein Defekt. Ab März steigt der Ertrag wieder deutlich."
+      },
+      {
+        "f": "Gilt das auch in Österreich und der Schweiz?",
+        "a": "Die Zahlen hier stammen aus Deutschland. In Österreich und der Schweiz gelten außerdem andere Regeln für Leistung und Anmeldung. Die stehen auf meiner Seite zum Balkonkraftwerk."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Verbraucherzentrale: Balkonkraftwerk, Solarstrom vom Balkon direkt in die Steckdose (Juli 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715",
+        "text": "senkrechte Module kappen die Spitzen im Sommer und erhöhen im Winterhalbjahr die nutzbaren Erträge, das Modul darf durch Wind nicht beschädigt oder gelöst werden"
+      },
+      {
+        "name": "Energieagentur Ebersberg-München: Fachgespräch Balkonkraftwerke (Juli 2025)",
+        "url": "https://energieagentur-ebe-m.de/data/dokumente/Fachgespraeche_ab2021/2025_07_08_Stecker_Solar_BH.pdf",
+        "text": "900 Watt nach Süden senkrecht rund 720 kWh im Jahr, schräg rund 1.020 kWh, der Strom wird weitgehend im Haus verbraucht, bei schlechtem Wetter geringer Überschuss, mit ein bis zwei Modulen wird ein Speicher selten voll"
+      },
+      {
+        "name": "Stadtwerke Düsseldorf: PV im Winter (Oktober 2025)",
+        "text": "Oktober bis März rund 23 Prozent des Jahresertrags einer Dachanlage, Dezember rund 1,5 und Januar rund 2,2 Prozent, je kälter die Luft, desto effizienter, eine geschlossene Schneedecke stoppt die Erzeugung fast ganz, an steilen Dächern rutscht Schnee meist ab"
+      },
+      {
+        "name": "Ökovolt (Solarfachbetrieb): Photovoltaik im Winter (September 2026)",
+        "text": "November bis Februar rund 18 Prozent beim Süddach in Süddeutschland, Dezember und Januar je knapp 4 Prozent, steile Module liefern im Winter mehr, Module verlieren je Grad über 25 °C rund 0,3 bis 0,4 Prozent Leistung, Schnee liegen lassen, keine Schaufeln oder Schaber, im Winter wird ein Speicher an vielen Tagen nicht voll, bei Kälte laden viele Speicher langsamer"
+      },
+      {
+        "name": "Solantiq: Solarertrag im Winter (März 2026)",
+        "text": "im Dezember 0,5 bis 1 kWh pro kWp und Tag, im Diagramm November bis Februar rund 12 Prozent des Jahres, für den Winter wären steile Module ideal, Kälte erhöht den Wirkungsgrad leicht, Frost schadet den Modulen nicht, Schnee blockiert fast ganz, nie ein verschneites Dach betreten, im Winter wird der Speicher seltener voll"
+      },
+      {
+        "name": "balkon-kraft-werke.de: Balkonkraftwerk im Winter (Oktober 2026) und Speicher im Winter laden (Juni 2026)",
+        "text": "800-Watt-Set an einem trüben Januartag 0,8 bis 1,5 kWh, an einem sonnigen Julitag 4 bis 5 kWh, Dezember und Januar je rund 2 bis 3 Prozent des Jahres, steile oder senkrechte Module treffen die tiefe Sonne fast im rechten Winkel und Schnee bleibt kaum liegen, Eigenverbrauch im Winter fast immer nahe 100 Prozent, nicht abkratzen, viele Speicher laden um den Gefrierpunkt langsamer oder pausieren"
+      },
+      {
+        "name": "netzwelt: Balkonkraftwerke im Winter (Mai 2025)",
+        "text": "600-Watt-Set im Winter meist 0,3 bis 0,8 kWh am Tag, niedrige Temperaturen verbessern die Effizienz, eine Schneeschicht blockiert das Licht, vorsichtig mit einem weichen Besen räumen, im Winter längere Schatten von Mauern, Nachbarhäusern und Bäumen"
+      },
+      {
+        "name": "Stiftung Warentest: Balkonkraftwerke im Test (Heft 6/2025)",
+        "text": "am Balkongeländer 600 bis 720 kWh im Jahr, bei fünf von acht Sets knickten die Halterungen im simulierten Sturm ein oder brachen"
+      },
+      {
+        "name": "BDEW (Bundesverband der Energie- und Wasserwirtschaft): Strompreisanalyse August 2026",
+        "url": "https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_082026.pdf",
+        "text": "37 Cent pro kWh für Haushalte in Deutschland"
+      },
+      {
+        "name": "Mein Rechner",
+        "text": "Set mit rund 900 Watt Modulen und 800-Watt-Wechselrichter: nach Süden senkrecht am Balkon rund 600 kWh im Jahr, schräg aufgestellt rund 850 kWh, ein Speicher braucht selbst rund 35 kWh im Jahr, die Annahmen stehen auf der Balkonkraftwerk-Seite unter dem Rechner"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "kaffeevollautomat-ab-wann",
+    "produkt": "kaffeevollautomat",
+    "titel": "Ab wann lohnt sich ein Kaffeevollautomat?",
+    "frage": "Ab wann lohnt sich ein Kaffeevollautomat?",
+    "beschreibung": "Ab wie vielen Tassen am Tag sich ein Kaffeevollautomat gegenüber Kapseln rechnet, was eine Tasse kostet und wie lange es dauert, bis er bezahlt ist.",
+    "kurzantwort": "Ein Kaffeevollautomat lohnt sich ab etwa zwei Tassen am Tag, wenn du bisher Markenkapseln trinkst. Dann sparst du laut meinem Rechner rund 10 € im Monat, bei drei Tassen rund 18 €. Trinkst du günstige Kapseln vom Discounter oder Filterkaffee, rechnet er sich beim Geld kaum. Am schnellsten lohnt er sich, wenn du dir sonst oft Kaffee unterwegs kaufst.",
+    "abschnitte": [
+      {
+        "titel": "Was eine Tasse kostet",
+        "absaetze": [
+          "Eine Markenkapsel kostet rund 40 Cent. Günstige Kapseln vom Discounter liegen um 20 Cent, im Kapseltest der Stiftung Warentest 2025 kosteten sie zum Beispiel 17 und 19 Cent.",
+          "Aus dem Vollautomaten kostet eine Tasse mit Bohnen, Wasser und Strom je nach Bohnen etwa 10 bis 20 Cent. Mein Rechner nimmt 15 Cent. Filterkaffee ist noch günstiger, laut Stiftung Warentest rund 11 Cent pro Tasse.",
+          "Gegenüber einer Markenkapsel sparst du also rund 25 Cent pro Tasse, gegenüber einer günstigen Kapsel nur etwa 5 Cent. Davon gehen noch Entkalker, Reiniger und Wasserfilter ab. Mein Rechner zieht dafür 5 € im Monat ab."
+        ]
+      },
+      {
+        "titel": "Ab wie vielen Tassen es sich rechnet",
+        "absaetze": [
+          "So viel bleibt laut meinem Rechner im Monat übrig, wenn du statt Kapseln oder Kaffee unterwegs den Vollautomaten nimmst. Die Pflege ist schon abgezogen. Milch rechnet er nicht mit, weil du sie bei beiden brauchst."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Was du bisher trinkst",
+            "Ersparnis im Monat laut meinem Rechner"
+          ],
+          "zeilen": [
+            [
+              "1 Tasse Markenkapseln am Tag",
+              "rund 3 €"
+            ],
+            [
+              "2 Tassen Markenkapseln am Tag",
+              "rund 10 €"
+            ],
+            [
+              "3 Tassen Markenkapseln am Tag",
+              "rund 18 €"
+            ],
+            [
+              "2 Tassen günstige Kapseln am Tag",
+              "nichts"
+            ],
+            [
+              "5 Kaffees pro Woche unterwegs",
+              "rund 68 €"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Bis der Kaufpreis wieder drin ist",
+        "absaetze": [
+          "Bei einer Tasse am Tag bleibt also kaum etwas übrig, und der Kaufpreis kommt kaum wieder herein. Ab zwei Tassen Markenkapseln wird es spürbar, ab drei deutlich. Zum selben Schluss kommen mehrere Kostenratgeber im Netz.",
+          "Stiftung Warentest hat auch den Gerätepreis auf jede Tasse umgelegt. Bei Wenigtrinkern kostet eine Tasse aus dem Vollautomaten so im Schnitt 39 Cent, fast so viel wie eine Markenkapsel. Bei Vieltrinkern sind es 19 Cent.",
+          "Bis der Kaufpreis wieder drin ist, vergehen laut diesen Ratgebern bei zwei bis drei Tassen am Tag etwa anderthalb bis drei Jahre. Mein Rechner ist vorsichtiger: Er zieht den ganzen Kaufpreis ab, nicht nur den Aufpreis zu einer Kapselmaschine, und dazu die Pflege.",
+          "Mit den Geräten auf meiner Seite dauert es so bei zwei Tassen am Tag etwa dreieinhalb bis sechseinhalb Jahre, bei drei Tassen etwa zwei bis knapp vier. Mit guter Pflege hält ein Vollautomat oft rund zehn Jahre. Ab zwei Tassen am Tag holst du den Kaufpreis also meist herein, bevor er ersetzt werden muss."
+        ]
+      },
+      {
+        "titel": "Kaffee unterwegs zählt am meisten",
+        "absaetze": [
+          "Kaufst du dir öfter einen Kaffee beim Bäcker oder im Café, rechnet sich ein Vollautomat viel schneller. Ein Cappuccino kostete im Juni 2026 in zehn deutschen Großstädten im Schnitt 3,80 €, laut einer Studie des Kaffeehändlers Coffee Friend. Mein Rechner nimmt vorsichtig 3,50 €.",
+          "Machst du dir fünf davon pro Woche zu Hause, sparst du laut meinem Rechner rund 68 € im Monat. Zähl aber nur die Kaffees, die du wirklich zu Hause trinken würdest, nicht das Treffen mit Freunden im Café.",
+          "Nimmst du deinen Kaffee im eigenen Becher mit, fallen auch die Einwegbecher weg."
+        ]
+      },
+      {
+        "titel": "Was du sonst bedenken solltest",
+        "absaetze": [
+          "Ein Vollautomat braucht jeden Tag ein paar Handgriffe: Kaffeesatz und Tropfschale leeren und nach Milchgetränken das Milchsystem spülen. Dazu kommt regelmäßig das Entkalken, das Gerät zeigt dir an, wann es so weit ist.",
+          "Er braucht auch Platz: Die Geräte auf meiner Seite sind 44 bis 47 Zentimeter tief. Miss vorher nach, ob er auf deine Arbeitsfläche passt.",
+          "Muss nach Jahren die Pumpe, das Mahlwerk oder die Brühgruppe repariert werden, kann das teuer werden. Regelmäßige Pflege und Entkalken helfen, dass es nicht so weit kommt.",
+          "Dafür mahlt er jede Tasse frisch, macht dir Espresso und Cappuccino auf Knopfdruck, und der Kapselmüll fällt weg. Bei zwei Tassen am Tag sind das 730 Kapseln im Jahr."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Was dir ein Vollautomat bei deinen Tassen bringt und wann der Kaufpreis wieder drin ist, rechnest du auf meiner Seite zum Kaffeevollautomaten für jedes Gerät aus.",
+      "knopf": "Zum Kaffeevollautomaten mit Rechner",
+      "link": "/kaffeevollautomat"
+    },
+    "wannNicht": [
+      "Du trinkst höchstens eine Tasse am Tag: Dann bleibt laut meinem Rechner kaum etwas übrig.",
+      "Du trinkst günstige Kapseln vom Discounter oder Filterkaffee: Dann sparst du mit einem Vollautomaten kaum Geld.",
+      "Du willst dich nicht jeden Tag um die Maschine kümmern: Kaffeesatz, Tropfschale und Milchsystem brauchen ein paar Handgriffe.",
+      "Deine Arbeitsfläche ist knapp: Die Geräte auf meiner Seite sind 44 bis 47 Zentimeter tief."
+    ],
+    "fragen": [
+      {
+        "f": "Lohnt sich ein Vollautomat auch gegenüber Filterkaffee?",
+        "a": "Beim Geld nicht. Filterkaffee ist laut Stiftung Warentest die günstigste Art, Kaffee zu machen, auch weil die Maschine wenig kostet. Dafür mahlt ein Vollautomat jede Tasse frisch und macht dir Espresso und Cappuccino auf Knopfdruck."
+      },
+      {
+        "f": "Ich habe schon eine Kapselmaschine. Lohnt sich der Umstieg?",
+        "a": "Ab etwa zwei Tassen Markenkapseln am Tag ja, nur brauchst du etwas Geduld: Bis der Kaufpreis wieder drin ist, dauert es laut meinem Rechner einige Jahre. Gibt deine Kapselmaschine ohnehin bald auf, geht es schneller, weil du dir eine neue sparst."
+      },
+      {
+        "f": "Was kostet die Pflege?",
+        "a": "Mein Rechner zieht für Entkalker, Reiniger und Wasserfilter 5 € im Monat ab. Je nach Gerät und Filter sind es etwa 30 bis 120 € im Jahr, mit Wasserfilter eher mehr."
+      },
+      {
+        "f": "Muss ich die Milch mitrechnen?",
+        "a": "Nein. Für einen Cappuccino brauchst du bei beiden Maschinen Milch, darum lässt mein Rechner sie weg. Machst du Cappuccino bisher mit Milchkapseln, sparst du etwas mehr als angezeigt."
+      },
+      {
+        "f": "Gilt das auch in Österreich und der Schweiz?",
+        "a": "Die Preise hier gelten für Deutschland, in Österreich und der Schweiz können sie anders liegen. Für die Schweiz nennt der Ratgeber geldalltag.ch 45 bis 90 Rappen pro Kapsel und 15 bis 30 Rappen pro Tasse aus Bohnen. Auch dort ist die Tasse aus dem Vollautomaten also deutlich günstiger."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Stiftung Warentest: Pressemitteilung vom 23. November 2023 (Heft 12/2023)",
+        "text": "Filterkaffee ist am günstigsten, rund 11 Cent pro Tasse, ein Vollautomat lohnt sich erst bei viel Kaffee: mit Gerätepreis im Schnitt 39 Cent pro Tasse für Wenigtrinker und 19 Cent für Vieltrinker"
+      },
+      {
+        "name": "Stiftung Warentest: Kaffeekapseln im Test (Heft 9/2025)",
+        "text": "Discounter-Kapseln für 17 und 19 Cent pro Kapsel"
+      },
+      {
+        "name": "Coffee Friend (Kaffeehändler): Cappuccino-Preise in zehn deutschen Großstädten (Juni 2026)",
+        "text": "im Schnitt 3,80 Euro"
+      },
+      {
+        "name": "geldalltag.ch: Kapsel oder Vollautomat? (August 2026)",
+        "text": "Kapsel 45 bis 90 Rappen, Tasse aus Bohnen 15 bis 30 Rappen, ab rund zwei bis drei Tassen am Tag ist der Vollautomat in zwei bis drei Jahren bezahlt, Pflege 60 bis 120 Franken im Jahr, Reparaturen an Brüheinheit oder Mahlwerk können dreistellig werden, mit Entkalkung und Reinigung acht bis zwölf Jahre"
+      },
+      {
+        "name": "testranking.de: Kaffee-Kostenrechner (Juli 2026)",
+        "text": "ab etwa zwei bis drei Tassen am Tag gewinnt der Kaffee aus Bohnen, bei drei Tassen ist der Aufpreis nach etwa anderthalb Jahren drin, bei einer Tasse dauert es deutlich länger, Kapsel 39 Cent"
+      },
+      {
+        "name": "kaffeebewertung.de: Kapselmaschine, Kosten im Vergleich (Mai 2026)",
+        "text": "Nespresso-Kapsel rund 42 Cent, Bohnen rund 9 Cent pro Tasse, Filterkaffee 8 Cent, bei zwei Tassen am Tag nach etwa 18 Monaten bezahlt, bei einer Tasse nach vier Jahren"
+      },
+      {
+        "name": "kostenlupe.de: Kaffeevollautomat Kosten (Juli 2026)",
+        "text": "Bohnen rund 12 Cent pro Tasse, Pflege 30 bis 60 Euro im Jahr, Filterkaffee nur wenige Cent, eine typische Reparatur rund 118 Euro, mit guter Pflege rund zehn Jahre"
+      },
+      {
+        "name": "haltbarkeitsinfo.de: Haltbarkeit von Kaffeevollautomaten (Mai 2026)",
+        "text": "bei sachgerechter Pflege im Schnitt 8 bis 15 Jahre, Mittelklasse 8 bis 12, die Lebensdauer hängt an Entkalkung und Reinigung, Reparaturen je nach Defekt 50 bis 250 Euro"
+      },
+      {
+        "name": "Ippen Media (leinetal24): Was ein Kaffee zu Hause kostet (August 2026)",
+        "text": "Kapsel im Schnitt 30 bis 45 Cent, aus dem Vollautomaten etwas über zehn Cent pro Tasse, beim Vollautomaten der größte Pflegeaufwand und viel Platzbedarf"
+      },
+      {
+        "name": "vollebohne.de, vollbohne.de und reparaturoderneu.de (2026)",
+        "text": "Preise für Kapseln, Bohnen, Entkalker, Reiniger und Wasserfilter, unter etwa anderthalb Tassen am Tag rechnet sich ein Vollautomat kaum"
+      },
+      {
+        "name": "Herstellerangaben und Anleitungen",
+        "text": "tägliche Pflege, Anzeige zum Entkalken und Maße laut De'Longhi, Melitta, Siemens und Nivona"
+      },
+      {
+        "name": "Mein Rechner",
+        "text": "Markenkapsel 40 Cent, Discounter-Kapsel 20 Cent, Tasse aus dem Vollautomaten 15 Cent, Pflege 5 Euro im Monat, Kaffee unterwegs 3,50 Euro, Milch nicht mitgerechnet, die Annahmen stehen auf der Kaffeevollautomat-Seite unter dem Rechner"
+      }
+    ],
+    "geprueft": "2026-12-02"
+  },
+  {
+    "id": "kindle-lohnt-sich",
+    "produkt": "kindle",
+    "titel": "Lohnt sich ein Kindle?",
+    "frage": "Lohnt sich ein Kindle?",
+    "beschreibung": "Wie viel du mit einem Kindle beim Bücherkauf sparst, wann er bezahlt ist, was er sonst bringt und für wen ein anderer E-Reader besser passt.",
+    "kurzantwort": "Ein Kindle lohnt sich, wenn du regelmäßig liest, etwa ab einem Buch im Monat. Dann sparst du laut meinem Rechner rund 34 bis 56 € im Jahr, je nachdem, ob auch kostenlose Klassiker dabei sind. So ist der einfache Kindle nach etwa drei bis viereinhalb Jahren bezahlt, bei zwei Büchern im Monat nach etwa zwei. Leihst du gern in der Stadtbücherei, nimm einen anderen E-Reader: Die Onleihe läuft auf dem Kindle nicht.",
+    "abschnitte": [
+      {
+        "titel": "Was du beim Bücherkauf sparst",
+        "absaetze": [
+          "E-Books sind in Deutschland im Schnitt etwa 20 Prozent günstiger als das gedruckte Buch. Mein Rechner nimmt 14 € pro Buch, eine Mischung aus Taschenbüchern und gebundenen Büchern. Das sind knapp 3 € weniger pro Buch.",
+          "Mehr bringen Bücher, die du gratis liest. Viele Klassiker gibt es kostenlos, zum Beispiel im Kindle-Shop und bei Project Gutenberg, und jedes davon spart den vollen Preis.",
+          "So viel spart dir ein Kindle laut meinem Rechner im Jahr, und so lange dauert es, bis der einfache Kindle bezahlt ist. Gerechnet ist mit 14 € pro Buch."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Was du liest",
+            "Ersparnis im Jahr laut meinem Rechner",
+            "Einfacher Kindle bezahlt nach"
+          ],
+          "zeilen": [
+            [
+              "6 Bücher im Jahr",
+              "rund 17 €",
+              "gut 9 Jahren"
+            ],
+            [
+              "12 Bücher im Jahr",
+              "rund 34 €",
+              "rund 4,5 Jahren"
+            ],
+            [
+              "12 Bücher, davon 2 gratis",
+              "rund 56 €",
+              "knapp 3 Jahren"
+            ],
+            [
+              "24 Bücher, davon 2 gratis",
+              "rund 90 €",
+              "knapp 2 Jahren"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Wann er sich beim Geld kaum rechnet",
+        "absaetze": [
+          "Liest du nur ein paar Bücher im Jahr, dauert es laut meinem Rechner viele Jahre, bis der Kindle bezahlt ist. Dann kaufst du ihn eher wegen des Komforts als wegen des Geldes.",
+          "Paperwhite und Colorsoft kosten mehr, bei ihnen dauert es entsprechend länger. Bei einem Buch im Monat mit zwei kostenlosen Klassikern ist der Paperwhite laut meinem Rechner nach knapp vier Jahren bezahlt.",
+          "Ein Abo wie Kindle Unlimited brauchst du dafür nicht. Es lohnt sich nur, wenn du viel liest und dir die Auswahl gefällt."
+        ]
+      },
+      {
+        "titel": "Was ein Kindle sonst bringt",
+        "absaetze": [
+          "Ein neues Buch ist in Sekunden auf dem Gerät, ohne Weg in den Laden. Mein Rechner zählt dafür 15 Minuten pro Buch.",
+          "Der einfache Kindle ist leichter als ein Taschenbuch und fasst tausende Bücher. Im Urlaub bleibt dein Koffer so leichter, und dein Regal bleibt frei: Bei zwölf Büchern im Jahr sind das laut meinem Rechner 30 Zentimeter und 3,6 Kilo weniger.",
+          "Die Schrift stellst du so groß ein, wie du willst. Mit dem Licht liest du abends im Bett, ohne die Lampe anzumachen, warmes Licht hat aber erst der Paperwhite.",
+          "E-Ink liest sich ähnlich wie Papier. In einer Studie im Fachjournal PLOS ONE ermüdete ein LCD-Bildschirm die Augen stärker als E-Ink.",
+          "Der Akku hält laut Amazon je nach Modell 6 bis 12 Wochen, wenn du etwa eine halbe Stunde am Tag liest und das WLAN aus ist."
+        ]
+      },
+      {
+        "titel": "Was du vorher wissen solltest",
+        "absaetze": [
+          "Bücher aus der Stadtbücherei laufen auf dem Kindle nicht, denn die Onleihe unterstützt ihn nicht. Leihst du dort viel, ist ein anderer E-Reader die bessere Wahl.",
+          "E-Books kannst du nicht an Freunde verleihen oder weiterverkaufen. Teilen geht nur über die Familienbibliothek im eigenen Haushalt.",
+          "E-Books aus anderen Shops gehen nur ohne Kopierschutz, die schickst du mit „Send to Kindle“ per App oder E-Mail aufs Gerät.",
+          "Bilder und Comics sehen in Graustufen nicht gut aus. Dafür gibt es Geräte mit Farbe, die aber mehr kosten.",
+          "Achte beim Kauf darauf, ob „mit Werbung“ dabeisteht. Diese Version zeigt Angebote auf dem Sperrbildschirm und auf der Startseite und ist etwas günstiger."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Was dir ein Kindle bei deinen Büchern bringt und wann er bezahlt ist, rechnest du auf meiner Seite zum Kindle mit deinem eigenen Buchpreis aus.",
+      "knopf": "Zum Kindle mit Rechner",
+      "link": "/kindle"
+    },
+    "wannNicht": [
+      "Du leihst deine Bücher in der Stadtbücherei: Die Onleihe läuft auf dem Kindle nicht, mit einem PocketBook oder Tolino schon.",
+      "Du liest nur ein paar Bücher im Jahr: Dann ist der Kindle laut meinem Rechner erst nach vielen Jahren bezahlt.",
+      "Du gibst gelesene Bücher gern weiter oder verkaufst sie: Das geht mit E-Books nicht.",
+      "Du liest vor allem Comics oder Bücher mit vielen Bildern: In Graustufen sehen sie nicht gut aus."
+    ],
+    "fragen": [
+      {
+        "f": "Kann ich Bücher aus der Bücherei auf dem Kindle lesen?",
+        "a": "Nein, die Onleihe der Stadtbüchereien funktioniert auf dem Kindle nicht. Mit PocketBook und Tolino leihst du direkt am Gerät, mit Kobo über den Computer."
+      },
+      {
+        "f": "Gibt es kostenlose Bücher für den Kindle?",
+        "a": "Ja, vor allem Klassiker, deren Urheberrecht abgelaufen ist. Du findest sie kostenlos im Kindle-Shop und bei Project Gutenberg, dort ohne Anmeldung und ohne Kopierschutz."
+      },
+      {
+        "f": "Brauche ich Kindle Unlimited?",
+        "a": "Nein. Das ist ein freiwilliges Abo mit einer großen Auswahl an Büchern. Es lohnt sich nur, wenn du viel liest und dir die Auswahl gefällt. Teste es vorher, oft gibt es einen kostenlosen Probemonat."
+      },
+      {
+        "f": "Wie lange hält der Akku?",
+        "a": "Laut Amazon hält ein Kindle je nach Modell 6 bis 12 Wochen, wenn du etwa eine halbe Stunde am Tag liest und das WLAN aus ist. Mit viel Licht und WLAN ist der Akku früher leer."
+      },
+      {
+        "f": "Gilt die Rechnung auch in Österreich und der Schweiz?",
+        "a": "Die 20 Prozent gelten für Deutschland, in Österreich und der Schweiz kann der Abstand anders sein. Den Buchpreis stellst du im Rechner selbst ein."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "ZDFheute: E-Book-Reader im Test, mit Kaufberatung (August 2025)",
+        "url": "https://www.zdfheute.de/ratgeber/buch-ebook-reader-test-kaufberatung-100.html",
+        "text": "E-Books sind im Schnitt 20 Prozent günstiger als gedruckte Ausgaben, die Onleihe funktioniert nur mit Tolino und PocketBook, das E-Paper ist augenfreundlich"
+      },
+      {
+        "name": "Perlentaucher und Statista (2016)",
+        "text": "Faustregel der Verlage: das E-Book etwa 20 Prozent unter dem gedruckten Buch, Bestseller-E-Books 2016 im Schnitt 19 Prozent unter dem Hardcover"
+      },
+      {
+        "name": "Onleihe: Kompatibilitätsliste für E-Book-Reader (Stand August 2017)",
+        "url": "https://cms.onleihe.de/opencms/sites/default/divibib-customer/common/de/eBookReaderKompatibilitaetsliste_Onleihe.pdf",
+        "text": "Kindle-Reader sind ein geschlossenes System und nicht kompatibel, am Tolino leihst du direkt"
+      },
+      {
+        "name": "Kurzanleitung „Onleihe 3 auf dem PocketBook“ (ekz)",
+        "url": "https://medienwelten.ekz.de/_files_media/downloads/kurzleitung_-_onleihe_3_auf_dem_pocketbook_2319.pdf",
+        "text": "die PocketBook-E-Reader haben direkten Zugriff auf die Onleihe"
+      },
+      {
+        "name": "GIGA (Oktober 2025), bluepick und testberichte.de",
+        "text": "die Onleihe läuft auf keinem Kindle, weil die Kindle-Reader ihren Kopierschutz nicht unterstützen, mit PocketBook leihst du ohne Umweg über den Computer"
+      },
+      {
+        "name": "Gerichtshof der Europäischen Union: Pressemitteilung 159/19 zum Urteil Tom Kabinet (Dezember 2019)",
+        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2019-12/cp190159de.pdf",
+        "text": "wer gebrauchte E-Books weiterverkauft, braucht die Zustimmung der Urheber"
+      },
+      {
+        "name": "GIGA und Macwelt",
+        "text": "Kindle-Bücher kannst du nicht einfach an Freunde weitergeben, teilen geht nur über die Familienbibliothek im eigenen Haushalt"
+      },
+      {
+        "name": "PLOS ONE: Benedetto u. a., E-Readers and Visual Fatigue (Dezember 2013)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0083676",
+        "text": "E-Ink liest sich ähnlich wie Papier, ein LCD-Bildschirm ermüdete die Augen stärker (auf Englisch)"
+      },
+      {
+        "name": "Project Gutenberg: Hilfe zu Tablets, Handys und E-Readern",
+        "url": "https://www.gutenberg.org/help/mobile.html",
+        "text": "kostenlose E-Books ohne Anmeldung und ohne Kopierschutz, auch für den Kindle (auf Englisch)"
+      },
+      {
+        "name": "GIGA und schieb.de",
+        "text": "gemeinfreie Klassiker gibt es im Kindle-Shop kostenlos"
+      },
+      {
+        "name": "GIGA (August 2025), GSMArena, Liliputing, The eBook Reader, netzwelt und mobiflip",
+        "text": "mit Send to Kindle kommen E-Books ohne Kopierschutz per App oder E-Mail aufs Gerät, die Version mit Werbung zeigt Angebote auf Sperrbildschirm und Startseite, Kindle Unlimited gibt es immer wieder mit Gratis-Monaten zum Testen"
+      },
+      {
+        "name": "Tests und Berichte zu den Kindle-Modellen: Notebookcheck, WinFuture, t-online, t3n, TechRadar, Gizmodo, Tom's Guide, allesebook und ComputerBase",
+        "text": "Größe und Gewicht, warmes Licht erst ab dem Paperwhite"
+      },
+      {
+        "name": "Tests der Farb-E-Reader: Der Standard, Galaxus, netzwelt, PC Games Hardware, TechRadar, Expert Reviews, homeandsmart, bluepick, ifun.de, GamePro und mobiflip",
+        "text": "sie kosten mehr, gut für Comics, Kinderbücher und Bilder, für reine Romane reicht ein Gerät ohne Farbe"
+      },
+      {
+        "name": "GameStar (August 2024) und SlashGear (Oktober 2025)",
+        "text": "ein E-Book hat meist 1 bis 5 MB, auf 16 GB passen also einige tausend Bücher"
+      },
+      {
+        "name": "Verlagsangaben bei Thalia (Oktober 2026)",
+        "text": "Taschenbücher mit 384 bis 400 Seiten wiegen 301 bis 318 g und sind 2,5 cm dick, für den Rechner"
+      },
+      {
+        "name": "Herstellerangaben",
+        "text": "Akku, Licht, Werbung und Familienbibliothek laut Amazon, Ausleihe über den Computer laut Kobo, Onleihe am Tolino laut einer Pressemitteilung von Tolino (April 2026)"
+      },
+      {
+        "name": "Mein Rechner",
+        "text": "14 € pro Buch geschätzt, E-Books 20 Prozent günstiger, kostenlose Bücher sparen den vollen Preis, 15 Minuten pro Buch für Laden oder Bestellung, Taschenbuch 300 g und 2,5 cm, die Annahmen stehen auf der Kindle-Seite unter dem Rechner"
+      }
+    ],
+    "geprueft": "2026-12-02"
   }
 ];
