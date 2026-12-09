@@ -1981,7 +1981,7 @@ const PRODUKTE = [
         hinweis: "Stiftung Warentest ne l’a pas encore testée, le modèle précédent Laifen Wave y a obtenu « bien » (note 2,2, numéro 12/2024). Elle n’a pas de port USB-C sur le manche et se recharge uniquement sans fil sur sa station.",
         link: amazon("laifen wave pro"),
         alternativen: [
-          { name: "Philips Sonicare 5500", preis: 80, text: "Vainqueur actuel du test chez Stiftung Warentest (« bien », note 1,7, numéro 12/2025). Elle vous avertit quand vous appuyez trop fort et a deux modes.", link: amazon("philips sonicare 5500") }
+          { name: "Philips Sonicare 5500", preis: 80, text: "A été vainqueur du test chez Stiftung Warentest (« bien », note 1,7, numéro 12/2025). Elle vous avertit quand vous appuyez trop fort et a deux modes.", link: amazon("philips sonicare 5500") }
         ]
       },
       {
@@ -1995,19 +1995,20 @@ const PRODUKTE = [
         fuer: "Pour vous si vous voulez des extras : elle adapte son intensité à votre pression et a une appli.",
         hinweis: "Le test date déjà de 2021. Pour la plupart, le milieu de gamme suffit largement.",
         alternativen: [
-          { name: "Philips Sonicare 7100", preis: 140, text: "« Bien » chez Stiftung Warentest (note 1,8, numéro 12/2025) et moins chère que la Prestige.", link: amazon("philips sonicare 7100") }
+          { name: "Philips Sonicare 7100", preis: 140, text: "« Bien » chez Stiftung Warentest (note 1,8, numéro 12/2025), deuxième derrière la Sonicare 5500, et moins chère que la Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")
       }
     ],
     fragen: [
       { f: "Une brosse électrique nettoie-t-elle vraiment mieux ?", a: "Oui. Une grande synthèse de 51 études (Cochrane, 2014) montre que les personnes qui se brossent les dents à l’électrique pendant plus de trois mois ont en moyenne 21 % de plaque en moins et 11 % d’inflammation des gencives en moins qu’avec une brosse manuelle." },
-      { f: "Brosse sonique ou tête rotative : laquelle est la meilleure ?", a: "Les deux nettoient bien. Selon Stiftung Warentest, aucun des deux systèmes n’a d’avantage net pour le brossage. Dans le test le plus récent (numéro 12/2025), c’est une brosse sonique qui est en tête, la Philips Sonicare 5500 (note 1,7). Dans le test précédent, une Oral-B à tête ronde avait gagné (note 1,9). Prenez celle que vous aimez utiliser." },
+      { f: "Brosse sonique ou tête rotative : laquelle est la meilleure ?", a: "Les deux nettoient bien. Selon Stiftung Warentest, aucun des deux systèmes n’a d’avantage net pour le brossage. Dans le test le plus récent (novembre 2026), c’est une Oral-B à tête ronde qui est en tête, l’iO Series 9. Dans le test précédent, une brosse sonique avait gagné, la Philips Sonicare 5500. Prenez celle que vous aimez utiliser." },
       { f: "Tous les combien change-t-on la tête de brosse ?", a: "Environ tous les trois mois, ou plus tôt si les poils s’écartent. Certains modèles vous le rappellent." },
       { f: "Comment bien se brosser les dents ?", a: "Deux fois par jour pendant deux minutes. Vous tenez la tête légèrement contre les dents et la guidez lentement de dent en dent. Inutile de frotter, la brosse s’en charge." },
       { f: "Ai-je besoin de l’appli ?", a: "Non. Sur la Laifen Wave Pro, l’appli vous permet de régler le brossage et affiche un bilan de vos temps de brossage. Vous pouvez vous brosser les dents sans téléphone." }
     ],
     quellen: [
+      { name: "Stiftung Warentest\u202f: test des brosses à dents électriques (novembre 2026)", text: "onze nouvelles brosses, vainqueur Oral-B iO Series 9 (note 1,8)" },
       { name: "Stiftung Warentest\u202f: test des brosses à dents électriques (numéro 12/2025)", text: "vainqueur Philips Sonicare 5500 (note 1,7), Sonicare 7100 (note 1,8), ni les brosses soniques ni les têtes rotatives n’ont d’avantage net pour le brossage" },
       { name: "Stiftung Warentest\u202f: test des brosses à dents électriques (numéro 12/2024)", text: "vainqueur Oral-B iO Series 3N (note 1,9), Laifen Wave et version précédente de la Philips Sonicare 3100 «\u202fbien\u202f» (note 2,2 chacune), Silk'n SonicSmile Plus meilleur rapport qualité-prix (note 2,3)" },
       { name: "Stiftung Warentest\u202f: test des brosses à dents électriques (numéro 12/2021)", text: "vainqueur Philips Sonicare Prestige 9900 (note 1,8)" },

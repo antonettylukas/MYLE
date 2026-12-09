@@ -2002,7 +2002,7 @@ const PRODUKTE = [
         hinweis: "Stiftung Warentest non l’ha ancora testato, il modello precedente Laifen Wave lì è stato giudicato “buono” (voto 2,2, numero 12/2024). Non ha una porta USB-C sul manico e si ricarica solo senza fili sulla sua base.",
         link: amazon("laifen wave pro"),
         alternativen: [
-          { name: "Philips Sonicare 5500", preis: 80, text: "Attuale vincitore del test di Stiftung Warentest (“buono”, voto 1,7, numero 12/2025). Ti avvisa quando premi troppo e ha due modalità.", link: amazon("philips sonicare 5500") },
+          { name: "Philips Sonicare 5500", preis: 80, text: "È stato vincitore del test di Stiftung Warentest (“buono”, voto 1,7, numero 12/2025). Ti avvisa quando premi troppo e ha due modalità.", link: amazon("philips sonicare 5500") },
           { name: "Laifen Wave", preis: 80, text: "Il modello precedente, più economico, “buono” per Stiftung Warentest (voto 2,2, numero 12/2024). Però non ha il sensore di pressione.", link: amazon("laifen wave") }
         ]
       },
@@ -2017,19 +2017,20 @@ const PRODUKTE = [
         fuer: "Per te se vuoi qualcosa in più: adatta l’intensità alla tua pressione e ha un’app.",
         hinweis: "Il test è già del 2021. Per la maggior parte delle persone la fascia media basta e avanza.",
         alternativen: [
-          { name: "Philips Sonicare 7100", preis: 140, text: "“Buono” per Stiftung Warentest (voto 1,8, numero 12/2025) e più economico del Prestige.", link: amazon("philips sonicare 7100") }
+          { name: "Philips Sonicare 7100", preis: 140, text: "“Buono” per Stiftung Warentest (voto 1,8, numero 12/2025), secondo dietro il Sonicare 5500, e più economico del Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")
       }
     ],
     fragen: [
       { f: "Uno spazzolino elettrico pulisce davvero meglio?", a: "Sì. Una grande analisi di 51 studi (Cochrane, 2014) mostra che chi si lava i denti con lo spazzolino elettrico per più di tre mesi ha in media il 21 % di placca in meno e l’11 % di infiammazione gengivale in meno rispetto allo spazzolino manuale." },
-      { f: "Sonico o con testina rotante: quale è meglio?", a: "Puliscono bene entrambi. Secondo Stiftung Warentest, nessuno dei due sistemi ha vantaggi chiari nella pulizia. Nel test più recente (numero 12/2025) è in testa uno spazzolino sonico, il Philips Sonicare 5500 (voto 1,7). Nel test precedente aveva vinto un Oral-B con testina rotonda (voto 1,9). Prendi quello che ti piace usare." },
+      { f: "Sonico o con testina rotante: quale è meglio?", a: "Puliscono bene entrambi. Secondo Stiftung Warentest, nessuno dei due sistemi ha vantaggi chiari nella pulizia. Nel test più recente (novembre 2026) è in testa un Oral-B con testina rotonda, l’iO Series 9. Nel test precedente aveva vinto uno spazzolino sonico, il Philips Sonicare 5500. Prendi quello che ti piace usare." },
       { f: "Ogni quanto cambio la testina?", a: "Circa ogni tre mesi, o prima se le setole si aprono. Alcuni modelli te lo ricordano." },
       { f: "Come mi lavo i denti nel modo giusto?", a: "Due volte al giorno per due minuti. Tieni la testina leggermente contro i denti e la guidi piano da un dente all’altro. Non devi strofinare, lo fa lo spazzolino." },
       { f: "Mi serve l’app?", a: "No. Sul Laifen Wave Pro con l’app regoli come pulisce e vedi un resoconto dei tuoi tempi di pulizia. Puoi lavarti i denti anche senza telefono." }
     ],
     quellen: [
+      { name: "Stiftung Warentest: test degli spazzolini elettrici (novembre 2026)", text: "undici nuovi spazzolini, Oral-B iO Series 9 vincitore (voto 1,8)" },
       { name: "Stiftung Warentest: test degli spazzolini elettrici (numero 12/2025)", text: "Philips Sonicare 5500 vincitore (voto 1,7), Sonicare 7100 (voto 1,8), né il sonico né la testina rotante con vantaggi chiari nella pulizia" },
       { name: "Stiftung Warentest: test degli spazzolini elettrici (numero 12/2024)", text: "Oral-B iO Series 3N vincitore (voto 1,9), Laifen Wave e la versione precedente del Philips Sonicare 3100 buoni (voto 2,2 ciascuno)" },
       { name: "Stiftung Warentest: test degli spazzolini elettrici (numero 12/2021)", text: "Philips Sonicare Prestige 9900 vincitore (voto 1,8)" },

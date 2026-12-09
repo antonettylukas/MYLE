@@ -2234,7 +2234,7 @@ const PRODUKTE = [
         hinweis: "Bei Stiftung Warentest war sie noch nicht im Test, das Vorgängermodell Laifen Wave war dort gut (Note 2,2, Heft 12/2024). Einen USB-C-Anschluss am Griff hat sie nicht, sie lädt nur kabellos auf ihrer Ladestation.",
         link: amazon("laifen wave pro"),
         alternativen: [
-          { name: "Philips Sonicare 5500", preis: 80, text: "Aktueller Testsieger bei Stiftung Warentest (gut, Note 1,7, Heft 12/2025). Sie warnt dich, wenn du zu fest drückst, und hat zwei Putzmodi.", link: amazon("philips sonicare 5500") },
+          { name: "Philips Sonicare 5500", preis: 80, text: "War Testsieger bei Stiftung Warentest (gut, Note 1,7, Heft 12/2025). Sie warnt dich, wenn du zu fest drückst, und hat zwei Putzmodi.", link: amazon("philips sonicare 5500") },
           { name: "Oral-B iO Series 3N", preis: 70, text: "War Testsieger bei Stiftung Warentest (gut, Note 1,9, Heft 12/2024). Ein Leuchtring zeigt dir, wenn du zu fest drückst. Drei Putzmodi, ohne App.", link: amazon("oral-b io series 3n") },
           { name: "Laifen Wave", preis: 80, text: "Das günstigere Vorgängermodell, bei Stiftung Warentest gut (Note 2,2, Heft 12/2024). Es hat aber keinen Drucksensor.", link: amazon("laifen wave") }
         ]
@@ -2250,19 +2250,20 @@ const PRODUKTE = [
         fuer: "Für dich, wenn du Extras willst: Sie passt ihre Stärke deinem Druck an und hat eine App.",
         hinweis: "Der Test ist schon von 2021. Für die meisten langt die Mittelklasse völlig aus.",
         alternativen: [
-          { name: "Philips Sonicare 7100", preis: 140, text: "Bei Stiftung Warentest gut (Note 1,8, Heft 12/2025) und günstiger als die Prestige.", link: amazon("philips sonicare 7100") }
+          { name: "Philips Sonicare 7100", preis: 140, text: "Bei Stiftung Warentest gut (Note 1,8, Heft 12/2025), Zweite hinter der Sonicare 5500, und günstiger als die Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")
       }
     ],
     fragen: [
       { f: "Putzt eine elektrische Zahnbürste wirklich besser?", a: "Ja. Eine große Auswertung von 51 Studien (Cochrane, 2014) zeigt: Wer länger als drei Monate elektrisch putzt, hat im Schnitt 21 % weniger Zahnbelag und 11 % weniger Zahnfleischentzündung als mit einer Handzahnbürste." },
-      { f: "Schallzahnbürste oder rotierender Kopf: Was ist besser?", a: "Beides putzt gut. Laut Stiftung Warentest hat keines der beiden Systeme beim Putzen klare Vorteile. Im neuesten Test (Heft 12/2025) liegt eine Schallzahnbürste vorn, die Philips Sonicare 5500 (Note 1,7). Im Test davor gewann eine Oral-B mit rundem Kopf (Note 1,9). Nimm die, die du gern benutzt." },
+      { f: "Schallzahnbürste oder rotierender Kopf: Was ist besser?", a: "Beides putzt gut. Laut Stiftung Warentest hat keines der beiden Systeme beim Putzen klare Vorteile. Im neuesten Test (November 2026) liegt eine Oral-B mit rundem Kopf vorn, die iO Series 9. Im Test davor gewann eine Schallzahnbürste, die Philips Sonicare 5500. Nimm die, die du gern benutzt." },
       { f: "Wie oft wechsle ich den Bürstenkopf?", a: "Etwa alle drei Monate, oder früher, wenn die Borsten auseinanderstehen. Manche Modelle erinnern dich daran." },
       { f: "Wie putze ich richtig?", a: "Zweimal am Tag zwei Minuten. Du hältst den Kopf leicht an die Zähne und führst ihn langsam von Zahn zu Zahn. Schrubben musst du nicht, das macht die Bürste." },
       { f: "Brauche ich die App?", a: "Nein. Bei der Laifen Wave Pro stellst du in der App ein, wie sie putzt, und siehst eine Auswertung deiner Putzzeiten. Putzen kannst du auch ganz ohne Handy." }
     ],
     quellen: [
+      { name: "Stiftung Warentest: Elektrische Zahnbürsten im Test (November 2026)", text: "elf neue Bürsten, Testsieger Oral-B iO Series 9 (Note 1,8)" },
       { name: "Stiftung Warentest: Elektrische Zahnbürsten im Test (Heft 12/2025)", text: "Testsieger Philips Sonicare 5500 (Note 1,7), Sonicare 7100 (Note 1,8), weder Schall noch rotierender Kopf mit klaren Vorteilen beim Putzen" },
       { name: "Stiftung Warentest: Elektrische Zahnbürsten im Test (Heft 12/2024)", text: "Testsieger Oral-B iO Series 3N (Note 1,9), Laifen Wave und die Vorgängerversion der Philips Sonicare 3100 je gut (Note 2,2)" },
       { name: "Stiftung Warentest: Elektrische Zahnbürsten im Test (Heft 12/2021)", text: "Testsieger Philips Sonicare Prestige 9900 (Note 1,8)" },

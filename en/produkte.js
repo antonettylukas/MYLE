@@ -1924,7 +1924,7 @@ const PRODUKTE = [
         hinweis: "Stiftung Warentest hasn't tested it yet; its predecessor, the Laifen Wave, was rated good there (grade 2.2, issue 12/2024). It has no USB-C port on the handle and only charges wirelessly on its charging stand.",
         link: amazon("laifen wave pro"),
         alternativen: [
-          { name: "Philips Sonicare 5500", preis: 80, text: "Current test winner at Stiftung Warentest (good, grade 1.7, issue 12/2025). It warns you when you press too hard and has two brushing modes.", link: amazon("philips sonicare 5500") },
+          { name: "Philips Sonicare 5500", preis: 80, text: "Was test winner at Stiftung Warentest (good, grade 1.7, issue 12/2025). It warns you when you press too hard and has two brushing modes.", link: amazon("philips sonicare 5500") },
           { name: "Oral-B iO Series 3N", preis: 70, text: "Was test winner at Stiftung Warentest (good, grade 1.9, issue 12/2024). A light ring shows you when you press too hard. Three brushing modes, no app.", link: amazon("oral-b io series 3n") },
           { name: "Laifen Wave", preis: 80, text: "The cheaper predecessor, rated good by Stiftung Warentest (grade 2.2, issue 12/2024). But it has no pressure sensor.", link: amazon("laifen wave") }
         ]
@@ -1940,19 +1940,20 @@ const PRODUKTE = [
         fuer: "For you if you want extras: it adapts its strength to your pressure and has an app.",
         hinweis: "The test dates from 2021. For most people the mid-range is more than enough.",
         alternativen: [
-          { name: "Philips Sonicare 7100", preis: 140, text: "Rated good by Stiftung Warentest (grade 1.8, issue 12/2025) and cheaper than the Prestige.", link: amazon("philips sonicare 7100") }
+          { name: "Philips Sonicare 7100", preis: 140, text: "Rated good by Stiftung Warentest (grade 1.8, issue 12/2025), second behind the Sonicare 5500, and cheaper than the Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")
       }
     ],
     fragen: [
       { f: "Does an electric toothbrush really clean better?", a: "Yes. A large review of 51 studies (Cochrane, 2014) shows: people who brush electrically for more than three months have on average 21% less plaque and 11% less gum inflammation than with a manual toothbrush." },
-      { f: "Sonic toothbrush or rotating head: which is better?", a: "Both clean well. According to Stiftung Warentest, neither system has a clear advantage when brushing. In the latest test (issue 12/2025) a sonic toothbrush is ahead, the Philips Sonicare 5500 (grade 1.7). In the test before, an Oral-B with a round head won (grade 1.9). Take the one you like using." },
+      { f: "Sonic toothbrush or rotating head: which is better?", a: "Both clean well. According to Stiftung Warentest, neither system has a clear advantage when brushing. In the latest test (November 2026) an Oral-B with a round head is ahead, the iO Series 9. In the test before, a sonic toothbrush won, the Philips Sonicare 5500. Take the one you like using." },
       { f: "How often do I change the brush head?", a: "About every three months, or sooner if the bristles splay. Some models remind you." },
       { f: "How do I brush properly?", a: "Twice a day for two minutes. You hold the head lightly against your teeth and move it slowly from tooth to tooth. You don't need to scrub, the brush does that." },
       { f: "Do I need the app?", a: "No. On the Laifen Wave Pro the app lets you set how it brushes and shows you a report of your brushing times. You can brush without a phone at all." }
     ],
     quellen: [
+      { name: "Stiftung Warentest: electric toothbrushes test (November 2026)", text: "eleven new toothbrushes, test winner Oral-B iO Series 9 (grade 1.8)" },
       { name: "Stiftung Warentest: electric toothbrushes test (issue 12/2025)", text: "test winner Philips Sonicare 5500 (grade 1.7), Sonicare 7100 (grade 1.8), neither sonic nor rotating heads with a clear advantage when brushing" },
       { name: "Stiftung Warentest: electric toothbrushes test (issue 12/2024)", text: "test winner Oral-B iO Series 3N (grade 1.9), Laifen Wave and the previous version of the Philips Sonicare 3100 both good (grade 2.2), Silk'n SonicSmile Plus best buy (grade 2.3)" },
       { name: "Stiftung Warentest: electric toothbrushes test (issue 12/2021)", text: "test winner Philips Sonicare Prestige 9900 (grade 1.8)" },
