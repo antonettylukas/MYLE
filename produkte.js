@@ -2250,6 +2250,7 @@ const PRODUKTE = [
         fuer: "Für dich, wenn du Extras willst: Sie passt ihre Stärke deinem Druck an und hat eine App.",
         hinweis: "Der Test ist schon von 2021. Für die meisten langt die Mittelklasse völlig aus.",
         alternativen: [
+          { name: "Oral-B iO Series 9", preis: 215, text: "Aktueller Testsieger bei Stiftung Warentest (November 2026, gut, Note 1,8). Anders als die Prestige hat sie einen runden Kopf statt eines Schallkopfes.", link: amazon("oral-b io series 9") },
           { name: "Philips Sonicare 7100", preis: 140, text: "Bei Stiftung Warentest gut (Note 1,8, Heft 12/2025), Zweite hinter der Sonicare 5500, und günstiger als die Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")

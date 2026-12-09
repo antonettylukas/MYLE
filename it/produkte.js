@@ -2017,6 +2017,7 @@ const PRODUKTE = [
         fuer: "Per te se vuoi qualcosa in più: adatta l’intensità alla tua pressione e ha un’app.",
         hinweis: "Il test è già del 2021. Per la maggior parte delle persone la fascia media basta e avanza.",
         alternativen: [
+          { name: "Oral-B iO Series 9", preis: 215, text: "Attuale vincitore del test di Stiftung Warentest (novembre 2026, “buono”, voto 1,8). A differenza del Prestige ha una testina rotonda invece di una testina sonica.", link: amazon("oral-b io series 9") },
           { name: "Philips Sonicare 7100", preis: 140, text: "“Buono” per Stiftung Warentest (voto 1,8, numero 12/2025), secondo dietro il Sonicare 5500, e più economico del Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")

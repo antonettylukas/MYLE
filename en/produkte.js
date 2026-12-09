@@ -1940,6 +1940,7 @@ const PRODUKTE = [
         fuer: "For you if you want extras: it adapts its strength to your pressure and has an app.",
         hinweis: "The test dates from 2021. For most people the mid-range is more than enough.",
         alternativen: [
+          { name: "Oral-B iO Series 9", preis: 215, text: "Current test winner at Stiftung Warentest (November 2026, good, grade 1.8). Unlike the Prestige it has a round brush head instead of a sonic head.", link: amazon("oral-b io series 9") },
           { name: "Philips Sonicare 7100", preis: 140, text: "Rated good by Stiftung Warentest (grade 1.8, issue 12/2025), second behind the Sonicare 5500, and cheaper than the Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")
