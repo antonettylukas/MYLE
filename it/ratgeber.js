@@ -1361,5 +1361,180 @@ const RATGEBER = [
       }
     ],
     "geprueft": "2026-12-02"
+  },
+  {
+    "id": "balkonkraftwerk-mit-speicher",
+    "produkt": "balkonkraftwerk",
+    "titel": "Un impianto da balcone con accumulo conviene?",
+    "frage": "Un impianto da balcone con accumulo conviene?",
+    "beschreibung": "Quanta corrente solare in più usi con un accumulo, dopo quanti anni si ripaga e quando stai meglio senza.",
+    "kurzantwort": "Con due moduli un accumulo si ripaga molto più lentamente dell’impianto da balcone stesso, ma può convenire se costa poco e a mezzogiorno avanza molta corrente. Secondo il mio calcolatore, due persone usano allora ben tre quarti della loro corrente solare invece di circa la metà. Un accumulo economico si ripaga così dopo circa sette anni. Se di giorno consumate comunque molta corrente o se l’accumulo è caro, di solito stai meglio senza.",
+    "abschnitte": [
+      {
+        "titel": "Cosa cambia un accumulo",
+        "absaetze": [
+          "Senza accumulo usi la corrente solare solo nel momento in cui viene prodotta. Quello che frigorifero, router e gli altri apparecchi non usano in quel momento va in rete, e in Germania di solito non ricevi soldi per questo.",
+          "Un accumulo raccoglie questo surplus a mezzogiorno e lo restituisce la sera e di notte. Gli accumuli sulla mia pagina hanno già l’inverter integrato: i moduli si collegano all’accumulo, e solo lui va nella presa. Perché sappia quanta corrente usate in quel momento, un piccolo apparecchio misura al contatore, nel modo più semplice una testina di lettura (legge il consumo sul contatore digitale e si fissa con un magnete)."
+        ]
+      },
+      {
+        "titel": "Quanta corrente in più usi tu stesso",
+        "absaetze": [
+          "Il mio calcolatore parte da un kit con circa 900 watt di moduli che produce circa 600 chilowattora all’anno, in verticale su un balcone esposto a sud. Una famiglia di due persone con 1.900 chilowattora di consumo ne usa senza accumulo circa 300 da sola. Con un accumulo da circa 2 chilowattora sono circa 470.",
+          "A 37 centesimi per chilowattora, la media tedesca, risparmiate così circa 110 € all’anno senza accumulo e circa 175 € con. L’accumulo da solo porta quindi circa 64 € all’anno. Ci sono già dentro le perdite in carica e scarica e la corrente di cui l’accumulo stesso ha bisogno. L’ADAC arriva a quote simili in due esempi di calcolo."
+        ]
+      },
+      {
+        "titel": "Dopo quanti anni l’accumulo si ripaga",
+        "absaetze": [
+          "Un accumulo economico come lo Zendure SolarFlow 800 Plus della mia pagina si ripaga secondo il mio calcolatore dopo circa sei – nove anni. Vale per una famiglia da una a quattro persone con moduli in verticale su un balcone esposto a sud. Se sono inclinati verso sud, producono di più e ne avanza di più: allora sono circa quattro – cinque anni. Se stanno appesi al balcone a est o a ovest, per due persone sono già circa dieci.",
+          "Se il tuo accumulo costa il doppio, ci vuole il doppio del tempo. Se ti serve anche una testina di lettura per il contatore, aggiungila al prezzo.",
+          "È importante perché un accumulo non dura per sempre. L’ADAC calcola da 10 a 15 anni, la HTW Berlin una nuova batteria dopo dieci anni. Secondo la Verbraucherzentrale Niedersachsen i produttori danno di solito dieci anni di garanzia. Il mio calcolatore ti mostra quindi se il tuo accumulo si ripaga entro dieci anni."
+        ]
+      },
+      {
+        "titel": "Quando un accumulo conviene di più",
+        "absaetze": [
+          "Porta di più se a mezzogiorno da voi avanza molta corrente: se di giorno siete a malapena a casa e usate la corrente soprattutto la sera, oppure se i moduli sono inclinati e producono molto. Se di giorno usate comunque molta corrente, per esempio lavorando da casa, usate gran parte della corrente solare da soli anche senza accumulo.",
+          "Con più moduli ne avanza di più. In Germania sono ammessi moduli per un totale fino a 2.000 watt, finché l’inverter eroga al massimo 800 watt. Oltre i 960 watt di potenza dei moduli, però, il kit va collegato a una speciale presa di immissione (per esempio di Wieland), che installa un elettricista qualificato. Secondo la Verbraucherzentrale, l’ADAC e l’associazione TÜV, un accumulo conviene di più con impianti più grandi.",
+          "Se senza accumulo vuoi usarne di più da solo, fai andare lavastoviglie e lavatrice a mezzogiorno, se serve con la partenza ritardata. Non costa nulla."
+        ]
+      },
+      {
+        "titel": "A cosa fare attenzione con un accumulo",
+        "absaetze": [
+          "A marzo 2026 la Stiftung Warentest ha testato cinque accumuli. Il migliore era l’Anker SOLIX Solarbank 3 Pro, ma anche lui solo sufficiente. Tre erano insufficienti perché emettevano segnali di disturbo troppo forti, che possono per esempio disturbare il Wi-Fi. In quattro su cinque, con pioggia forte l’acqua è entrata nella presa dell’apparecchio. Installa quindi l’accumulo al riparo, per esempio sotto una tettoia.",
+          "In carica e scarica nei test si perde circa da un sesto a un quinto della corrente, e giorno e notte l’accumulo stesso ha bisogno di qualche watt. Entrambe le cose sono già considerate nel mio calcolatore.",
+          "Per due moduli di solito basta un accumulo da 1 a 2 chilowattora. La Verbraucherzentrale Niedersachsen consiglia circa 1 chilowattora ogni 1.000 chilowattora di consumo annuo, l’ADAC da 1 a 1,5 per due moduli. Un accumulo più grande in molti giorni non si riempie.",
+          "In Germania registri l’accumulo anche nel Marktstammdatenregister, il registro ufficiale dell’Agenzia federale delle reti per gli impianti elettrici, e molti gestori di rete lo vogliono inoltre segnalato. Non esiste ancora una norma propria per gli accumuli plug-in, e alcuni gestori di rete richiedono che lo colleghi un elettricista. Chiedi quindi al tuo gestore di rete prima dell’acquisto."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Se un accumulo conviene a te, lo calcoli sulla mia pagina dell’impianto da balcone. Imposta nel calcolatore “Con accumulo” e il prezzo del tuo accumulo, e vedi dopo quanti anni si ripaga.",
+      "knopf": "All’impianto da balcone con calcolatore"
+    },
+    "wannNichtTitel": "Quando stai meglio senza accumulo",
+    "wannNicht": [
+      "Di giorno usi molta corrente, per esempio lavorando da casa: allora usi gran parte della corrente solare da solo anche senza accumulo.",
+      "L’accumulo costa il doppio di uno economico e hai due moduli al balcone: allora secondo il mio calcolatore per due persone si ripaga solo dopo circa 14 anni.",
+      "I tuoi moduli sono appesi al balcone a est o a ovest: allora a mezzogiorno avanza meno, e anche un accumulo economico per due persone ha bisogno secondo il mio calcolatore di circa dieci anni per ripagarsi.",
+      "Vuoi usare più corrente da solo soprattutto in inverno: in inverno avanza quasi nulla che un accumulo possa raccogliere."
+    ],
+    "fragen": [
+      {
+        "f": "Con un accumulo ho corrente durante un blackout?",
+        "a": "Solo a una presa di emergenza propria dell’accumulo, come quelle del Solakon ONE e dell’Anker sulla mia pagina. Quello che è collegato direttamente lì continua a funzionare. Dalle prese di casa non arriva corrente solare, perché l’inverter si spegne appena cade la rete. Un kit senza accumulo allora non eroga proprio nulla."
+      },
+      {
+        "f": "Posso aggiungere un accumulo dopo?",
+        "a": "Sì. Se hai già un kit, di solito puoi collegare i suoi moduli a uno degli accumuli sulla mia pagina, perché hanno già l’inverter integrato. Poi registra l’accumulo nel Marktstammdatenregister e chiedi al tuo gestore di rete se lo vuole segnalato."
+      },
+      {
+        "f": "Un accumulo conviene in inverno?",
+        "a": "Poco. In inverno di giorno avanza raramente corrente, perciò in molti giorni non si riempie. La sua utilità sta soprattutto nel semestre estivo, quando a mezzogiorno ne avanza molta."
+      },
+      {
+        "f": "Vale anche in Austria e in Svizzera?",
+        "a": "I numeri qui vengono dalla Germania. In Austria kit e accumulo insieme possono erogare al massimo 800 watt, e ad alcuni gestori di rete non basta una limitazione tramite app. In Svizzera sono al massimo 600 watt, e per tutto il kit con accumulo serve una dichiarazione di conformità. Gli accumuli sulla mia pagina sono costruiti per 800 watt o più e così in Svizzera non sono ammessi. Di più si trova sulla mia pagina dell’impianto da balcone."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Il mio calcolatore",
+        "text": "kit con circa 900 watt di moduli e inverter da 800 watt, in verticale su un balcone a sud circa 600 kWh all’anno, inclinato circa 850 kWh, con 1.900 kWh di consumo senza accumulo circa 300 kWh usati da soli, con un accumulo da circa 2 kWh circa 470 kWh, l’accumulo stesso consuma circa 35 kWh all’anno, le ipotesi sono nella pagina dell’impianto da balcone sotto il calcolatore"
+      },
+      {
+        "name": "HTW Berlin, gruppo di ricerca sui sistemi di accumulo solare: Stecker-Solar-Simulator",
+        "url": "https://solar.htw-berlin.de/stecker-solar-simulator/",
+        "text": "autoconsumo con e senza accumulo per molti consumi, con le perdite in carica e scarica, la batteria viene sostituita dopo dieci anni, base del mio calcolatore"
+      },
+      {
+        "name": "ADAC: Speicher für Balkonkraftwerk (dicembre 2026)",
+        "text": "con l’accumulo l’impianto si ripaga a volte più tardi che senza, più con impianti più grandi, in due esempi 73 invece di 33 e 88 invece di 51 per cento della corrente solare usata da soli, per due moduli da 1 a 1,5 kWh, durata da 10 a 15 anni, non esiste ancora una norma di prodotto propria per i dispositivi solari plug-in con accumulo"
+      },
+      {
+        "name": "Verbraucherzentrale Niedersachsen: “Batteriespeicher für Balkonkraftwerke: Lohnt sich das?” (luglio 2026)",
+        "url": "https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659",
+        "text": "con due moduli non molto attraente economicamente, più con impianti più grandi, circa 1 kWh di accumulo ogni 1.000 kWh di consumo annuo, di solito dieci anni di garanzia, registrare l’accumulo nel Marktstammdatenregister"
+      },
+      {
+        "name": "Verbraucherzentrale: “FAQ zu Steckersolar-Geräten” (novembre 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/faq-zu-steckersolargeraeten-das-sind-die-haeufigsten-fragen-86652",
+        "text": "senza rete l’inverter non funziona, alcuni accumuli servono da fonte di emergenza in un blackout, un accumulo diventa finanziariamente più interessante quanto più alto è il consumo e più grande l’apparecchio, sono ammessi fino a 2 kilowatt di picco"
+      },
+      {
+        "name": "Verbraucherzentrale: “Gesetze und Normen für Steckersolar” (ottobre 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740",
+        "text": "800 watt all’inverter e fino a 2.000 watt di moduli, oltre 960 watt di potenza dei moduli una spina di immissione speciale, segnalare l’accumulo anche al gestore di rete, una norma di prodotto per apparecchi con accumulo è ancora in preparazione"
+      },
+      {
+        "name": "Verbraucherzentrale NRW: “Steckersolar: Solarstrom vom Balkon direkt in die Steckdose” (luglio 2026)",
+        "url": "https://www.verbraucherzentrale.nrw/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715",
+        "text": "la corrente immessa non viene retribuita"
+      },
+      {
+        "name": "Associazione TÜV (tramite dpa su Öko-Test, 2024)",
+        "text": "con uno o due moduli un accumulo spesso non conviene, con quattro o cinque moduli può essere diverso"
+      },
+      {
+        "name": "Energieagentur Ebersberg-München: Fachgespräch Balkonkraftwerke (luglio 2025)",
+        "url": "https://energieagentur-ebe-m.de/data/dokumente/Fachgespraeche_ab2021/2025_07_08_Stecker_Solar_BH.pdf",
+        "text": "con uno o due moduli un accumulo si riempie di rado"
+      },
+      {
+        "name": "Stiftung Warentest: accumuli per impianti da balcone in prova (numero 4/2026)",
+        "text": "cinque accumuli, solo l’Anker SOLIX Solarbank 3 Pro sufficiente, tre insufficienti per segnali di disturbo troppo forti, in quattro con pioggia forte è entrata acqua nella presa dell’apparecchio"
+      },
+      {
+        "name": "smartzone.de (gennaio 2026) e techtest.org (giugno 2026): test dello Zendure SolarFlow 800 Plus e del Solakon ONE",
+        "text": "circa 16 per cento di perdita in carica e scarica e circa 4 watt di consumo proprio per lo Zendure (smartzone.de), da presa a presa dal Solakon esce circa l’81 per cento (techtest.org)"
+      },
+      {
+        "name": "balkon-kraft-werke.de: Speicher als Notstrom (dicembre 2026) e Einspeisung und Eigenverbrauch (ottobre 2026)",
+        "text": "senza accumulo in un blackout niente corrente, l’inverter si spegne di proposito, corrente di emergenza solo alla presa dell’apparecchio, con l’Anker e il Solakon ONE fino a 1.200 watt, far andare lavatrice e lavastoviglie a mezzogiorno invece che la sera, molti apparecchi hanno un timer"
+      },
+      {
+        "name": "Photovoltaik.info: Balkonkraftwerk als Notstrom (novembre 2025)",
+        "text": "in un blackout l’inverter si spegne secondo VDE-AR-N 4105, corrente di emergenza solo con una batteria e una presa propria"
+      },
+      {
+        "name": "Solaranlage.BLOG: Eigenverbrauch steigern ohne Speicher (novembre 2025)",
+        "text": "far andare lavastoviglie e lavatrice tra le 10 e le 16, usare timer e temporizzatori"
+      },
+      {
+        "name": "BSW-Solar (Federazione tedesca dell’industria solare): comunicato sulla norma DIN VDE V 0126-95 (novembre 2025)",
+        "url": "https://www.solarwirtschaft.de/datawall/uploads/2025/11/251112_Steckersolar-VDE-Norm.pdf",
+        "text": "spina Schuko fino a 960 watt di potenza dei moduli e 800 watt all’inverter, una norma per gli accumuli plug-in deve ancora essere elaborata"
+      },
+      {
+        "name": "C.A.R.M.E.N. e.V.: Marktübersicht Stecker-Speicher (agosto 2026), utopia.de (luglio 2026) e pv magazine (giugno 2026)",
+        "text": "l’accumulo conta come unità propria nel Marktstammdatenregister, molti gestori di rete lo vogliono inoltre segnalato, alcuni richiedono un elettricista, “nessun elettricista necessario” è fuorviante per kit con accumulo sopra i 960 watt secondo due tribunali regionali"
+      },
+      {
+        "name": "Guide sulla testina di lettura del contatore",
+        "text": "di techtest.org, PC-WELT e Notebookcheck: la testina di lettura si fissa al contatore digitale con un magnete e non richiede un elettricista"
+      },
+      {
+        "name": "oesterreich.gv.at: Selbsterzeugung von Strom mit erneuerbaren Energieträgern (ottobre 2026)",
+        "url": "https://www.oesterreich.gv.at/de/themen/umwelt_und_klima/energie_und_ressourcen_sparen/selbsterzeugung-von-strom-mit-erneuerbaren-energietraegern",
+        "text": "al massimo 800 watt, comunicazione al gestore di rete; con accumulo, secondo gestori come Energie Klagenfurt e LINZ NETZ, conta tutto insieme secondo la scheda tecnica"
+      },
+      {
+        "name": "Ispettorato federale svizzero degli impianti a corrente forte ESTI: comunicazione “Plug-&-Play-Photovoltaikanlagen” (Bulletin 7/2014)",
+        "url": "https://www.esti.admin.ch/inhalte/pdf/MUB/Deutsch/Mitteilungen/2014_2013/2014-07_plug-play_d.pdf",
+        "text": "al massimo 600 watt per allacciamento, dichiarazione di conformità per tutto il kit, un accumulo ne fa parte"
+      },
+      {
+        "name": "BDEW (Federazione tedesca dell’energia e dell’acqua): Strompreisanalyse agosto 2026",
+        "url": "https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_082026.pdf",
+        "text": "37 centesimi per kWh per le famiglie in Germania"
+      },
+      {
+        "name": "Indicazioni dei produttori",
+        "text": "inverter integrato, collegamenti per i moduli e presa per i blackout secondo Zendure, Solakon e Anker"
+      }
+    ],
+    "geprueft": "2026-12-12"
   }
 ];

@@ -1443,5 +1443,181 @@ const RATGEBER = [
       }
     ],
     "geprueft": "2026-12-02"
+  },
+  {
+    "id": "balkonkraftwerk-mit-speicher",
+    "produkt": "balkonkraftwerk",
+    "titel": "Lohnt sich ein Balkonkraftwerk mit Speicher?",
+    "frage": "Lohnt sich ein Balkonkraftwerk mit Speicher?",
+    "beschreibung": "Wie viel mehr Solarstrom du mit einem Speicher selbst nutzt, nach wie vielen Jahren er bezahlt ist und wann du ohne Speicher besser fährst.",
+    "kurzantwort": "Mit zwei Modulen rechnet sich ein Speicher viel langsamer als das Balkonkraftwerk selbst, kann sich aber lohnen, wenn er wenig kostet und mittags viel Strom übrig bleibt. Laut meinem Rechner nutzen zwei Personen damit gut drei Viertel ihres Solarstroms selbst statt rund der Hälfte. Ein günstiger Speicher ist dann nach etwa sieben Jahren bezahlt. Braucht ihr tagsüber ohnehin viel Strom oder ist der Speicher teuer, fährst du ohne ihn meist besser.",
+    "abschnitte": [
+      {
+        "titel": "Was ein Speicher ändert",
+        "absaetze": [
+          "Ohne Speicher nutzt du den Solarstrom nur in dem Moment, in dem er entsteht. Was Kühlschrank, Router und die übrigen Geräte gerade nicht brauchen, geht ins Netz, und dafür bekommst du in Deutschland meist kein Geld.",
+          "Ein Speicher nimmt diesen Überschuss mittags auf und gibt ihn abends und nachts wieder ab. Die Speicher auf meiner Seite haben den Wechselrichter schon eingebaut: Die Module kommen an den Speicher, und nur er kommt in die Steckdose. Damit er weiß, wie viel Strom ihr gerade braucht, misst ein kleines Gerät am Stromzähler mit, am einfachsten ein Lesekopf (er liest den Verbrauch am digitalen Zähler mit und hält mit einem Magneten)."
+        ]
+      },
+      {
+        "titel": "So viel mehr Strom nutzt du selbst",
+        "absaetze": [
+          "Mein Rechner geht von einem Set mit rund 900 Watt Modulen aus, das senkrecht am Balkon nach Süden rund 600 Kilowattstunden im Jahr liefert. Ein Haushalt mit zwei Personen und 1.900 Kilowattstunden Verbrauch nutzt davon ohne Speicher rund 300 selbst. Mit einem Speicher mit rund 2 Kilowattstunden sind es rund 470.",
+          "Bei 37 Cent pro Kilowattstunde, dem Schnitt in Deutschland, spart ihr so ohne Speicher rund 110 € im Jahr und mit Speicher rund 175 €. Der Speicher allein bringt also rund 64 € im Jahr. Darin stecken schon die Verluste beim Laden und Entladen und der Strom, den der Speicher selbst braucht. Der ADAC kommt in zwei Beispielrechnungen auf ähnliche Anteile."
+        ]
+      },
+      {
+        "titel": "Nach wie vielen Jahren der Speicher bezahlt ist",
+        "absaetze": [
+          "Ein günstiger Speicher wie der Zendure SolarFlow 800 Plus von meiner Seite ist laut meinem Rechner nach etwa sechs bis neun Jahren bezahlt. Das gilt für einen Haushalt mit einer bis vier Personen und Module senkrecht am Balkon nach Süden. Stehen sie schräg nach Süden, liefern sie mehr, und es bleibt mehr übrig: Dann sind es etwa vier bis fünf Jahre. Hängen sie am Balkon nach Osten oder Westen, sind es bei zwei Personen schon rund zehn.",
+          "Kostet dein Speicher doppelt so viel, dauert es auch doppelt so lange. Brauchst du noch einen Lesekopf für den Stromzähler, rechne ihn zum Preis dazu.",
+          "Das ist wichtig, weil ein Speicher nicht ewig hält. Der ADAC rechnet mit 10 bis 15 Jahren, die HTW Berlin mit einem neuen Akku nach zehn Jahren. Laut Verbraucherzentrale Niedersachsen geben die Hersteller meist zehn Jahre Garantie. Mein Rechner zeigt dir darum, ob sich dein Speicher innerhalb von zehn Jahren bezahlt macht."
+        ]
+      },
+      {
+        "titel": "Wann sich ein Speicher eher lohnt",
+        "absaetze": [
+          "Am meisten bringt er, wenn bei euch mittags viel Strom übrig bleibt: wenn ihr tagsüber kaum zu Hause seid und den Strom vor allem abends braucht, oder wenn die Module schräg stehen und viel liefern. Braucht ihr tagsüber ohnehin viel Strom, etwa im Homeoffice, nutzt ihr den Solarstrom auch ohne Speicher zum großen Teil selbst.",
+          "Mit mehr Modulen bleibt mehr übrig. In Deutschland sind Module mit zusammen bis zu 2.000 Watt erlaubt, solange der Wechselrichter höchstens 800 Watt abgibt. Über 960 Watt Modulleistung gehört das Set aber an eine spezielle Einspeisesteckdose (zum Beispiel von Wieland), die eine Elektrofachkraft einbaut. Laut Verbraucherzentrale, ADAC und TÜV-Verband lohnt sich ein Speicher eher bei solchen größeren Anlagen.",
+          "Willst du ohne Speicher mehr selbst nutzen, lass Spülmaschine und Waschmaschine mittags laufen, wenn nötig mit der Zeitvorwahl. Das kostet nichts."
+        ]
+      },
+      {
+        "titel": "Worauf du beim Speicher achten solltest",
+        "absaetze": [
+          "Stiftung Warentest hat im März 2026 fünf Speicher getestet. Am besten war der Anker SOLIX Solarbank 3 Pro, aber auch er nur befriedigend. Drei waren mangelhaft, weil sie zu starke Störsignale aussendeten, die zum Beispiel das WLAN stören können. Bei vier von fünf drang im Starkregen Wasser in die Steckdose am Gerät. Stell den Speicher darum geschützt auf, etwa unter einem Vordach.",
+          "Beim Laden und Entladen gehen in Tests rund ein Sechstel bis ein Fünftel des Stroms verloren, und rund um die Uhr braucht der Speicher selbst ein paar Watt. Beides ist in meinem Rechner schon eingerechnet.",
+          "Für zwei Module reicht meist ein Speicher mit 1 bis 2 Kilowattstunden. Die Verbraucherzentrale Niedersachsen rät zu etwa 1 Kilowattstunde je 1.000 Kilowattstunden Jahresverbrauch, der ADAC für zwei Module zu 1 bis 1,5. Ein größerer Speicher wird an vielen Tagen nicht voll.",
+          "In Deutschland trägst du den Speicher im Marktstammdatenregister mit ein, dem amtlichen Register der Bundesnetzagentur für Stromanlagen, und viele Netzbetreiber wollen ihn zusätzlich gemeldet haben. Eine eigene Norm für steckerfertige Speicher gibt es noch nicht, und manche Netzbetreiber verlangen, dass ein Elektriker ihn anschließt. Frag darum vor dem Kauf bei deinem Netzbetreiber nach."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Ob sich ein Speicher bei dir lohnt, rechnest du auf meiner Seite zum Balkonkraftwerk aus. Stell im Rechner „Mit Speicher“ und den Preis deines Speichers ein, dann siehst du, nach wie vielen Jahren er bezahlt ist.",
+      "knopf": "Zum Balkonkraftwerk mit Rechner",
+      "link": "/balkonkraftwerk"
+    },
+    "wannNichtTitel": "Wann du ohne Speicher besser fährst",
+    "wannNicht": [
+      "Ihr braucht tagsüber viel Strom, etwa im Homeoffice: Dann nutzt ihr den Solarstrom auch ohne Speicher zum großen Teil selbst.",
+      "Der Speicher kostet doppelt so viel wie ein günstiger, und ihr habt zwei Module am Balkon: Dann ist er laut meinem Rechner bei zwei Personen erst nach rund 14 Jahren bezahlt.",
+      "Deine Module hängen am Balkon nach Osten oder Westen: Dann bleibt mittags weniger übrig, und selbst ein günstiger Speicher braucht laut meinem Rechner bei zwei Personen rund zehn Jahre, bis er bezahlt ist.",
+      "Du willst vor allem im Winter mehr Strom selbst nutzen: Im Winter bleibt kaum Strom übrig, den ein Speicher aufnehmen könnte."
+    ],
+    "fragen": [
+      {
+        "f": "Habe ich mit Speicher Strom bei einem Stromausfall?",
+        "a": "Nur an einer eigenen Notstrom-Steckdose am Speicher, wie sie der Solakon ONE und der Anker auf meiner Seite haben. Dort läuft dann weiter, was direkt eingesteckt ist. Über die Steckdosen in der Wohnung kommt kein Solarstrom, denn der Wechselrichter schaltet sich ab, sobald das Netz ausfällt. Ein Set ohne Speicher liefert dann gar nichts."
+      },
+      {
+        "f": "Kann ich einen Speicher nachrüsten?",
+        "a": "Ja. Hast du schon ein Set, kannst du seine Module meist an einen der Speicher auf meiner Seite anschließen, denn sie haben den Wechselrichter schon eingebaut. Trag den Speicher dann im Marktstammdatenregister nach und frag deinen Netzbetreiber, ob er ihn gemeldet haben will."
+      },
+      {
+        "f": "Lohnt sich ein Speicher im Winter?",
+        "a": "Kaum. Im Winter bleibt tagsüber selten Strom übrig, darum wird er an vielen Tagen nicht voll. Seinen Nutzen hat er vor allem im Sommerhalbjahr, wenn mittags viel übrig bleibt."
+      },
+      {
+        "f": "Gilt das auch in Österreich und der Schweiz?",
+        "a": "Die Zahlen hier stammen aus Deutschland. In Österreich dürfen Set und Speicher zusammen höchstens 800 Watt abgeben, und manchen Netzbetreibern reicht eine Drosselung per App nicht. In der Schweiz sind es höchstens 600 Watt, und für das ganze Set mit Speicher braucht es eine Konformitätserklärung. Die Speicher auf meiner Seite sind für 800 Watt oder mehr gebaut und in der Schweiz so nicht erlaubt. Mehr dazu steht auf meiner Seite zum Balkonkraftwerk."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Mein Rechner",
+        "text": "Set mit rund 900 Watt Modulen und 800-Watt-Wechselrichter, senkrecht am Balkon nach Süden rund 600 kWh im Jahr, schräg rund 850 kWh, bei 1.900 kWh Verbrauch ohne Speicher rund 300 kWh selbst genutzt, mit einem Speicher mit rund 2 kWh rund 470 kWh, der Speicher braucht selbst rund 35 kWh im Jahr, die Annahmen stehen auf der Balkonkraftwerk-Seite unter dem Rechner"
+      },
+      {
+        "name": "HTW Berlin, Forschungsgruppe Solarspeichersysteme: Stecker-Solar-Simulator",
+        "url": "https://solar.htw-berlin.de/stecker-solar-simulator/",
+        "text": "Eigenverbrauch mit und ohne Speicher für viele Verbräuche, mit den Verlusten beim Laden und Entladen, der Akku wird nach zehn Jahren getauscht, Grundlage für meinen Rechner"
+      },
+      {
+        "name": "ADAC: Speicher für Balkonkraftwerk (Dezember 2026)",
+        "text": "mit Speicher rentiert sich die Anlage mitunter später als ohne, eher bei größeren Anlagen, in zwei Beispielen 73 statt 33 und 88 statt 51 Prozent des Solarstroms selbst genutzt, für zwei Module 1 bis 1,5 kWh, Lebensdauer 10 bis 15 Jahre, eine eigene Produktnorm für Steckersolargeräte mit Speicher gibt es noch nicht"
+      },
+      {
+        "name": "Verbraucherzentrale Niedersachsen: „Batteriespeicher für Balkonkraftwerke: Lohnt sich das?“ (Juli 2026)",
+        "url": "https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659",
+        "text": "mit zwei Modulen wirtschaftlich nicht so attraktiv, eher bei größeren Anlagen, rund 1 kWh Speicher je 1.000 kWh Jahresverbrauch, meist zehn Jahre Garantie, den Speicher im Marktstammdatenregister anmelden"
+      },
+      {
+        "name": "Verbraucherzentrale: „FAQ zu Steckersolar-Geräten“ (November 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/faq-zu-steckersolargeraeten-das-sind-die-haeufigsten-fragen-86652",
+        "text": "ohne Netz arbeitet der Wechselrichter nicht, manche Speicher dienen bei Stromausfall als Notstromquelle, ein Speicher wird finanziell umso interessanter, je höher der Stromverbrauch und je größer das Gerät, erlaubt sind bis zu 2 Kilowattpeak"
+      },
+      {
+        "name": "Verbraucherzentrale: „Gesetze und Normen für Steckersolar“ (Oktober 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740",
+        "text": "800 Watt am Wechselrichter und bis 2.000 Watt Module, über 960 Watt Modulleistung ein spezieller Einspeise-Stecker, einen Speicher zusätzlich beim Netzbetreiber melden, eine Produktnorm für Geräte mit Speicher ist erst in Arbeit"
+      },
+      {
+        "name": "Verbraucherzentrale NRW: „Steckersolar: Solarstrom vom Balkon direkt in die Steckdose“ (Juli 2026)",
+        "url": "https://www.verbraucherzentrale.nrw/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715",
+        "text": "eingespeister Strom wird nicht vergütet"
+      },
+      {
+        "name": "TÜV-Verband (über dpa bei Öko-Test, 2024)",
+        "text": "bei ein oder zwei Modulen lohnt sich ein Speicher oft nicht, bei vier oder fünf Modulen kann es anders aussehen"
+      },
+      {
+        "name": "Energieagentur Ebersberg-München: Fachgespräch Balkonkraftwerke (Juli 2025)",
+        "url": "https://energieagentur-ebe-m.de/data/dokumente/Fachgespraeche_ab2021/2025_07_08_Stecker_Solar_BH.pdf",
+        "text": "mit ein bis zwei Modulen wird ein Speicher selten voll"
+      },
+      {
+        "name": "Stiftung Warentest: Speicher für Balkonkraftwerke im Test (Heft 4/2026)",
+        "text": "fünf Speicher, nur der Anker SOLIX Solarbank 3 Pro befriedigend, drei mangelhaft wegen zu starker Störsignale, bei vier drang im Starkregen Wasser in die Steckdose am Gerät"
+      },
+      {
+        "name": "smartzone.de (Januar 2026) und techtest.org (Juni 2026): Tests Zendure SolarFlow 800 Plus und Solakon ONE",
+        "text": "beim Laden und Entladen rund 16 Prozent Verlust und rund 4 Watt Eigenverbrauch beim Zendure (smartzone.de), von Steckdose zu Steckdose kommen beim Solakon rund 81 Prozent wieder heraus (techtest.org)"
+      },
+      {
+        "name": "balkon-kraft-werke.de: Speicher als Notstrom (Dezember 2026) und Einspeisung und Eigenverbrauch (Oktober 2026)",
+        "text": "ohne Speicher bei Stromausfall kein Strom, der Wechselrichter schaltet sich absichtlich ab, Notstrom nur an der Steckdose am Gerät, beim Anker und beim Solakon ONE bis 1.200 Watt, Wasch- und Spülmaschine mittags statt abends laufen lassen, viele Geräte haben einen Timer"
+      },
+      {
+        "name": "Photovoltaik.info: Balkonkraftwerk als Notstrom (November 2025)",
+        "text": "bei Stromausfall schaltet der Wechselrichter nach VDE-AR-N 4105 ab, Notstrom gibt es nur mit Akku und eigener Steckdose"
+      },
+      {
+        "name": "Solaranlage.BLOG: Eigenverbrauch steigern ohne Speicher (November 2025)",
+        "text": "Spülmaschine und Waschmaschine zwischen 10 und 16 Uhr laufen lassen, Zeitschaltuhren und Timer nutzen"
+      },
+      {
+        "name": "BSW-Solar (Bundesverband Solarwirtschaft): Pressemitteilung zur Norm DIN VDE V 0126-95 (November 2025)",
+        "url": "https://www.solarwirtschaft.de/datawall/uploads/2025/11/251112_Steckersolar-VDE-Norm.pdf",
+        "text": "Schuko-Stecker bis 960 Watt Modulleistung und 800 Watt am Wechselrichter, eine Norm für steckerfertige Speicher soll erst noch erarbeitet werden"
+      },
+      {
+        "name": "C.A.R.M.E.N. e.V.: Marktübersicht Stecker-Speicher (August 2026), utopia.de (Juli 2026) und pv magazine (Juni 2026)",
+        "text": "der Speicher zählt im Marktstammdatenregister als eigene Einheit, viele Netzbetreiber wollen ihn zusätzlich gemeldet haben, manche verlangen einen Elektriker, „kein Elektriker nötig“ ist bei Speicher-Sets über 960 Watt laut zwei Landgerichten irreführend"
+      },
+      {
+        "name": "Ratgeber zum Lesekopf am Stromzähler",
+        "text": "von techtest.org, PC-WELT und Notebookcheck: der Lesekopf hält mit einem Magneten am digitalen Zähler und braucht keinen Elektriker"
+      },
+      {
+        "name": "oesterreich.gv.at: Selbsterzeugung von Strom mit erneuerbaren Energieträgern (Oktober 2026)",
+        "url": "https://www.oesterreich.gv.at/de/themen/umwelt_und_klima/energie_und_ressourcen_sparen/selbsterzeugung-von-strom-mit-erneuerbaren-energietraegern",
+        "text": "höchstens 800 Watt, Meldung beim Netzbetreiber; mit Speicher zählt laut Netzbetreibern wie Energie Klagenfurt und LINZ NETZ alles zusammen laut Datenblatt"
+      },
+      {
+        "name": "Eidgenössisches Starkstrominspektorat ESTI: Mitteilung „Plug-&-Play-Photovoltaikanlagen“ (Bulletin 7/2014)",
+        "url": "https://www.esti.admin.ch/inhalte/pdf/MUB/Deutsch/Mitteilungen/2014_2013/2014-07_plug-play_d.pdf",
+        "text": "höchstens 600 Watt pro Anschluss, Konformitätserklärung für das ganze Set, ein Akku gehört dazu"
+      },
+      {
+        "name": "BDEW (Bundesverband der Energie- und Wasserwirtschaft): Strompreisanalyse August 2026",
+        "url": "https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_082026.pdf",
+        "text": "37 Cent pro kWh für Haushalte in Deutschland"
+      },
+      {
+        "name": "Herstellerangaben",
+        "text": "eingebauter Wechselrichter, Anschlüsse für Module und Steckdose für Stromausfälle laut Zendure, Solakon und Anker"
+      }
+    ],
+    "geprueft": "2026-12-12"
   }
 ];

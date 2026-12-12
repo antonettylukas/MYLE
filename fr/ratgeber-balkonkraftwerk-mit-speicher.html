@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<!-- „Mich nicht zählen“: myle.life/?nicht-zaehlen merkt sich in diesem Browser, dass er nicht in die Besucherstatistik soll
+     (für Lukas' eigene Geräte, klappt auch mit VPN). Dann blockt eine Sicherheitsregel das Statistik-Skript von Cloudflare.
+     myle.life/?wieder-zaehlen nimmt das zurück. Browser, die von Programmen gesteuert werden (Prüf-Browser der Agenten), zählen nie,
+     ebenso Linux-Computer mit Zeitzone ausserhalb Europas (so sehen die Cloud-Browser der Agenten aus). -->
+<script>(function(){var n=navigator,b=!!n.webdriver||/Headless/i.test(n.userAgent)||/Linux x86_64/.test(n.platform)&&!/Android/.test(n.userAgent)&&!/^Europe\//.test((Intl.DateTimeFormat().resolvedOptions().timeZone)||""),q=location.search,k="myle-nicht-zaehlen";try{if(/[?&]nicht-zaehlen(=|&|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]wieder-zaehlen(=|&|$)/.test(q))localStorage.removeItem(k);b=b||!!localStorage.getItem(k)}catch(e){}if(b){var m=document.createElement("meta");m.httpEquiv="Content-Security-Policy";m.content="script-src 'self' 'unsafe-inline'";document.head.appendChild(m)}})();</script>
+<!-- Hell oder dunkel: Hat man den Schalter oben rechts benutzt, gilt die gemerkte Wahl (localStorage „myle-design“),
+     sonst folgt die Seite dem Browser. Steht so weit oben, damit die Seite gleich in der richtigen Farbe erscheint. -->
+<script>try{var d=localStorage.getItem("myle-design");if(d==="hell"||d==="dunkel")document.documentElement.setAttribute("data-theme",d==="dunkel"?"dark":"light")}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Centrale de balcon avec batterie ? · MYLE</title>
+<!-- Die Seite hat ein eigenes helles und dunkles Design. Die zwei Zeilen sagen Browsern und Dunkel-Erweiterungen
+     (zum Beispiel Dark Reader oder dem Nachtmodus von Brave), dass sie die Farben nicht selbst umrechnen sollen. -->
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#b5d9c9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1614" media="(prefers-color-scheme: dark)">
+<meta name="darkreader-lock">
+<meta name="description" content="Combien de courant solaire vous consommez en plus avec une batterie, en combien d’années elle est amortie et quand vous êtes mieux sans batterie.">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:title" content="Centrale de balcon avec batterie ?">
+<meta property="og:description" content="Combien de courant solaire vous consommez en plus avec une batterie, en combien d’années elle est amortie et quand vous êtes mieux sans batterie.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher">
+<meta property="og:site_name" content="MYLE">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://myle.life/bilder/vorschau/index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher">
+<link rel="alternate" hreflang="de" href="https://myle.life/ratgeber-balkonkraftwerk-mit-speicher">
+<link rel="alternate" hreflang="en" href="https://myle.life/en/ratgeber-balkonkraftwerk-mit-speicher">
+<link rel="alternate" hreflang="fr" href="https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher">
+<link rel="alternate" hreflang="it" href="https://myle.life/it/ratgeber-balkonkraftwerk-mit-speicher">
+<link rel="alternate" hreflang="x-default" href="https://myle.life/ratgeber-balkonkraftwerk-mit-speicher">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../schriften/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../schriften/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=20261212a">
+<link rel="stylesheet" href="../videos.css?v=20261212a">
+<!--vr:32d080b8183cd787--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher#seite","url":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher","name":"Centrale de balcon avec batterie ?","description":"Combien de courant solaire vous consommez en plus avec une batterie, en combien d’années elle est amortie et quand vous êtes mieux sans batterie.","inLanguage":"fr","isPartOf":{"@type":"WebSite","@id":"https://myle.life/fr/#website","url":"https://myle.life/fr/","name":"MYLE"},"breadcrumb":{"@id":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher#brotkrumen"},"author":{"@type":"Person","@id":"https://myle.life/#lukas","name":"Lukas","url":"https://myle.life/fr/#ueber-mich"},"dateModified":"2026-12-12"},{"@type":"BreadcrumbList","@id":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher#brotkrumen","itemListElement":[{"@type":"ListItem","position":1,"name":"Tous les appareils","item":"https://myle.life/fr/"},{"@type":"ListItem","position":2,"name":"Une centrale de balcon avec batterie vaut-elle le coup ?","item":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher"}]},{"@type":"Article","@id":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher#artikel","headline":"Une centrale de balcon avec batterie vaut-elle le coup ?","url":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher","inLanguage":"fr","mainEntityOfPage":{"@id":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher#seite"},"image":"https://myle.life/bilder/vorschau/index.jpg","datePublished":"2026-12-12","dateModified":"2026-12-12","author":{"@type":"Person","@id":"https://myle.life/#lukas","name":"Lukas","url":"https://myle.life/fr/#ueber-mich"},"publisher":{"@type":"Organization","@id":"https://myle.life/#organisation","name":"MYLE","url":"https://myle.life/","logo":{"@type":"ImageObject","url":"https://myle.life/apple-touch-icon.png"}}},{"@type":"FAQPage","@id":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher#fragen","url":"https://myle.life/fr/ratgeber-balkonkraftwerk-mit-speicher","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Aurai-je du courant avec une batterie lors d’une panne ?","acceptedAnswer":{"@type":"Answer","text":"Seulement sur une prise de secours propre à la batterie, comme celles de la Solakon ONE et de l’Anker de ma page. Ce qui y est branché directement continue de fonctionner. Aucun courant solaire n’arrive par les prises du logement, car l’onduleur se coupe dès que le réseau tombe. Un kit sans batterie ne fournit alors rien du tout."}},{"@type":"Question","name":"Puis-je ajouter une batterie après coup ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Si vous avez déjà un kit, vous pouvez en général brancher ses modules sur l’une des batteries de ma page, car elles ont l’onduleur intégré. Inscrivez ensuite la batterie au Marktstammdatenregister et demandez à votre gestionnaire de réseau s’il veut qu’elle lui soit déclarée."}},{"@type":"Question","name":"Une batterie vaut-elle le coup en hiver ?","acceptedAnswer":{"@type":"Answer","text":"Guère. En hiver, il reste rarement du courant en journée, elle ne se remplit donc pas tous les jours. Son utilité se situe surtout dans le semestre d’été, quand il reste beaucoup de courant à midi."}},{"@type":"Question","name":"Est-ce aussi valable en Autriche et en Suisse ?","acceptedAnswer":{"@type":"Answer","text":"Les chiffres ici viennent d’Allemagne. En Autriche, kit et batterie ensemble ne doivent fournir au plus que 800 watts, et pour certains gestionnaires de réseau, un bridage par appli ne suffit pas. En Suisse, c’est 600 watts au plus, et pour tout le kit avec batterie, il faut une déclaration de conformité. Les batteries de ma page sont conçues pour 800 watts ou plus et ne sont pas autorisées telles quelles en Suisse. Vous en saurez plus sur ma page de la centrale de balcon."}}]}]}</script><!--/vr-->
+</head>
+<!-- Diese Seite füllt sich aus ratgeber.js. -->
+<body data-seite="ratgeber" data-ratgeber="balkonkraftwerk-mit-speicher">
+<div id="kopf"><!--vr--><header class="top"><div class="wrap">
+<a class="logo" href="./"><span class="logo-name">MYLE</span><span class="logo-spruch"><b>m</b>ake <b>y</b>our <b>l</b>ife <b>e</b>asier</span></a>
+<nav aria-label="Menu principal"><a href="./#helfer">Tous les appareils</a><a href="ratgeber" aria-current="page">Conseils</a><a href="./#ueber-mich">À propos</a><a href="#newsletter">Newsletter</a><button type="button" class="design-schalter" role="switch" aria-checked="false" aria-label="Mode sombre">
+<span class="ds-spur ds-hell"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-spur ds-dunkel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span>
+<span class="ds-knopf"><span class="ds-sonne"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg></span><span class="ds-mond"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1z"></path></svg></span></span></button><div class="sprache">
+<button type="button" class="sprache-knopf" aria-expanded="false" aria-controls="sprache-liste" aria-label="FR, Langue : Français"><span class="flagge flagge-fr" aria-hidden="true"></span><span class="sprache-code">FR</span><svg class="sprache-pfeil" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"></path></svg></button>
+<ul class="sprache-liste" id="sprache-liste" hidden="">
+<li><a href="/ratgeber-balkonkraftwerk-mit-speicher" lang="de" hreflang="de"><span class="flagge flagge-de" aria-hidden="true"></span><span>Deutsch</span></a></li>
+<li><a href="/en/ratgeber-balkonkraftwerk-mit-speicher" lang="en" hreflang="en"><span class="flagge flagge-en" aria-hidden="true"></span><span>English</span></a></li>
+<li><a href="/fr/ratgeber-balkonkraftwerk-mit-speicher" lang="fr" hreflang="fr" aria-current="true"><span class="flagge flagge-fr" aria-hidden="true"></span><span>Français</span></a></li>
+<li><a href="/it/ratgeber-balkonkraftwerk-mit-speicher" lang="it" hreflang="it"><span class="flagge flagge-it" aria-hidden="true"></span><span>Italiano</span></a></li>
+</ul>
+</div></nav>
+</div></header><!--/vr--></div>
+
+<main id="ratgeberseite">
+  <noscript><section class="wrap leer"><p><strong>Une centrale de balcon avec batterie vaut-elle le coup ?</strong></p><p>Cette page a besoin de JavaScript. Veuillez l’activer dans votre navigateur.</p></section></noscript>
+<!--vr--><nav class="wrap brotkrumen" aria-label="Fil d’Ariane"><a href="./#helfer">Tous les appareils</a><span aria-hidden="true">/</span><a href="ratgeber">Conseils</a></nav>
+<article class="wrap ratgeber-text">
+<span class="eyebrow">Conseils</span>
+<h1>Une centrale de balcon avec batterie vaut-elle le coup ?</h1>
+<p class="ratgeber-von">Par Lukas · Dernière vérification : <time class="geprueft-datum" datetime="2026-12-12">décembre 2026</time></p>
+<div class="ratgeber-antwort"><span class="block-titel">En bref</span><p>Avec deux modules, une batterie est amortie bien plus lentement que la centrale de balcon elle-même, mais elle peut valoir le coup si elle coûte peu et qu’il reste beaucoup de courant à midi. Selon mon calculateur, deux personnes consomment alors bien les trois quarts de leur courant solaire eux-mêmes au lieu d’environ la moitié. Une batterie bon marché est alors amortie après environ sept ans. Si vous consommez de toute façon beaucoup de courant en journée ou si la batterie est chère, vous êtes en général mieux sans elle.</p></div>
+<section>
+<h2>Ce que change une batterie</h2>
+<p>Sans batterie, vous n’utilisez le courant solaire qu’au moment où il est produit. Ce que le réfrigérateur, la box et les autres appareils ne consomment pas à cet instant part sur le réseau, et en Allemagne vous n’obtenez en général pas d’argent pour cela.</p><p>Une batterie absorbe ce surplus à midi et le restitue le soir et la nuit. Les batteries de ma page ont l’onduleur intégré : les modules se branchent sur la batterie, et seule elle se branche sur la prise. Pour qu’elle sache combien de courant vous utilisez en ce moment, un petit appareil mesure au compteur électrique, le plus simple étant une tête de lecture (elle lit la consommation sur le compteur numérique et se fixe avec un aimant).</p>
+</section>
+<section>
+<h2>Combien de courant en plus vous consommez vous-même</h2>
+<p>Mon calculateur part d’un kit avec environ 900 watts de modules qui fournit environ 600 kilowattheures par an, à la verticale sur un balcon orienté au sud. Un foyer de deux personnes avec 1 900 kilowattheures de consommation en consomme sans batterie environ 300 lui-même. Avec une batterie d’environ 2 kilowattheures, c’est environ 470.</p><p>À 37 centimes par kilowattheure, la moyenne allemande, vous économisez ainsi environ 110 € par an sans batterie et environ 175 € avec. La batterie seule rapporte donc environ 64 € par an. Y sont déjà comprises les pertes à la charge et à la décharge et le courant dont la batterie a elle-même besoin. L’ADAC arrive à des parts semblables dans deux exemples de calcul.</p>
+</section>
+<section>
+<h2>Au bout de combien d’années la batterie est amortie</h2>
+<p>Une batterie bon marché comme la Zendure SolarFlow 800 Plus de ma page est amortie selon mon calculateur au bout d’environ six à neuf ans. Cela vaut pour un foyer de une à quatre personnes avec des modules à la verticale sur un balcon orienté au sud. S’ils sont inclinés vers le sud, ils fournissent plus et il en reste davantage : cela fait alors environ quatre à cinq ans. S’ils sont accrochés au balcon à l’est ou à l’ouest, c’est déjà environ dix ans pour deux personnes.</p><p>Si votre batterie coûte deux fois plus cher, cela prend deux fois plus de temps. Si vous avez en plus besoin d’une tête de lecture pour le compteur électrique, ajoutez-la au prix.</p><p>C’est important, car une batterie ne dure pas éternellement. L’ADAC compte 10 à 15 ans, la HTW Berlin un nouvel accumulateur au bout de dix ans. Selon la Verbraucherzentrale Niedersachsen, les fabricants donnent en général dix ans de garantie. Mon calculateur vous montre donc si votre batterie est amortie en dix ans.</p>
+</section>
+<section>
+<h2>Quand une batterie vaut plus le coup</h2>
+<p>Elle rapporte le plus s’il reste beaucoup de courant à midi chez vous : si vous êtes à peine à la maison en journée et utilisez le courant surtout le soir, ou si les modules sont inclinés et fournissent beaucoup. Si vous utilisez de toute façon beaucoup de courant en journée, par exemple en télétravail, vous consommez une grande partie du courant solaire vous-même, même sans batterie.</p><p>Avec plus de modules, il en reste davantage. En Allemagne, des modules totalisant jusqu’à 2 000 watts sont autorisés, tant que l’onduleur fournit au plus 800 watts. Au-delà de 960 watts de puissance de modules, le kit doit toutefois aller sur une prise d’injection spéciale (par exemple de Wieland), qu’un électricien qualifié installe. Selon la Verbraucherzentrale, l’ADAC et l’association TÜV, une batterie vaut davantage le coup avec de telles installations plus grandes.</p><p>Si vous voulez consommer plus vous-même sans batterie, faites tourner lave-vaisselle et lave-linge à midi, si besoin avec le départ différé. Cela ne coûte rien.</p>
+</section>
+<section>
+<h2>À quoi faire attention avec une batterie</h2>
+<p>En mars 2026, la Stiftung Warentest a testé cinq batteries. La meilleure était l’Anker SOLIX Solarbank 3 Pro, mais même elle n’était que satisfaisante. Trois étaient mauvaises, parce qu’elles émettaient des signaux parasites trop forts, qui peuvent par exemple perturber le Wi-Fi. Sur quatre sur cinq, de l’eau est entrée dans la prise de l’appareil par forte pluie. Installez donc la batterie à l’abri, par exemple sous un auvent.</p><p>À la charge et à la décharge, environ un sixième à un cinquième du courant se perd dans les tests, et jour et nuit la batterie a elle-même besoin de quelques watts. Les deux sont déjà pris en compte dans mon calculateur.</p><p>Pour deux modules, une batterie de 1 à 2 kilowattheures suffit en général. La Verbraucherzentrale Niedersachsen conseille environ 1 kilowattheure pour 1 000 kilowattheures de consommation annuelle, l’ADAC 1 à 1,5 pour deux modules. Une batterie plus grande ne se remplit pas bien des jours.</p><p>En Allemagne, vous inscrivez aussi la batterie au Marktstammdatenregister, le registre officiel de l’Agence fédérale des réseaux pour les installations électriques, et beaucoup de gestionnaires de réseau veulent en plus qu’elle leur soit déclarée. Il n’existe pas encore de norme propre aux batteries prêtes à brancher, et certains gestionnaires exigent qu’un électricien la raccorde. Renseignez-vous donc auprès de votre gestionnaire de réseau avant l’achat.</p>
+</section>
+<section class="ratgeber-wann-nicht">
+<div class="block nachteile"><span class="block-titel">Quand vous êtes mieux sans batterie</span><ul><li>Vous utilisez beaucoup de courant en journée, par exemple en télétravail : vous consommez alors une grande partie du courant solaire vous-même, même sans batterie.</li><li>La batterie coûte deux fois plus cher qu’une batterie bon marché et vous avez deux modules au balcon : elle n’est alors selon mon calculateur amortie qu’au bout d’environ 14 ans pour deux personnes.</li><li>Vos modules sont accrochés au balcon à l’est ou à l’ouest : il reste alors moins de courant à midi, et même une batterie bon marché met selon mon calculateur environ dix ans à être amortie pour deux personnes.</li><li>Vous voulez surtout consommer plus de courant vous-même en hiver : en hiver, il reste à peine de courant qu’une batterie pourrait absorber.</li></ul></div></section>
+</article>
+<aside class="wrap ratgeber-produkt">
+<div>
+<span class="eyebrow">Ma recommandation</span>
+<strong>Kit solaire de balcon</strong>
+<p>Si une batterie vaut le coup chez vous, vous le calculez sur ma page de la centrale de balcon. Réglez dans le calculateur « Avec batterie » et le prix de votre batterie, et vous voyez au bout de combien d’années elle est amortie.</p>
+</div>
+<div class="ratgeber-knoepfe">
+<a class="buy" href="balkonkraftwerk">Vers la centrale de balcon avec calculateur</a>
+<a class="text-link" href="balkonkraftwerk#rechner">Calculer pour votre foyer</a>
+</div>
+</aside>
+<section class="wrap p-block" id="fragen" aria-labelledby="fragen-titel">
+<h2 class="p-titel" id="fragen-titel">Questions et réponses</h2>
+<div class="faq"><details class="frage"><summary>Aurai-je du courant avec une batterie lors d’une panne ?</summary><p>Seulement sur une prise de secours propre à la batterie, comme celles de la Solakon ONE et de l’Anker de ma page. Ce qui y est branché directement continue de fonctionner. Aucun courant solaire n’arrive par les prises du logement, car l’onduleur se coupe dès que le réseau tombe. Un kit sans batterie ne fournit alors rien du tout.</p></details><details class="frage"><summary>Puis-je ajouter une batterie après coup ?</summary><p>Oui. Si vous avez déjà un kit, vous pouvez en général brancher ses modules sur l’une des batteries de ma page, car elles ont l’onduleur intégré. Inscrivez ensuite la batterie au Marktstammdatenregister et demandez à votre gestionnaire de réseau s’il veut qu’elle lui soit déclarée.</p></details><details class="frage"><summary>Une batterie vaut-elle le coup en hiver ?</summary><p>Guère. En hiver, il reste rarement du courant en journée, elle ne se remplit donc pas tous les jours. Son utilité se situe surtout dans le semestre d’été, quand il reste beaucoup de courant à midi.</p></details><details class="frage"><summary>Est-ce aussi valable en Autriche et en Suisse ?</summary><p>Les chiffres ici viennent d’Allemagne. En Autriche, kit et batterie ensemble ne doivent fournir au plus que 800 watts, et pour certains gestionnaires de réseau, un bridage par appli ne suffit pas. En Suisse, c’est 600 watts au plus, et pour tout le kit avec batterie, il faut une déclaration de conformité. Les batteries de ma page sont conçues pour 800 watts ou plus et ne sont pas autorisées telles quelles en Suisse. Vous en saurez plus sur ma page de la centrale de balcon.</p></details></div>
+</section>
+<section class="wrap p-block" id="quellen" aria-labelledby="quellen-titel">
+<h2 class="p-titel" id="quellen-titel">Mes sources</h2>
+<p class="p-intro">Ce guide s’appuie sur ces tests et ces pages.</p>
+<details class="quellen-details"><summary>Afficher les 21 sources</summary><ul class="quellen"><li>Mon calculateur<span class="quelle-text">, kit avec environ 900 watts de modules et un onduleur de 800 watts, à la verticale sur un balcon orienté au sud environ 600 kWh par an, incliné environ 850 kWh, à 1 900 kWh de consommation environ 300 kWh consommés soi-même sans batterie, avec une batterie d’environ 2 kWh environ 470 kWh, la batterie consomme elle-même environ 35 kWh par an, les hypothèses figurent sur la page de la centrale de balcon sous le calculateur</span></li><li><a href="https://solar.htw-berlin.de/stecker-solar-simulator/" target="_blank" rel="nofollow noopener">HTW Berlin, groupe de recherche sur les systèmes de stockage solaire : Stecker-Solar-Simulator</a><span class="quelle-text">, autoconsommation avec et sans batterie pour de nombreuses consommations, avec les pertes à la charge et à la décharge, l’accumulateur est remplacé au bout de dix ans, base de mon calculateur</span></li><li>ADAC : Speicher für Balkonkraftwerk (décembre 2026)<span class="quelle-text">, avec batterie l’installation est parfois amortie plus tard que sans, plutôt pour des installations plus grandes, dans deux exemples 73 au lieu de 33 et 88 au lieu de 51 pour cent du courant solaire consommés soi-même, pour deux modules 1 à 1,5 kWh, durée de vie 10 à 15 ans, il n’existe pas encore de norme de produit propre aux appareils solaires prêts à brancher avec batterie</span></li><li><a href="https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659" target="_blank" rel="nofollow noopener">Verbraucherzentrale Niedersachsen : « Batteriespeicher für Balkonkraftwerke: Lohnt sich das ? » (juillet 2026)</a><span class="quelle-text">, avec deux modules pas très intéressant économiquement, plutôt pour des installations plus grandes, environ 1 kWh de batterie pour 1 000 kWh de consommation annuelle, en général dix ans de garantie, inscrire la batterie au Marktstammdatenregister</span></li><li><a href="https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/faq-zu-steckersolargeraeten-das-sind-die-haeufigsten-fragen-86652" target="_blank" rel="nofollow noopener">Verbraucherzentrale : « FAQ zu Steckersolar-Geräten » (novembre 2026)</a><span class="quelle-text">, sans réseau l’onduleur ne fonctionne pas, certaines batteries servent de source de secours en cas de panne, une batterie devient financièrement d’autant plus intéressante que la consommation est élevée et l’appareil grand, jusqu’à 2 kilowatts-crête sont autorisés</span></li><li><a href="https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740" target="_blank" rel="nofollow noopener">Verbraucherzentrale : « Gesetze und Normen für Steckersolar » (octobre 2026)</a><span class="quelle-text">, 800 watts à l’onduleur et jusqu’à 2 000 watts de modules, au-delà de 960 watts de puissance de modules une fiche d’injection spéciale, déclarer aussi une batterie au gestionnaire de réseau, une norme de produit pour les appareils avec batterie est encore en préparation</span></li><li><a href="https://www.verbraucherzentrale.nrw/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715" target="_blank" rel="nofollow noopener">Verbraucherzentrale NRW : « Steckersolar: Solarstrom vom Balkon direkt in die Steckdose » (juillet 2026)</a><span class="quelle-text">, le courant injecté n’est pas rémunéré</span></li><li>Association TÜV (via dpa chez Öko-Test, 2024)<span class="quelle-text">, avec un ou deux modules une batterie ne vaut souvent pas le coup, avec quatre ou cinq modules cela peut être différent</span></li><li><a href="https://energieagentur-ebe-m.de/data/dokumente/Fachgespraeche_ab2021/2025_07_08_Stecker_Solar_BH.pdf" target="_blank" rel="nofollow noopener">Energieagentur Ebersberg-München : Fachgespräch Balkonkraftwerke (juillet 2025)</a><span class="quelle-text">, avec un à deux modules une batterie se remplit rarement</span></li><li>Stiftung Warentest : batteries pour centrales de balcon testées (numéro 4/2026)<span class="quelle-text">, cinq batteries, seule l’Anker SOLIX Solarbank 3 Pro satisfaisante, trois mauvaises à cause de signaux parasites trop forts, pour quatre de l’eau est entrée dans la prise de l’appareil par forte pluie</span></li><li>smartzone.de (janvier 2026) et techtest.org (juin 2026) : tests de la Zendure SolarFlow 800 Plus et de la Solakon ONE<span class="quelle-text">, environ 16 pour cent de perte à la charge et à la décharge et environ 4 watts de consommation propre pour la Zendure (smartzone.de), de prise à prise environ 81 pour cent ressortent de la Solakon (techtest.org)</span></li><li>balkon-kraft-werke.de : Speicher als Notstrom (décembre 2026) et Einspeisung und Eigenverbrauch (octobre 2026)<span class="quelle-text">, sans batterie pas de courant en cas de panne, l’onduleur se coupe volontairement, courant de secours seulement à la prise de l’appareil, avec l’Anker et la Solakon ONE jusqu’à 1 200 watts, faire tourner lave-linge et lave-vaisselle à midi plutôt que le soir, beaucoup d’appareils ont une minuterie</span></li><li>Photovoltaik.info : Balkonkraftwerk als Notstrom (novembre 2025)<span class="quelle-text">, en cas de panne l’onduleur se coupe selon VDE-AR-N 4105, courant de secours seulement avec une batterie et sa propre prise</span></li><li>Solaranlage.BLOG : Eigenverbrauch steigern ohne Speicher (novembre 2025)<span class="quelle-text">, faire tourner lave-vaisselle et lave-linge entre 10 et 16 heures, utiliser minuteries et programmateurs</span></li><li><a href="https://www.solarwirtschaft.de/datawall/uploads/2025/11/251112_Steckersolar-VDE-Norm.pdf" target="_blank" rel="nofollow noopener">BSW-Solar (Fédération allemande de l’industrie solaire) : communiqué sur la norme DIN VDE V 0126-95 (novembre 2025)</a><span class="quelle-text">, fiche Schuko jusqu’à 960 watts de puissance de modules et 800 watts à l’onduleur, une norme pour les batteries prêtes à brancher reste à élaborer</span></li><li>C.A.R.M.E.N. e.V. : Marktübersicht Stecker-Speicher (août 2026), utopia.de (juillet 2026) et pv magazine (juin 2026)<span class="quelle-text">, la batterie compte comme une unité à part au Marktstammdatenregister, beaucoup de gestionnaires de réseau veulent en plus qu’elle leur soit déclarée, certains exigent un électricien, « pas d’électricien nécessaire » est trompeur pour les kits avec batterie de plus de 960 watts selon deux tribunaux régionaux</span></li><li>Guides sur la tête de lecture du compteur électrique<span class="quelle-text">, de techtest.org, PC-WELT et Notebookcheck : la tête de lecture se fixe au compteur numérique avec un aimant et ne demande pas d’électricien</span></li><li><a href="https://www.oesterreich.gv.at/de/themen/umwelt_und_klima/energie_und_ressourcen_sparen/selbsterzeugung-von-strom-mit-erneuerbaren-energietraegern" target="_blank" rel="nofollow noopener">oesterreich.gv.at : Selbsterzeugung von Strom mit erneuerbaren Energieträgern (octobre 2026)</a><span class="quelle-text">, 800 watts au plus, déclaration au gestionnaire de réseau ; avec batterie, selon des gestionnaires comme Energie Klagenfurt et LINZ NETZ, tout compte ensemble selon la fiche technique</span></li><li><a href="https://www.esti.admin.ch/inhalte/pdf/MUB/Deutsch/Mitteilungen/2014_2013/2014-07_plug-play_d.pdf" target="_blank" rel="nofollow noopener">Inspection fédérale suisse des installations à courant fort ESTI : communication « Plug-&amp;-Play-Photovoltaikanlagen » (Bulletin 7/2014)</a><span class="quelle-text">, 600 watts au plus par raccordement, déclaration de conformité pour tout le kit, une batterie en fait partie</span></li><li><a href="https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_082026.pdf" target="_blank" rel="nofollow noopener">BDEW (Fédération allemande de l’énergie et de l’eau) : Strompreisanalyse août 2026</a><span class="quelle-text">, 37 centimes par kWh pour les ménages en Allemagne</span></li><li>Indications des fabricants<span class="quelle-text">, onduleur intégré, connexions pour les modules et prise pour les pannes selon Zendure, Solakon et Anker</span></li></ul></details>
+</section>
+<section class="wrap p-block ratgeber-liste">
+<h2 class="p-titel">Autres conseils</h2>
+<div class="karten">
+<a class="karte ratgeber-karte" href="ratgeber-saugroboter-kleine-wohnung">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Un robot aspirateur vaut-il le coup dans un petit logement ?</span>
+<span class="karte-zeile">Oui, même sur 30 à 60 m², il vaut le coup pour la plupart des gens, et un modèle d’entrée ou de milieu de gamme suffit souvent. Si vous passez sinon l’aspirateur deux fois par semaine et la serpillière une fois, mon calculateur indique que vous gagnez entre une demi-heure et presque une heure par semaine. Il ne vous convient pas si la station n’a pas de place ou si vous ne voulez pas ranger rapidement avant qu’il démarre.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-airfryer-oder-backofen">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Friteuse sans huile ou four : lequel est le moins cher ?</span>
+<span class="karte-zeile">Pour de petites quantités, la friteuse sans huile est moins chère : dans les tests, elle consomme souvent seulement la moitié de l’électricité par plat, voire moins. À 37 centimes le kWh, vous économisez ainsi environ 13 à 33 centimes par plat. Si une grande quantité demande plusieurs fournées, le four fait aussi bien, voire coûte moins cher.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-saugroboter-haustiere">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Robot aspirateur et animaux : qu’est-ce qui compte ?</span>
+<span class="karte-zeile">Trois choses : une brosse autour de laquelle les poils s’enroulent à peine, une station qui le vide, et une caméra qui reconnaît le plus souvent les crottes de chien et les contourne. Dans l’appli, vous bloquez en plus la gamelle, la litière et le coin couchage. Avec un animal, il vaut particulièrement le coup : si vous passez l’aspirateur tous les jours à cause des poils, mon calculateur indique qu’il vous fait gagner environ deux heures par semaine sur 60 m².</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-waschtrockner-oder-waschmaschine-und-trockner">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Lavante-séchante ou lave-linge et sèche-linge : que choisir ?</span>
+<span class="karte-zeile">Si vous manquez de place, la lavante-séchante est le choix le plus pratique : un seul appareil, pas de linge à transvaser, dedans le matin et sec le soir. Si vous avez la place pour deux appareils et lavez beaucoup, un lave-linge et un sèche-linge à pompe à chaleur sont meilleurs. Ils sèchent plus de linge à la fois et consomment souvent moitié moins d’électricité pour le séchage, voire moins.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-smarte-thermostate-mietwohnung">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Les têtes thermostatiques connectées valent-elles le coup en location ?</span>
+<span class="karte-zeile">Le plus souvent oui : vous les vissez sans artisan et les démontez en partant, et vous rentrez chaque jour dans un logement chaud. Avec un programme de chauffage, vous économisez en plus environ 10 pour cent d’énergie de chauffage. Avec un chauffage central, il en arrive le plus souvent la moitié à un peu plus des deux tiers sur votre décompte, car seule une partie des coûts est répartie selon la consommation.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-saugroboter-oder-akkusauger">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Robot aspirateur ou aspirateur balai sans fil : lequel me convient ?</span>
+<span class="karte-zeile">Un robot aspirateur laveur vous convient si vos sols doivent devenir propres sans vous, un aspirateur balai sans fil si vous voulez aspirer vite vous-même, y compris l’escalier, le canapé et la voiture. Selon mon calculateur, le robot vous fait gagner environ une heure par semaine sur 70 m² si vous passez sinon l’aspirateur deux fois et la serpillière une fois. Avec l’aspirateur balai, vous continuez à aspirer vous-même, simplement plus vite. Pour beaucoup de logements, les deux ensemble sont le plus pratique : le robot pour les sols et un aspirateur balai bon marché pour les endroits qu’il n’atteint pas.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-black-friday-echte-angebote">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Black Friday sur l’électroménager : comment reconnaître une vraie bonne affaire ?</span>
+<span class="karte-zeile">Une vraie bonne affaire se reconnaît à l’historique des prix : si le prix est nettement inférieur à ce que l’appareil a coûté ces derniers mois, c’en est une. Le prix barré seul en dit peu, surtout s’il s’agit du prix conseillé par le fabricant, que presque aucune boutique ne pratique. Vérifiez aussi la référence exacte du modèle, le délai de livraison et les conditions de retour. Beaucoup d’appareils sont tout aussi bon marché avant et après le Black Friday, vous pouvez donc comparer tranquillement.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-smarte-thermostate-ersparnis">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Combien les têtes thermostatiques connectées font-elles vraiment économiser ?</span>
+<span class="karte-zeile">En général 5 à 10 % de vos frais de chauffage, si elles baissent le chauffage selon un programme quand vous êtes sorti ou que vous dormez. On peut gagner plus si votre chauffage tourne plutôt en continu et que votre logement est mal isolé. Si vous baissez déjà de façon fiable à la main, vous économisez moins, et les promesses des fabricants, jusqu’à 30 %, sont rarement atteintes selon l’ADAC.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-balkonkraftwerk-winter">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Une centrale solaire de balcon vaut-elle le coup en hiver ?</span>
+<span class="karte-zeile">Oui, elle fournit aussi du courant en hiver, mais un jour d’hiver en général seulement un demi à un kilowattheure et demi. De novembre à février, les installations solaires ne produisent qu’environ 10 à 18 % du rendement annuel, un peu plus à la verticale sur un balcon. En revanche, vous consommez presque tout ce courant d’hiver vous-même, et c’est l’année entière qui décide si votre kit est rentable.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-kaffeevollautomat-ab-wann">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">À partir de quand une machine à café automatique à grains vaut-elle le coup ?</span>
+<span class="karte-zeile">Une machine à café automatique à grains vaut le coup à partir d’environ deux tasses par jour si vous buvez jusqu’ici des capsules de marque. Vous économisez alors, selon mon calculateur, environ 10 € par mois, avec trois tasses environ 18 €. Si vous buvez des capsules bon marché de discounter ou du café filtre, elle ne rapporte guère côté argent. Elle est amortie le plus vite si vous achetez sinon souvent du café en chemin.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+<a class="karte ratgeber-karte" href="ratgeber-kindle-lohnt-sich">
+<div class="karte-text">
+<span class="cat">Conseils</span>
+<span class="karte-name">Une liseuse Kindle vaut-elle le coup ?</span>
+<span class="karte-zeile">Une Kindle vaut le coup si vous lisez régulièrement, à partir d’environ un livre par mois. Vous économisez alors selon mon calculateur environ 34 à 56 € par an, selon que des classiques gratuits en font partie ou non. La Kindle de base est ainsi amortie après environ trois à quatre ans et demi, avec deux livres par mois après environ deux. Si vous aimez emprunter à la bibliothèque municipale, prenez une autre liseuse : l’Onleihe, le service de prêt de livres numériques des bibliothèques allemandes, ne fonctionne pas sur la Kindle.</span>
+<span class="karte-fuss"><span class="mehr">Lire</span></span>
+</div>
+</a>
+</div>
+</section>
+<section class="wrap p-block" id="newsletter"><div data-newsletter=""></div></section><!--/vr-->
+</main>
+
+<div id="fuss"><!--vr--><footer>
+<div class="wrap"><p class="notice">* Lien publicitaire : si vous achetez par ce lien, je reçois une petite commission. Le prix reste le même pour vous. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. Toutes les économies sont des estimations.</p></div>
+<div class="wrap fuss-zeile">
+<span>© 2026 MYLE</span>
+<nav aria-label="Informations légales"><a href="./">Accueil</a><a href="geschenke">Idées cadeaux</a><a href="ratgeber">Conseils</a><a href="rechner">Tous les calculateurs</a><a href="haushalts-check">Bilan maison</a><a href="impressum">Mentions légales</a><a href="datenschutz">Confidentialité</a></nav>
+</div>
+</footer><!--/vr--></div>
+
+<script src="einstellungen.js?v=20261212a" defer></script>
+<script src="produkte.js?v=20261212a" defer></script>
+<script src="rechner.js?v=20261212a" defer></script>
+<script src="videos-texte.js?v=20261212a" defer></script>
+<script src="../videos.js?v=20261212a" defer></script>
+<script src="ui-texte.js?v=20261212a" defer></script>
+<script src="ratgeber-kurz.js?v=20261212a" defer></script>
+<script src="ratgeber.js?v=20261212a" defer></script>
+<script src="../app.js?v=20261212a" defer></script>
+</body>
+</html>

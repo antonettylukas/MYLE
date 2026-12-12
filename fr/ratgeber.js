@@ -1362,5 +1362,181 @@ const RATGEBER = [
       }
     ],
     "geprueft": "2026-12-02"
+  },
+  {
+    "id": "balkonkraftwerk-mit-speicher",
+    "produkt": "balkonkraftwerk",
+    "titel": "Une centrale de balcon avec batterie vaut-elle le coup ?",
+    "frage": "Une centrale de balcon avec batterie vaut-elle le coup ?",
+    "seitenTitel": "Centrale de balcon avec batterie ?",
+    "beschreibung": "Combien de courant solaire vous consommez en plus avec une batterie, en combien d’années elle est amortie et quand vous êtes mieux sans batterie.",
+    "kurzantwort": "Avec deux modules, une batterie est amortie bien plus lentement que la centrale de balcon elle-même, mais elle peut valoir le coup si elle coûte peu et qu’il reste beaucoup de courant à midi. Selon mon calculateur, deux personnes consomment alors bien les trois quarts de leur courant solaire eux-mêmes au lieu d’environ la moitié. Une batterie bon marché est alors amortie après environ sept ans. Si vous consommez de toute façon beaucoup de courant en journée ou si la batterie est chère, vous êtes en général mieux sans elle.",
+    "abschnitte": [
+      {
+        "titel": "Ce que change une batterie",
+        "absaetze": [
+          "Sans batterie, vous n’utilisez le courant solaire qu’au moment où il est produit. Ce que le réfrigérateur, la box et les autres appareils ne consomment pas à cet instant part sur le réseau, et en Allemagne vous n’obtenez en général pas d’argent pour cela.",
+          "Une batterie absorbe ce surplus à midi et le restitue le soir et la nuit. Les batteries de ma page ont l’onduleur intégré : les modules se branchent sur la batterie, et seule elle se branche sur la prise. Pour qu’elle sache combien de courant vous utilisez en ce moment, un petit appareil mesure au compteur électrique, le plus simple étant une tête de lecture (elle lit la consommation sur le compteur numérique et se fixe avec un aimant)."
+        ]
+      },
+      {
+        "titel": "Combien de courant en plus vous consommez vous-même",
+        "absaetze": [
+          "Mon calculateur part d’un kit avec environ 900 watts de modules qui fournit environ 600 kilowattheures par an, à la verticale sur un balcon orienté au sud. Un foyer de deux personnes avec 1 900 kilowattheures de consommation en consomme sans batterie environ 300 lui-même. Avec une batterie d’environ 2 kilowattheures, c’est environ 470.",
+          "À 37 centimes par kilowattheure, la moyenne allemande, vous économisez ainsi environ 110 € par an sans batterie et environ 175 € avec. La batterie seule rapporte donc environ 64 € par an. Y sont déjà comprises les pertes à la charge et à la décharge et le courant dont la batterie a elle-même besoin. L’ADAC arrive à des parts semblables dans deux exemples de calcul."
+        ]
+      },
+      {
+        "titel": "Au bout de combien d’années la batterie est amortie",
+        "absaetze": [
+          "Une batterie bon marché comme la Zendure SolarFlow 800 Plus de ma page est amortie selon mon calculateur au bout d’environ six à neuf ans. Cela vaut pour un foyer de une à quatre personnes avec des modules à la verticale sur un balcon orienté au sud. S’ils sont inclinés vers le sud, ils fournissent plus et il en reste davantage : cela fait alors environ quatre à cinq ans. S’ils sont accrochés au balcon à l’est ou à l’ouest, c’est déjà environ dix ans pour deux personnes.",
+          "Si votre batterie coûte deux fois plus cher, cela prend deux fois plus de temps. Si vous avez en plus besoin d’une tête de lecture pour le compteur électrique, ajoutez-la au prix.",
+          "C’est important, car une batterie ne dure pas éternellement. L’ADAC compte 10 à 15 ans, la HTW Berlin un nouvel accumulateur au bout de dix ans. Selon la Verbraucherzentrale Niedersachsen, les fabricants donnent en général dix ans de garantie. Mon calculateur vous montre donc si votre batterie est amortie en dix ans."
+        ]
+      },
+      {
+        "titel": "Quand une batterie vaut plus le coup",
+        "absaetze": [
+          "Elle rapporte le plus s’il reste beaucoup de courant à midi chez vous : si vous êtes à peine à la maison en journée et utilisez le courant surtout le soir, ou si les modules sont inclinés et fournissent beaucoup. Si vous utilisez de toute façon beaucoup de courant en journée, par exemple en télétravail, vous consommez une grande partie du courant solaire vous-même, même sans batterie.",
+          "Avec plus de modules, il en reste davantage. En Allemagne, des modules totalisant jusqu’à 2 000 watts sont autorisés, tant que l’onduleur fournit au plus 800 watts. Au-delà de 960 watts de puissance de modules, le kit doit toutefois aller sur une prise d’injection spéciale (par exemple de Wieland), qu’un électricien qualifié installe. Selon la Verbraucherzentrale, l’ADAC et l’association TÜV, une batterie vaut davantage le coup avec de telles installations plus grandes.",
+          "Si vous voulez consommer plus vous-même sans batterie, faites tourner lave-vaisselle et lave-linge à midi, si besoin avec le départ différé. Cela ne coûte rien."
+        ]
+      },
+      {
+        "titel": "À quoi faire attention avec une batterie",
+        "absaetze": [
+          "En mars 2026, la Stiftung Warentest a testé cinq batteries. La meilleure était l’Anker SOLIX Solarbank 3 Pro, mais même elle n’était que satisfaisante. Trois étaient mauvaises, parce qu’elles émettaient des signaux parasites trop forts, qui peuvent par exemple perturber le Wi-Fi. Sur quatre sur cinq, de l’eau est entrée dans la prise de l’appareil par forte pluie. Installez donc la batterie à l’abri, par exemple sous un auvent.",
+          "À la charge et à la décharge, environ un sixième à un cinquième du courant se perd dans les tests, et jour et nuit la batterie a elle-même besoin de quelques watts. Les deux sont déjà pris en compte dans mon calculateur.",
+          "Pour deux modules, une batterie de 1 à 2 kilowattheures suffit en général. La Verbraucherzentrale Niedersachsen conseille environ 1 kilowattheure pour 1 000 kilowattheures de consommation annuelle, l’ADAC 1 à 1,5 pour deux modules. Une batterie plus grande ne se remplit pas bien des jours.",
+          "En Allemagne, vous inscrivez aussi la batterie au Marktstammdatenregister, le registre officiel de l’Agence fédérale des réseaux pour les installations électriques, et beaucoup de gestionnaires de réseau veulent en plus qu’elle leur soit déclarée. Il n’existe pas encore de norme propre aux batteries prêtes à brancher, et certains gestionnaires exigent qu’un électricien la raccorde. Renseignez-vous donc auprès de votre gestionnaire de réseau avant l’achat."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Si une batterie vaut le coup chez vous, vous le calculez sur ma page de la centrale de balcon. Réglez dans le calculateur « Avec batterie » et le prix de votre batterie, et vous voyez au bout de combien d’années elle est amortie.",
+      "knopf": "Vers la centrale de balcon avec calculateur"
+    },
+    "wannNichtTitel": "Quand vous êtes mieux sans batterie",
+    "wannNicht": [
+      "Vous utilisez beaucoup de courant en journée, par exemple en télétravail : vous consommez alors une grande partie du courant solaire vous-même, même sans batterie.",
+      "La batterie coûte deux fois plus cher qu’une batterie bon marché et vous avez deux modules au balcon : elle n’est alors selon mon calculateur amortie qu’au bout d’environ 14 ans pour deux personnes.",
+      "Vos modules sont accrochés au balcon à l’est ou à l’ouest : il reste alors moins de courant à midi, et même une batterie bon marché met selon mon calculateur environ dix ans à être amortie pour deux personnes.",
+      "Vous voulez surtout consommer plus de courant vous-même en hiver : en hiver, il reste à peine de courant qu’une batterie pourrait absorber."
+    ],
+    "fragen": [
+      {
+        "f": "Aurai-je du courant avec une batterie lors d’une panne ?",
+        "a": "Seulement sur une prise de secours propre à la batterie, comme celles de la Solakon ONE et de l’Anker de ma page. Ce qui y est branché directement continue de fonctionner. Aucun courant solaire n’arrive par les prises du logement, car l’onduleur se coupe dès que le réseau tombe. Un kit sans batterie ne fournit alors rien du tout."
+      },
+      {
+        "f": "Puis-je ajouter une batterie après coup ?",
+        "a": "Oui. Si vous avez déjà un kit, vous pouvez en général brancher ses modules sur l’une des batteries de ma page, car elles ont l’onduleur intégré. Inscrivez ensuite la batterie au Marktstammdatenregister et demandez à votre gestionnaire de réseau s’il veut qu’elle lui soit déclarée."
+      },
+      {
+        "f": "Une batterie vaut-elle le coup en hiver ?",
+        "a": "Guère. En hiver, il reste rarement du courant en journée, elle ne se remplit donc pas tous les jours. Son utilité se situe surtout dans le semestre d’été, quand il reste beaucoup de courant à midi."
+      },
+      {
+        "f": "Est-ce aussi valable en Autriche et en Suisse ?",
+        "a": "Les chiffres ici viennent d’Allemagne. En Autriche, kit et batterie ensemble ne doivent fournir au plus que 800 watts, et pour certains gestionnaires de réseau, un bridage par appli ne suffit pas. En Suisse, c’est 600 watts au plus, et pour tout le kit avec batterie, il faut une déclaration de conformité. Les batteries de ma page sont conçues pour 800 watts ou plus et ne sont pas autorisées telles quelles en Suisse. Vous en saurez plus sur ma page de la centrale de balcon."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Mon calculateur",
+        "text": "kit avec environ 900 watts de modules et un onduleur de 800 watts, à la verticale sur un balcon orienté au sud environ 600 kWh par an, incliné environ 850 kWh, à 1 900 kWh de consommation environ 300 kWh consommés soi-même sans batterie, avec une batterie d’environ 2 kWh environ 470 kWh, la batterie consomme elle-même environ 35 kWh par an, les hypothèses figurent sur la page de la centrale de balcon sous le calculateur"
+      },
+      {
+        "name": "HTW Berlin, groupe de recherche sur les systèmes de stockage solaire : Stecker-Solar-Simulator",
+        "url": "https://solar.htw-berlin.de/stecker-solar-simulator/",
+        "text": "autoconsommation avec et sans batterie pour de nombreuses consommations, avec les pertes à la charge et à la décharge, l’accumulateur est remplacé au bout de dix ans, base de mon calculateur"
+      },
+      {
+        "name": "ADAC : Speicher für Balkonkraftwerk (décembre 2026)",
+        "text": "avec batterie l’installation est parfois amortie plus tard que sans, plutôt pour des installations plus grandes, dans deux exemples 73 au lieu de 33 et 88 au lieu de 51 pour cent du courant solaire consommés soi-même, pour deux modules 1 à 1,5 kWh, durée de vie 10 à 15 ans, il n’existe pas encore de norme de produit propre aux appareils solaires prêts à brancher avec batterie"
+      },
+      {
+        "name": "Verbraucherzentrale Niedersachsen : « Batteriespeicher für Balkonkraftwerke: Lohnt sich das ? » (juillet 2026)",
+        "url": "https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659",
+        "text": "avec deux modules pas très intéressant économiquement, plutôt pour des installations plus grandes, environ 1 kWh de batterie pour 1 000 kWh de consommation annuelle, en général dix ans de garantie, inscrire la batterie au Marktstammdatenregister"
+      },
+      {
+        "name": "Verbraucherzentrale : « FAQ zu Steckersolar-Geräten » (novembre 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/faq-zu-steckersolargeraeten-das-sind-die-haeufigsten-fragen-86652",
+        "text": "sans réseau l’onduleur ne fonctionne pas, certaines batteries servent de source de secours en cas de panne, une batterie devient financièrement d’autant plus intéressante que la consommation est élevée et l’appareil grand, jusqu’à 2 kilowatts-crête sont autorisés"
+      },
+      {
+        "name": "Verbraucherzentrale : « Gesetze und Normen für Steckersolar » (octobre 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740",
+        "text": "800 watts à l’onduleur et jusqu’à 2 000 watts de modules, au-delà de 960 watts de puissance de modules une fiche d’injection spéciale, déclarer aussi une batterie au gestionnaire de réseau, une norme de produit pour les appareils avec batterie est encore en préparation"
+      },
+      {
+        "name": "Verbraucherzentrale NRW : « Steckersolar: Solarstrom vom Balkon direkt in die Steckdose » (juillet 2026)",
+        "url": "https://www.verbraucherzentrale.nrw/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715",
+        "text": "le courant injecté n’est pas rémunéré"
+      },
+      {
+        "name": "Association TÜV (via dpa chez Öko-Test, 2024)",
+        "text": "avec un ou deux modules une batterie ne vaut souvent pas le coup, avec quatre ou cinq modules cela peut être différent"
+      },
+      {
+        "name": "Energieagentur Ebersberg-München : Fachgespräch Balkonkraftwerke (juillet 2025)",
+        "url": "https://energieagentur-ebe-m.de/data/dokumente/Fachgespraeche_ab2021/2025_07_08_Stecker_Solar_BH.pdf",
+        "text": "avec un à deux modules une batterie se remplit rarement"
+      },
+      {
+        "name": "Stiftung Warentest : batteries pour centrales de balcon testées (numéro 4/2026)",
+        "text": "cinq batteries, seule l’Anker SOLIX Solarbank 3 Pro satisfaisante, trois mauvaises à cause de signaux parasites trop forts, pour quatre de l’eau est entrée dans la prise de l’appareil par forte pluie"
+      },
+      {
+        "name": "smartzone.de (janvier 2026) et techtest.org (juin 2026) : tests de la Zendure SolarFlow 800 Plus et de la Solakon ONE",
+        "text": "environ 16 pour cent de perte à la charge et à la décharge et environ 4 watts de consommation propre pour la Zendure (smartzone.de), de prise à prise environ 81 pour cent ressortent de la Solakon (techtest.org)"
+      },
+      {
+        "name": "balkon-kraft-werke.de : Speicher als Notstrom (décembre 2026) et Einspeisung und Eigenverbrauch (octobre 2026)",
+        "text": "sans batterie pas de courant en cas de panne, l’onduleur se coupe volontairement, courant de secours seulement à la prise de l’appareil, avec l’Anker et la Solakon ONE jusqu’à 1 200 watts, faire tourner lave-linge et lave-vaisselle à midi plutôt que le soir, beaucoup d’appareils ont une minuterie"
+      },
+      {
+        "name": "Photovoltaik.info : Balkonkraftwerk als Notstrom (novembre 2025)",
+        "text": "en cas de panne l’onduleur se coupe selon VDE-AR-N 4105, courant de secours seulement avec une batterie et sa propre prise"
+      },
+      {
+        "name": "Solaranlage.BLOG : Eigenverbrauch steigern ohne Speicher (novembre 2025)",
+        "text": "faire tourner lave-vaisselle et lave-linge entre 10 et 16 heures, utiliser minuteries et programmateurs"
+      },
+      {
+        "name": "BSW-Solar (Fédération allemande de l’industrie solaire) : communiqué sur la norme DIN VDE V 0126-95 (novembre 2025)",
+        "url": "https://www.solarwirtschaft.de/datawall/uploads/2025/11/251112_Steckersolar-VDE-Norm.pdf",
+        "text": "fiche Schuko jusqu’à 960 watts de puissance de modules et 800 watts à l’onduleur, une norme pour les batteries prêtes à brancher reste à élaborer"
+      },
+      {
+        "name": "C.A.R.M.E.N. e.V. : Marktübersicht Stecker-Speicher (août 2026), utopia.de (juillet 2026) et pv magazine (juin 2026)",
+        "text": "la batterie compte comme une unité à part au Marktstammdatenregister, beaucoup de gestionnaires de réseau veulent en plus qu’elle leur soit déclarée, certains exigent un électricien, « pas d’électricien nécessaire » est trompeur pour les kits avec batterie de plus de 960 watts selon deux tribunaux régionaux"
+      },
+      {
+        "name": "Guides sur la tête de lecture du compteur électrique",
+        "text": "de techtest.org, PC-WELT et Notebookcheck : la tête de lecture se fixe au compteur numérique avec un aimant et ne demande pas d’électricien"
+      },
+      {
+        "name": "oesterreich.gv.at : Selbsterzeugung von Strom mit erneuerbaren Energieträgern (octobre 2026)",
+        "url": "https://www.oesterreich.gv.at/de/themen/umwelt_und_klima/energie_und_ressourcen_sparen/selbsterzeugung-von-strom-mit-erneuerbaren-energietraegern",
+        "text": "800 watts au plus, déclaration au gestionnaire de réseau ; avec batterie, selon des gestionnaires comme Energie Klagenfurt et LINZ NETZ, tout compte ensemble selon la fiche technique"
+      },
+      {
+        "name": "Inspection fédérale suisse des installations à courant fort ESTI : communication « Plug-&-Play-Photovoltaikanlagen » (Bulletin 7/2014)",
+        "url": "https://www.esti.admin.ch/inhalte/pdf/MUB/Deutsch/Mitteilungen/2014_2013/2014-07_plug-play_d.pdf",
+        "text": "600 watts au plus par raccordement, déclaration de conformité pour tout le kit, une batterie en fait partie"
+      },
+      {
+        "name": "BDEW (Fédération allemande de l’énergie et de l’eau) : Strompreisanalyse août 2026",
+        "url": "https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_082026.pdf",
+        "text": "37 centimes par kWh pour les ménages en Allemagne"
+      },
+      {
+        "name": "Indications des fabricants",
+        "text": "onduleur intégré, connexions pour les modules et prise pour les pannes selon Zendure, Solakon et Anker"
+      }
+    ],
+    "geprueft": "2026-12-12"
   }
 ];

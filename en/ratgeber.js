@@ -1359,5 +1359,180 @@ const RATGEBER = [
       }
     ],
     "geprueft": "2026-12-02"
+  },
+  {
+    "id": "balkonkraftwerk-mit-speicher",
+    "produkt": "balkonkraftwerk",
+    "titel": "Is a plug-in solar system with a battery worth it?",
+    "frage": "Is a plug-in solar system with a battery worth it?",
+    "beschreibung": "How much more solar power you use yourself with a battery, how many years until it has paid for itself and when you are better off without one.",
+    "kurzantwort": "With two modules, a battery pays off much more slowly than the plug-in solar system itself, but it can be worth it if it is cheap and plenty of power is left over at midday. According to my calculator, two people then use a good three quarters of their solar power themselves instead of about half. A cheap battery has then paid for itself after about seven years. If you use a lot of power during the day anyway, or the battery is expensive, you are usually better off without it.",
+    "abschnitte": [
+      {
+        "titel": "What a battery changes",
+        "absaetze": [
+          "Without a battery you only use the solar power at the moment it is produced. What the fridge, router and the other appliances do not need right then goes to the grid, and in Germany you usually get no money for it.",
+          "A battery takes up this surplus at midday and releases it in the evening and at night. The batteries on my page have the inverter built in: the modules connect to the battery, and only the battery goes into the socket. So that it knows how much power you are using right now, a small device measures at the electricity meter, most simply a reading head (it reads the consumption from the digital meter and attaches with a magnet)."
+        ]
+      },
+      {
+        "titel": "How much more power you use yourself",
+        "absaetze": [
+          "My calculator assumes a set with about 900 watts of modules that delivers about 600 kilowatt hours a year, mounted vertically on a balcony facing south. A household of two people with 1,900 kilowatt hours of consumption uses about 300 of that itself without a battery. With a battery of about 2 kilowatt hours it is about 470.",
+          "At 37 cents per kilowatt hour, the German average, you save about €110 a year without a battery and about €175 with one. The battery alone therefore brings about €64 a year. That already includes the losses when charging and discharging and the power the battery itself needs. ADAC arrives at similar shares in two example calculations."
+        ]
+      },
+      {
+        "titel": "How many years until the battery has paid for itself",
+        "absaetze": [
+          "A cheap battery like the Zendure SolarFlow 800 Plus on my page has paid for itself after about six to nine years, according to my calculator. That applies to a household of one to four people with modules mounted vertically on a balcony facing south. If they are angled towards the south, they deliver more and more is left over: then it is about four to five years. If they hang on the balcony facing east or west, it is already about ten for two people.",
+          "If your battery costs twice as much, it takes twice as long. If you also need a reading head for the electricity meter, add it to the price.",
+          "That matters because a battery does not last forever. ADAC reckons with 10 to 15 years, and HTW Berlin with a new battery cell after ten years. According to Verbraucherzentrale Niedersachsen, manufacturers usually give ten years of warranty. My calculator therefore shows you whether your battery pays for itself within ten years."
+        ]
+      },
+      {
+        "titel": "When a battery is more worthwhile",
+        "absaetze": [
+          "It brings the most if plenty of power is left over at midday: if you are hardly at home during the day and need the power mainly in the evening, or if the modules are angled and deliver a lot. If you use a lot of power during the day anyway, for example working from home, you use a large part of the solar power yourself even without a battery.",
+          "With more modules, more is left over. In Germany modules with a total of up to 2,000 watts are allowed, as long as the inverter delivers at most 800 watts. Above 960 watts of module output, though, the set belongs on a special feed-in socket (for example from Wieland), which a qualified electrician installs. According to the Verbraucherzentrale, ADAC and the TÜV association, a battery is more worthwhile with such larger systems.",
+          "If you want to use more yourself without a battery, run the dishwasher and washing machine at midday, using the delay timer if necessary. That costs nothing."
+        ]
+      },
+      {
+        "titel": "What to look out for with a battery",
+        "absaetze": [
+          "In March 2026 Stiftung Warentest tested five batteries. The best was the Anker SOLIX Solarbank 3 Pro, but even it was only satisfactory. Three were poor because they gave off interference signals that were too strong, which can disrupt Wi-Fi, for example. In four of five, water got into the socket on the device in heavy rain. So set the battery up in a sheltered place, for example under an overhang.",
+          "In tests, about a sixth to a fifth of the power is lost when charging and discharging, and around the clock the battery itself needs a few watts. Both are already included in my calculator.",
+          "For two modules a battery of 1 to 2 kilowatt hours is usually enough. Verbraucherzentrale Niedersachsen advises about 1 kilowatt hour per 1,000 kilowatt hours of annual consumption, ADAC advises 1 to 1.5 for two modules. A larger battery does not fill up on many days.",
+          "In Germany you also register the battery in the Marktstammdatenregister, the official register of the Federal Network Agency for power systems, and many grid operators want it reported in addition. There is not yet a standard of its own for plug-in batteries, and some grid operators require an electrician to connect it. So ask your grid operator before buying."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Whether a battery is worth it for you, you can work out on my plug-in solar page. Set “With battery” and the price of your battery in the calculator, and you will see after how many years it has paid for itself.",
+      "knopf": "To the plug-in solar system with calculator"
+    },
+    "wannNichtTitel": "When you are better off without a battery",
+    "wannNicht": [
+      "You use a lot of power during the day, for example working from home: then you use a large part of the solar power yourself even without a battery.",
+      "The battery costs twice as much as a cheap one, and you have two modules on the balcony: then, according to my calculator, it only pays for itself after about 14 years for two people.",
+      "Your modules hang on the balcony facing east or west: then less is left over at midday, and even a cheap battery needs about ten years for two people, according to my calculator, until it has paid for itself.",
+      "You mainly want to use more power yourself in winter: in winter hardly any power is left over for a battery to take."
+    ],
+    "fragen": [
+      {
+        "f": "Will I have power with a battery during a blackout?",
+        "a": "Only at a dedicated emergency socket on the battery, like those on the Solakon ONE and the Anker on my page. What is plugged in directly there keeps running. No solar power comes through the sockets in the home, because the inverter switches off as soon as the grid fails. A set without a battery then delivers nothing at all."
+      },
+      {
+        "f": "Can I add a battery later?",
+        "a": "Yes. If you already have a set, you can usually connect its modules to one of the batteries on my page, because they have the inverter built in. Then register the battery in the Marktstammdatenregister and ask your grid operator whether they want it reported."
+      },
+      {
+        "f": "Is a battery worth it in winter?",
+        "a": "Hardly. In winter there is rarely any power left over during the day, so it does not fill up on many days. Its benefit lies mainly in the summer half of the year, when a lot is left over at midday."
+      },
+      {
+        "f": "Does this also apply in Austria and Switzerland?",
+        "a": "The figures here come from Germany. In Austria the set and battery together may deliver at most 800 watts, and some grid operators are not satisfied with throttling by app. In Switzerland the limit is 600 watts, and the whole set with battery needs a declaration of conformity. The batteries on my page are built for 800 watts or more and are not allowed in Switzerland as they are. More on this is on my plug-in solar page."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "My calculator",
+        "text": "set with about 900 watts of modules and an 800-watt inverter, vertically on a balcony facing south about 600 kWh a year, angled about 850 kWh, at 1,900 kWh consumption about 300 kWh used itself without a battery, with a battery of about 2 kWh about 470 kWh, the battery itself needs about 35 kWh a year, the assumptions are on the plug-in solar page below the calculator"
+      },
+      {
+        "name": "HTW Berlin, Solar Storage Systems research group: Stecker-Solar-Simulator",
+        "url": "https://solar.htw-berlin.de/stecker-solar-simulator/",
+        "text": "self-consumption with and without a battery for many consumption levels, with the losses when charging and discharging, the battery is replaced after ten years, basis for my calculator"
+      },
+      {
+        "name": "ADAC: Speicher für Balkonkraftwerk (December 2026)",
+        "text": "with a battery the system sometimes pays off later than without, more so with larger systems, in two examples 73 instead of 33 and 88 instead of 51 percent of the solar power used itself, for two modules 1 to 1.5 kWh, lifespan 10 to 15 years, there is not yet a product standard of its own for plug-in solar devices with a battery"
+      },
+      {
+        "name": "Verbraucherzentrale Niedersachsen: “Batteriespeicher für Balkonkraftwerke: Lohnt sich das?” (July 2026)",
+        "url": "https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659",
+        "text": "with two modules not that attractive economically, more so with larger systems, about 1 kWh of battery per 1,000 kWh of annual consumption, usually ten years of warranty, register the battery in the Marktstammdatenregister"
+      },
+      {
+        "name": "Verbraucherzentrale: “FAQ zu Steckersolar-Geräten” (November 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/faq-zu-steckersolargeraeten-das-sind-die-haeufigsten-fragen-86652",
+        "text": "without the grid the inverter does not work, some batteries serve as an emergency power source in a blackout, a battery becomes financially more interesting the higher the power consumption and the larger the device, up to 2 kilowatt peak is allowed"
+      },
+      {
+        "name": "Verbraucherzentrale: “Gesetze und Normen für Steckersolar” (October 2026)",
+        "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740",
+        "text": "800 watts at the inverter and up to 2,000 watts of modules, above 960 watts of module output a special feed-in plug, report a battery to the grid operator as well, a product standard for devices with a battery is still being drawn up"
+      },
+      {
+        "name": "Verbraucherzentrale NRW: “Steckersolar: Solarstrom vom Balkon direkt in die Steckdose” (July 2026)",
+        "url": "https://www.verbraucherzentrale.nrw/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715",
+        "text": "fed-in power is not paid for"
+      },
+      {
+        "name": "TÜV association (via dpa at Öko-Test, 2024)",
+        "text": "with one or two modules a battery often does not pay off, with four or five modules it can look different"
+      },
+      {
+        "name": "Energieagentur Ebersberg-München: Fachgespräch Balkonkraftwerke (July 2025)",
+        "url": "https://energieagentur-ebe-m.de/data/dokumente/Fachgespraeche_ab2021/2025_07_08_Stecker_Solar_BH.pdf",
+        "text": "with one or two modules a battery rarely fills up"
+      },
+      {
+        "name": "Stiftung Warentest: batteries for plug-in solar systems tested (issue 4/2026)",
+        "text": "five batteries, only the Anker SOLIX Solarbank 3 Pro satisfactory, three poor because of interference signals that were too strong, in four water got into the socket on the device in heavy rain"
+      },
+      {
+        "name": "smartzone.de (January 2026) and techtest.org (June 2026): tests of the Zendure SolarFlow 800 Plus and Solakon ONE",
+        "text": "about 16 percent loss when charging and discharging and about 4 watts of own consumption for the Zendure (smartzone.de), from socket to socket about 81 percent comes back out of the Solakon (techtest.org)"
+      },
+      {
+        "name": "balkon-kraft-werke.de: Speicher als Notstrom (December 2026) and Einspeisung und Eigenverbrauch (October 2026)",
+        "text": "without a battery no power in a blackout, the inverter deliberately switches off, emergency power only at the socket on the device, with the Anker and the Solakon ONE up to 1,200 watts, run the washing machine and dishwasher at midday instead of the evening, many appliances have a timer"
+      },
+      {
+        "name": "Photovoltaik.info: Balkonkraftwerk als Notstrom (November 2025)",
+        "text": "in a blackout the inverter switches off according to VDE-AR-N 4105, emergency power only with a battery and its own socket"
+      },
+      {
+        "name": "Solaranlage.BLOG: Eigenverbrauch steigern ohne Speicher (November 2025)",
+        "text": "run the dishwasher and washing machine between 10 am and 4 pm, use timers"
+      },
+      {
+        "name": "BSW-Solar (German Solar Industry Association): press release on the standard DIN VDE V 0126-95 (November 2025)",
+        "url": "https://www.solarwirtschaft.de/datawall/uploads/2025/11/251112_Steckersolar-VDE-Norm.pdf",
+        "text": "Schuko plug up to 960 watts of module output and 800 watts at the inverter, a standard for plug-in batteries is still to be drawn up"
+      },
+      {
+        "name": "C.A.R.M.E.N. e.V.: Marktübersicht Stecker-Speicher (August 2026), utopia.de (July 2026) and pv magazine (June 2026)",
+        "text": "the battery counts as a unit of its own in the Marktstammdatenregister, many grid operators want it reported in addition, some require an electrician, “no electrician needed” is misleading for battery sets over 960 watts according to two regional courts"
+      },
+      {
+        "name": "Guides to the reading head at the electricity meter",
+        "text": "from techtest.org, PC-WELT and Notebookcheck: the reading head attaches to the digital meter with a magnet and needs no electrician"
+      },
+      {
+        "name": "oesterreich.gv.at: Selbsterzeugung von Strom mit erneuerbaren Energieträgern (October 2026)",
+        "url": "https://www.oesterreich.gv.at/de/themen/umwelt_und_klima/energie_und_ressourcen_sparen/selbsterzeugung-von-strom-mit-erneuerbaren-energietraegern",
+        "text": "at most 800 watts, report to the grid operator; with a battery, according to grid operators such as Energie Klagenfurt and LINZ NETZ, everything counts together according to the data sheet"
+      },
+      {
+        "name": "Swiss Federal Inspectorate for Heavy Current Installations ESTI: notice “Plug-&-Play-Photovoltaikanlagen” (Bulletin 7/2014)",
+        "url": "https://www.esti.admin.ch/inhalte/pdf/MUB/Deutsch/Mitteilungen/2014_2013/2014-07_plug-play_d.pdf",
+        "text": "at most 600 watts per connection, declaration of conformity for the whole set, a battery is part of it"
+      },
+      {
+        "name": "BDEW (German Association of Energy and Water Industries): Strompreisanalyse August 2026",
+        "url": "https://www.bdew.de/media/documents/BDEW_Strompreisanalyse_082026.pdf",
+        "text": "37 cents per kWh for households in Germany"
+      },
+      {
+        "name": "Manufacturer information",
+        "text": "built-in inverter, connections for modules and socket for blackouts according to Zendure, Solakon and Anker"
+      }
+    ],
+    "geprueft": "2026-12-12"
   }
 ];
