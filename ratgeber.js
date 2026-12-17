@@ -1456,7 +1456,7 @@ const RATGEBER = [
         "titel": "Was ein Speicher ändert",
         "absaetze": [
           "Ohne Speicher nutzt du den Solarstrom nur in dem Moment, in dem er entsteht. Was Kühlschrank, Router und die übrigen Geräte gerade nicht brauchen, geht ins Netz, und dafür bekommst du in Deutschland meist kein Geld.",
-          "Ein Speicher nimmt diesen Überschuss mittags auf und gibt ihn abends und nachts wieder ab. Die Speicher auf meiner Seite haben den Wechselrichter schon eingebaut: Die Module kommen an den Speicher, und nur er kommt in die Steckdose. Damit er weiß, wie viel Strom ihr gerade braucht, misst ein kleines Gerät am Stromzähler mit, am einfachsten ein Lesekopf (er liest den Verbrauch am digitalen Zähler mit und hält mit einem Magneten)."
+          "Ein Speicher nimmt diesen Überschuss mittags auf und gibt ihn abends und nachts wieder ab. Die Speicher auf meiner Seite haben den Wechselrichter schon eingebaut: Die Module kommen an den Speicher, und nur er kommt in die Steckdose. Damit er weiß, wie viel Strom ihr gerade braucht, misst ein kleines Gerät am Stromzähler mit. Am einfachsten ist ein Lesekopf: Er liest den Verbrauch am digitalen Zähler mit und hält mit einem Magneten."
         ]
       },
       {

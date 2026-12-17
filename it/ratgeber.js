@@ -1374,7 +1374,7 @@ const RATGEBER = [
         "titel": "Cosa cambia un accumulo",
         "absaetze": [
           "Senza accumulo usi la corrente solare solo nel momento in cui viene prodotta. Quello che frigorifero, router e gli altri apparecchi non usano in quel momento va in rete, e in Germania di solito non ricevi soldi per questo.",
-          "Un accumulo raccoglie questo surplus a mezzogiorno e lo restituisce la sera e di notte. Gli accumuli sulla mia pagina hanno già l’inverter integrato: i moduli si collegano all’accumulo, e solo lui va nella presa. Perché sappia quanta corrente usate in quel momento, un piccolo apparecchio misura al contatore, nel modo più semplice una testina di lettura (legge il consumo sul contatore digitale e si fissa con un magnete)."
+          "Un accumulo raccoglie questo surplus a mezzogiorno e lo restituisce la sera e di notte. Gli accumuli sulla mia pagina hanno già l’inverter integrato: i moduli si collegano all’accumulo, e solo lui va nella presa. Perché sappia quanta corrente usate in quel momento, un piccolo apparecchio misura al contatore. La soluzione più semplice è una testina di lettura: legge il consumo sul contatore digitale e si fissa con un magnete."
         ]
       },
       {
@@ -1403,7 +1403,7 @@ const RATGEBER = [
       {
         "titel": "A cosa fare attenzione con un accumulo",
         "absaetze": [
-          "A marzo 2026 la Stiftung Warentest ha testato cinque accumuli. Il migliore era l’Anker SOLIX Solarbank 3 Pro, ma anche lui solo sufficiente. Tre erano insufficienti perché emettevano segnali di disturbo troppo forti, che possono per esempio disturbare il Wi-Fi. In quattro su cinque, con pioggia forte l’acqua è entrata nella presa dell’apparecchio. Installa quindi l’accumulo al riparo, per esempio sotto una tettoia.",
+          "A marzo 2026 la Stiftung Warentest ha testato cinque accumuli. Il migliore era l’Anker SOLIX Solarbank 3 Pro, ma anche lui solo “discreto”. Tre erano insufficienti perché emettevano segnali di disturbo troppo forti, che possono per esempio disturbare il Wi-Fi. In quattro su cinque, con pioggia forte l’acqua è entrata nella presa dell’apparecchio. Installa quindi l’accumulo al riparo, per esempio sotto una tettoia.",
           "In carica e scarica nei test si perde circa da un sesto a un quinto della corrente, e giorno e notte l’accumulo stesso ha bisogno di qualche watt. Entrambe le cose sono già considerate nel mio calcolatore.",
           "Per due moduli di solito basta un accumulo da 1 a 2 chilowattora. La Verbraucherzentrale Niedersachsen consiglia circa 1 chilowattora ogni 1.000 chilowattora di consumo annuo, l’ADAC da 1 a 1,5 per due moduli. Un accumulo più grande in molti giorni non si riempie.",
           "In Germania registri l’accumulo anche nel Marktstammdatenregister, il registro ufficiale dell’Agenzia federale delle reti per gli impianti elettrici, e molti gestori di rete lo vogliono inoltre segnalato. Non esiste ancora una norma propria per gli accumuli plug-in, e alcuni gestori di rete richiedono che lo colleghi un elettricista. Chiedi quindi al tuo gestore di rete prima dell’acquisto."
@@ -1484,7 +1484,7 @@ const RATGEBER = [
       },
       {
         "name": "Stiftung Warentest: accumuli per impianti da balcone in prova (numero 4/2026)",
-        "text": "cinque accumuli, solo l’Anker SOLIX Solarbank 3 Pro sufficiente, tre insufficienti per segnali di disturbo troppo forti, in quattro con pioggia forte è entrata acqua nella presa dell’apparecchio"
+        "text": "cinque accumuli, solo l’Anker SOLIX Solarbank 3 Pro “discreto”, tre insufficienti per segnali di disturbo troppo forti, in quattro con pioggia forte è entrata acqua nella presa dell’apparecchio"
       },
       {
         "name": "smartzone.de (gennaio 2026) e techtest.org (giugno 2026): test dello Zendure SolarFlow 800 Plus e del Solakon ONE",

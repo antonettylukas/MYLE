@@ -1372,7 +1372,7 @@ const RATGEBER = [
         "titel": "What a battery changes",
         "absaetze": [
           "Without a battery you only use the solar power at the moment it is produced. What the fridge, router and the other appliances do not need right then goes to the grid, and in Germany you usually get no money for it.",
-          "A battery takes up this surplus at midday and releases it in the evening and at night. The batteries on my page have the inverter built in: the modules connect to the battery, and only the battery goes into the socket. So that it knows how much power you are using right now, a small device measures at the electricity meter, most simply a reading head (it reads the consumption from the digital meter and attaches with a magnet)."
+          "A battery takes up this surplus at midday and releases it in the evening and at night. The batteries on my page have the inverter built in: the modules connect to the battery, and only the battery goes into the socket. So that it knows how much power you are using right now, a small device measures at the electricity meter. The simplest is a reading head: it reads the consumption from the digital meter and attaches with a magnet."
         ]
       },
       {

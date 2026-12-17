@@ -2250,7 +2250,7 @@ const PRODUKTE = [
         fuer: "Für dich, wenn du Extras willst: Sie passt ihre Stärke deinem Druck an und hat eine App.",
         hinweis: "Der Test ist schon von 2021. Für die meisten langt die Mittelklasse völlig aus.",
         alternativen: [
-          { name: "Oral-B iO Series 9", preis: 215, text: "Aktueller Testsieger bei Stiftung Warentest (November 2026, gut, Note 1,8). Anders als die Prestige hat sie einen runden Kopf statt eines Schallkopfes.", link: amazon("oral-b io series 9") },
+          { name: "Oral-B iO Series 9", preis: 215, text: "Testsieger bei Stiftung Warentest (gut, Note 1,8, November 2026). Anders als die Prestige hat sie einen runden Kopf statt eines Schallkopfes.", link: amazon("oral-b io series 9") },
           { name: "Philips Sonicare 7100", preis: 140, text: "Bei Stiftung Warentest gut (Note 1,8, Heft 12/2025), Zweite hinter der Sonicare 5500, und günstiger als die Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")
@@ -2258,7 +2258,7 @@ const PRODUKTE = [
     ],
     fragen: [
       { f: "Putzt eine elektrische Zahnbürste wirklich besser?", a: "Ja. Eine große Auswertung von 51 Studien (Cochrane, 2014) zeigt: Wer länger als drei Monate elektrisch putzt, hat im Schnitt 21 % weniger Zahnbelag und 11 % weniger Zahnfleischentzündung als mit einer Handzahnbürste." },
-      { f: "Schallzahnbürste oder rotierender Kopf: Was ist besser?", a: "Beides putzt gut. Laut Stiftung Warentest hat keines der beiden Systeme beim Putzen klare Vorteile. Im neuesten Test (November 2026) liegt eine Oral-B mit rundem Kopf vorn, die iO Series 9. Im Test davor gewann eine Schallzahnbürste, die Philips Sonicare 5500. Nimm die, die du gern benutzt." },
+      { f: "Schallzahnbürste oder rotierender Kopf: Was ist besser?", a: "Beides putzt gut. Laut Stiftung Warentest hat keines der beiden Systeme beim Putzen klare Vorteile. Im Test vom November 2026 liegt eine Oral-B mit rundem Kopf vorn, die iO Series 9. Im Test davor gewann eine Schallzahnbürste, die Philips Sonicare 5500. Nimm die, die du gern benutzt." },
       { f: "Wie oft wechsle ich den Bürstenkopf?", a: "Etwa alle drei Monate, oder früher, wenn die Borsten auseinanderstehen. Manche Modelle erinnern dich daran." },
       { f: "Wie putze ich richtig?", a: "Zweimal am Tag zwei Minuten. Du hältst den Kopf leicht an die Zähne und führst ihn langsam von Zahn zu Zahn. Schrubben musst du nicht, das macht die Bürste." },
       { f: "Brauche ich die App?", a: "Nein. Bei der Laifen Wave Pro stellst du in der App ein, wie sie putzt, und siehst eine Auswertung deiner Putzzeiten. Putzen kannst du auch ganz ohne Handy." }

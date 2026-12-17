@@ -507,10 +507,10 @@ const PRODUKTE = [
           "App chiara (Smart Life o Tuya) con un programma di riscaldamento per ogni giorno"
         ],
         fuer: "Per te se vuoi spendere poco, senza centralina. Ce l’ho io stesso sul mio termosifone.",
-        hinweis: "“Soddisfacente” su smarthomeassistent.de (voto 3,1).",
+        hinweis: "“Discreto” su smarthomeassistent.de (voto 3,1).",
         link: amazon("salcar trv801w"),
         alternativen: [
-          { name: "Eurotronic Comet WiFi", preis: 35, text: "“Soddisfacente” per Stiftung Warentest (voto 2,7, numero 9/2023). Si accorge quando una finestra è aperta.", link: amazon("eurotronic comet wifi") }
+          { name: "Eurotronic Comet WiFi", preis: 35, text: "“Discreto” per Stiftung Warentest (voto 2,7, numero 9/2023). Si accorge quando una finestra è aperta.", link: amazon("eurotronic comet wifi") }
         ]
       },
       {
@@ -612,7 +612,7 @@ const PRODUKTE = [
           "Può anche riscaldare e si comanda con il telecomando o con l’app"
         ],
         fuer: "Il mio consiglio se lo vuoi più silenzioso e con consumi più bassi di un monoblocco. Ce l’ho anch’io e mi sono trovato molto bene.",
-        hinweis: "Da Stiftung Warentest ha avuto solo «sufficiente» (3,3, numero 6/2025), gli split fissi sono andati meglio. La finestra resta socchiusa per far passare il tubo piatto. E dal 2027 non arriverà più nuovo sul mercato a causa del suo refrigerante, maggiori dettagli nelle domande qui sotto.",
+        hinweis: "Da Stiftung Warentest ha avuto solo «discreto» (3,3, numero 6/2025), gli split fissi sono andati meglio. La finestra resta socchiusa per far passare il tubo piatto. E dal 2027 non arriverà più nuovo sul mercato a causa del suo refrigerante, maggiori dettagli nelle domande qui sotto.",
         link: amazon("midea portasplit", "midea portasplit"),
         alternativen: [
           { name: "Midea PortaSplit Cool", preis: 800, text: "La sorella minore raffredda soltanto e non riscalda. Secondo il produttore ha 2,35 invece di 3,5 kilowatt ed è più adatta a stanze piccole. Test indipendenti non ne ho ancora trovati.", link: amazon("midea portasplit cool", "midea portasplit cool") }
@@ -665,7 +665,7 @@ const PRODUKTE = [
     ],
     quellen: [
       { name: "Stiftung Warentest: test dei climatizzatori (numero 6/2026)", text: "15 split: a 2,5 kW vincitore Mitsubishi Electric MSZ-RZ25VU e consiglio qualità-prezzo Samsung AR70F09CAAWN, a 3,5 kW in testa il Daikin Perfera FTXM35A (testato nel 2025), 2,5 kW per circa 25 e 3,5 kW per circa 35 metri quadrati" },
-      { name: "Stiftung Warentest: split mobile Midea PortaSplit (numero 6/2025)", text: "sufficiente (voto 3,3), il primo split mobile nel test, riscaldamento provato solo da più 2 gradi all’esterno" },
+      { name: "Stiftung Warentest: split mobile Midea PortaSplit (numero 6/2025)", text: "discreto (voto 3,3), il primo split mobile nel test, riscaldamento provato solo da più 2 gradi all’esterno" },
       { name: "Stiftung Warentest: test dei climatizzatori portatili (maggio 2026)", text: "valutazione del test di Que Choisir: Black+Decker BXAC9000E, Bosch Cool 4000 e Ariston Mobis Plus 10 con il voto migliore nel raffreddamento, ma piuttosto rumorosi, i monoblocchi in generale poco efficienti" },
       { name: "Stiftung Warentest: pianificare e far installare un climatizzatore (maggio 2026), climatizzatore per i proprietari di appartamenti (luglio 2026)", text: "può installarlo solo una ditta specializzata, chiedere i preventivi presto, chi è in affitto ha bisogno del permesso del locatore, i proprietari di una delibera, e l’apparecchio non deve essere brutto da vedere" },
       { name: "Test del PortaSplit", text: "di home&smart, smarthomeassistent.de, mobiFlip, GIGA ed ETM Testmagazin: montaggio senza fori, rumore misurato e consumo di corrente" },
@@ -1048,7 +1048,7 @@ const PRODUKTE = [
         stufe: "Fascia alta", spanne: "da 900 €",
         name: "Anker SOLIX Solarbank 3 Pro", preis: 899, preisText: "ca. 900 bis 1.000 €",
         punkte: [
-          "La migliore di cinque batterie per Stiftung Warentest, l’unica sufficiente (numero 4/2026)",
+          "La migliore di cinque batterie per Stiftung Warentest, l’unica con “discreto” (numero 4/2026)",
           "Anche ComputerBase e Notebookcheck ne lodano la tecnica",
           "Grande batteria da 2,69 kWh e quattro ingressi per pannelli fino a 3.600 watt",
           "Presa di emergenza sull’apparecchio per i blackout, fino a 1.200 watt"
@@ -1070,7 +1070,7 @@ const PRODUKTE = [
       { f: "Posso farlo se sono in affitto?", a: "Sì, devi chiedere prima. In Germania però, da ottobre 2024, proprietari e condomini possono dire di no solo se per loro sarebbe irragionevole. Che non gli piaccia l’aspetto non basta come motivo." },
       { f: "Che supporto mi serve?", a: "Nei kit qui non è incluso. Comprane uno che si adatti esattamente al tuo posto: ringhiera, parete, tetto piano o giardino. Purtroppo non esistono test indipendenti dei soli supporti. Stiftung Warentest nel 2025 ha testato kit con supporto per tetto piano, e in cinque casi su otto i supporti si sono piegati o rotti nella tempesta simulata. Sulla ringhiera è più delicato, perché sotto possono esserci persone o auto. Se non sei sicuro, fallo montare da una ditta specializzata." },
       { f: "Conviene una batteria?", a: "Con due pannelli si ripaga più lentamente del kit da solo, perché costa più del kit. Secondo la Verbraucherzentrale e l’associazione TÜV conviene di più con impianti più grandi, per esempio con quattro pannelli. Rende di più se di giorno usate poca corrente e la sera di più. Fai il calcolo nel calcolatore: scegli lì “Con batteria”. Così vedi anche dopo quanti anni la batteria da sola si è ripagata." },
-      { f: "Cosa dice Stiftung Warentest delle batterie?", a: "A marzo 2026 ha testato cinque batterie. La migliore era l’Anker, l’unica sufficiente. Tre erano insufficienti perché emettevano troppe interferenze, che possono disturbare per esempio il Wi-Fi. In quattro su cinque con la pioggia battente è entrata acqua nella presa dell’apparecchio. Altri siti di test hanno provato più batterie e molte le hanno giudicate bene. Nei test che ho letto, però, le interferenze non sono state misurate." },
+      { f: "Cosa dice Stiftung Warentest delle batterie?", a: "A marzo 2026 ha testato cinque batterie. La migliore era l’Anker, l’unica con “discreto”. Tre erano insufficienti perché emettevano troppe interferenze, che possono disturbare per esempio il Wi-Fi. In quattro su cinque con la pioggia battente è entrata acqua nella presa dell’apparecchio. Altri siti di test hanno provato più batterie e molte le hanno giudicate bene. Nei test che ho letto, però, le interferenze non sono state misurate." },
       { f: "E in Svizzera?", a: "Lì le regole sono più severe: al massimo 600 watt per contatore, una spina svizzera e una protezione differenziale. Prima di accenderlo comunichi l’impianto per iscritto al tuo gestore di rete, e se sei in affitto ti serve il consenso del proprietario. In cambio il gestore di rete deve ritirare e pagare la corrente che immetti in rete. Una batteria lì è ammessa se tutto insieme immette al massimo 600 watt e c’è una dichiarazione di conformità per l’intero kit. Indicala allora nella comunicazione. I kit e le batterie qui danno fino a 800 watt e hanno una spina tedesca, in Svizzera così non sono ammessi. Un kit fatto per la Svizzera al momento su Amazon non c’è. Sto cercando un buon kit che tu possa comprare anche in Svizzera." },
       { f: "E in Austria?", a: "In Austria sono ammessi 800 watt. Non serve un permesso, ma devi comunicare l’impianto al tuo gestore di rete due settimane prima di accenderlo. Se basti una normale spina Schuko (tipo F), i gestori di rete la vedono in modo diverso. Chiedi quindi prima al tuo. In un condominio il consenso degli altri proprietari si considera dato se non si oppongono entro due mesi. Una batteria è consentita se tutto insieme può erogare al massimo 800 watt. Conta quello che l’inverter può fare secondo la scheda tecnica. Se è solo limitato a 800 watt tramite app, per alcuni gestori di rete non basta. Indica quindi la batteria quando fai la notifica e allega la scheda tecnica." },
       { f: "Quale batteria va bene in Austria?", a: "Il più adatto è lo Zendure. È nell’elenco austriaco degli inverter con 800 watt, e anche secondo il produttore 800 watt sono il suo massimo. Il tuo gestore di rete non deve controllare di nuovo uno per uno gli apparecchi di questo elenco. Anche l’Anker è nell’elenco, ma secondo la scheda tecnica arriva fino a 1.200 watt. A limitarlo a 800 watt è solo un’impostazione nell’app, quindi chiedi prima al tuo gestore di rete. Il Solakon ONE nell’elenco non l’ho trovato." },
@@ -1078,7 +1078,7 @@ const PRODUKTE = [
     ],
     quellen: [
       { name: "Stiftung Warentest: test dei kit fotovoltaici da balcone (numero 6/2025)", text: "otto kit con supporto per tetto piano, solo due buoni (GreenSolar e Heckert), in cinque i supporti si sono piegati o rotti in una tempesta simulata, da 600 a 720 kWh all’anno sulla ringhiera del balcone, per il calcolatore" },
-      { name: "Stiftung Warentest: test delle batterie per kit da balcone (numero 4/2026)", text: "cinque batterie, solo l’Anker SOLIX Solarbank 3 Pro sufficiente, tre insufficienti per interferenze troppo forti, tra cui lo Zendure SolarFlow 800 Pro, in quattro con la pioggia forte è entrata acqua nella presa dell’apparecchio" },
+      { name: "Stiftung Warentest: test delle batterie per kit da balcone (numero 4/2026)", text: "cinque batterie, solo l’Anker SOLIX Solarbank 3 Pro “discreto”, tre insufficienti per interferenze troppo forti, tra cui lo Zendure SolarFlow 800 Pro, in quattro con la pioggia forte è entrata acqua nella presa dell’apparecchio" },
       { name: "home&smart: test sul campo dei kit da balcone (2026)", text: "Solakon onBasic 1000 W buono, il più piccolo onLite non è stato testato" },
       { name: "smartzone.de: test dello Zendure SolarFlow 800 Plus (gennaio 2026) e di un inverter EcoFlow (maggio 2025)", text: "consiglio qualità-prezzo con circa il 16 % di perdite in carica e scarica, la batteria stessa consuma circa 4 watt, l’inverter è ben fatto, parsimonioso in stand-by e non troppo caldo a pieno carico" },
       { name: "TechStage (heise): test delle batterie (luglio 2026) e top 10 (ottobre 2026)", text: "Zendure SolarFlow 800 Plus migliore rapporto qualità-prezzo per due pannelli, Solakon ONE consigliato" },
@@ -1403,7 +1403,7 @@ const PRODUKTE = [
         stufe: "Economico", spanne: "fino a 450 €",
         name: "Moulinex ClickChef (HF4568)", preis: 420,
         punkte: [
-          "Consiglio qualità-prezzo di Stiftung Warentest (sufficiente, voto 2,9, numero 1/2024)",
+          "Consiglio qualità-prezzo di Stiftung Warentest (discreto, voto 2,9, numero 1/2024)",
           "Con bilancia integrata e cestello per la cottura a vapore",
           "5 programmi automatici, e in più imposti tu tempo, velocità e calore"
         ],
@@ -1428,14 +1428,14 @@ const PRODUKTE = [
     fragen: [
       { f: "Perché il Bimby non c’è?", a: "Vorwerk vende il Bimby (in Germania si chiama Thermomix) solo direttamente, tramite i suoi incaricati e nel proprio negozio online. Per questo su Amazon non c’è. È comunque buono: per Stiftung Warentest il Bimby TM7 è stato “buono” (numero 2/2026). Il Moulinex Companion XL per Test-Achats ha ottenuto un risultato complessivo simile." },
       { f: "E il Bosch Cookit?", a: "Nel 2023 il Bosch Cookit è stato il vincitore del test di Stiftung Warentest (buono, voto 2,0, numero 1/2024). Ma su Amazon non c’è, per questo qui manca." },
-      { f: "E il Monsieur Cuisine della Lidl?", a: "Il Monsieur Cuisine Smart lo vende la Lidl stessa. Per Stiftung Warentest è stato sufficiente (voto 2,8, numero 1/2024), e per Test-Achats è un consiglio qualità-prezzo. Se lo trovi alla Lidl, è un’alternativa economica con bilancia integrata." },
+      { f: "E il Monsieur Cuisine della Lidl?", a: "Il Monsieur Cuisine Smart lo vende la Lidl stessa. Per Stiftung Warentest ha avuto “discreto” (voto 2,8, numero 1/2024), e per Test-Achats è un consiglio qualità-prezzo. Se lo trovi alla Lidl, è un’alternativa economica con bilancia integrata." },
       { f: "Posso rosolare dentro?", a: "Solo in parte. Secondo Stiftung Warentest gli aromi di tostatura nascono solo da 140 gradi. Il ClickChef arriva solo a 120 gradi, e niente diventa davvero dorato. Per bistecca, cotoletta o cipolle croccanti è meglio continuare a usare la padella." },
       { f: "Le cipolle diventano una poltiglia?", a: "Facilmente, sì. Nel test di Stiftung Warentest quasi tutti gli apparecchi hanno sbagliato a tritare le cipolle (numero 1/2024). Il modo migliore è tritarle con pochi brevi colpi del tasto impulso o turbo e controllare ogni tanto." },
       { f: "Mi serve un abbonamento per le ricette?", a: "Per il Companion XL no: le ricette sono nell’app Moulinex gratuita. Per il ClickChef sono nel ricettario. Con il Bimby per la maggior parte delle ricette ti serve l’abbonamento Cookidoo, senza abbonamento secondo Vorwerk hai circa 200 ricette sull’apparecchio." },
       { f: "Quanto tempo fa risparmiare davvero?", a: "Onestamente, nessun test l’ha misurato. Il robot non cucina per forza più in fretta. Però ti risparmia di stare accanto a mescolare, e cipolle e verdure non le devi tagliare a mano. In quel tempo apparecchi la tavola, metti in ordine o semplicemente ti siedi. Quanto conta per te lo mostra il calcolatore." }
     ],
     quellen: [
-      { name: "Stiftung Warentest: test dei robot da cucina con cottura (numero 1/2024)", text: "Bosch Cookit vincitore (voto 2,0), Monsieur Cuisine Smart sufficiente (voto 2,8), Moulinex ClickChef consiglio qualità-prezzo (sufficiente, voto 2,9), quasi tutti hanno sbagliato a tritare le cipolle, aromi di tostatura solo da 140 gradi" },
+      { name: "Stiftung Warentest: test dei robot da cucina con cottura (numero 1/2024)", text: "Bosch Cookit vincitore (voto 2,0), Monsieur Cuisine Smart discreto (voto 2,8), Moulinex ClickChef consiglio qualità-prezzo (discreto, voto 2,9), quasi tutti hanno sbagliato a tritare le cipolle, aromi di tostatura solo da 140 gradi" },
       { name: "Stiftung Warentest: test dei robot da cucina con cottura, integrato nel numero 2/2026", text: "Bimby TM7 buono" },
       { name: "Test-Achats (Belgio): Moulinex Companion XL contro Bimby TM7 (luglio 2026)", text: "nel complesso più o meno ugualmente buoni, il Companion XL solo mediamente facile da pulire, ricette senza abbonamento, in più il Monsieur Cuisine Smart come consiglio qualità-prezzo" },
       { name: "Dati dei produttori", text: "programmi, bilancia, temperatura, capacità del boccale e ricette degli apparecchi, vendita e abbonamento Cookidoo secondo Vorwerk" }
@@ -1499,14 +1499,14 @@ const PRODUKTE = [
     ohneTeuer: { stufe: "Fascia alta", titel: "Al momento non disponibile", text: "La vincitrice del test di Stiftung Warentest, la Bosch Serie 6 (MUMS6ZS13D, voto 2,4, numero 12/2025), al momento su amazon.it non è disponibile. Appena ci sarà, la trovi qui." },
     fragen: [
       { f: "Non basta uno sbattitore elettrico?", a: "Per impasti per torte e panna ogni tanto sì. Ma l’impasto lievitato a mano lo lavori almeno 8 minuti, come consigliano la catena di supermercati tedesca REWE e l’ufficio distrettuale di Göppingen. La macchina lo impasta da sola e tu hai le mani libere. Ma se fai dolci solo poche volte all’anno, onestamente, risparmia i soldi e tieni lo sbattitore." },
-      { f: "Perché la KitchenAid non è il mio consiglio?", a: "La KitchenAid Artisan per Stiftung Warentest è stata solo sufficiente (voto 2,7, numero 12/2025). Panna e impasto per torte li ha fatti bene, e nel test di durata ha resistito molto bene. Ma frulla o trita solo con accessori, e pesa poco più di 10 chili. Inoltre puoi schiacciarti le dita nella cerniera della testa. Se ti piace e prepari soprattutto torte, puoi comunque sceglierla." },
+      { f: "Perché la KitchenAid non è il mio consiglio?", a: "La KitchenAid Artisan per Stiftung Warentest ha avuto solo “discreto” (voto 2,7, numero 12/2025). Panna e impasto per torte li ha fatti bene, e nel test di durata ha resistito molto bene. Ma frulla o trita solo con accessori, e pesa poco più di 10 chili. Inoltre puoi schiacciarti le dita nella cerniera della testa. Se ti piace e prepari soprattutto torte, puoi comunque sceglierla." },
       { f: "Quanto impasto riesce a lavorare?", a: "Secondo Bosch la Serie 2 impasta fino a 1,7 chili di impasto lievitato, la Serie 4 fino a 1,9 e la Serie 6 fino a 2,5 chili. Di impasto per torte ne lavorano di più: 2,4, 2,7 e 3,5 chili. Per una torta o un pane basta quindi già la più piccola." },
       { f: "Può anche tagliare le verdure?", a: "Sì, con un affettaverdure. Grattugia le verdure o le taglia a fette, per esempio carote, cetrioli o patate. È incluso con la Serie 4 di questa pagina, non con la Serie 2. Per noci o erbe ti serve per entrambe un accessorio tritatutto a parte." },
       { f: "Cosa fa in più un robot da cucina con cottura?", a: "Scalda mentre mescola, così ci cucini zuppe, sughi o risotti. Per i dolci basta la macchina di questa pagina, e la sua ciotola è più grande: 3,8 o 3,9 litri invece di circa 2 o 3 litri utili. Se vuoi anche cucinare, guarda la pagina “Robot da cucina con cottura”." },
       { f: "Quanto tempo fa risparmiare davvero?", a: "Onestamente, nessun test l’ha misurato. Con la macchina l’impasto è pronto solo un po’ prima: a mano lo lavori almeno 8 minuti, con la macchina almeno 5. La grande differenza è che non devi starci tu. Quanto conta per te lo mostra il calcolatore." }
     ],
     quellen: [
-      { name: "Stiftung Warentest: test delle impastatrici planetarie (numero 12/2025)", text: "Bosch Serie 6 MUMS6ZS13D vincitrice (voto 2,4), Serie 4 MUM58W20 buona e miglior rapporto qualità-prezzo (voto 2,5), KitchenAid Artisan sufficiente (voto 2,7) ma molto resistente, accessori comprati in più per frullare e tritare per quasi tutte le macchine a braccio ribaltabile, alcune faticose da pulire, rischio di schiacciarsi le dita nella cerniera" },
+      { name: "Stiftung Warentest: test delle impastatrici planetarie (numero 12/2025)", text: "Bosch Serie 6 MUMS6ZS13D vincitrice (voto 2,4), Serie 4 MUM58W20 buona e miglior rapporto qualità-prezzo (voto 2,5), KitchenAid Artisan discreto (voto 2,7) ma molto resistente, accessori comprati in più per frullare e tritare per quasi tutte le macchine a braccio ribaltabile, alcune faticose da pulire, rischio di schiacciarsi le dita nella cerniera" },
       { name: "REWE, catena di supermercati tedesca: 7 errori con l’impasto lievitato", text: "impastare a mano almeno 8 minuti, con l’impastatrice almeno 5, per la domanda sullo sbattitore e per il calcolatore" },
       { name: "Ufficio distrettuale di Göppingen, ufficio agricoltura: scheda sull’impasto lievitato salato", url: "https://www.landkreis-goeppingen.de/site/LRA-GP-Internet-2024/get/params_E602328038/22300062/Sa_Merkblatt%20salziger%20Hefeteig.pdf", text: "gli stessi tempi di impasto, almeno 8 minuti a mano, almeno 5 con l’impastatrice (in tedesco)" },
       { name: "Dati dei produttori", text: "capacità della ciotola, quantità di impasto, peso, accessori e parti lavabili in lavastoviglie dei modelli Bosch" }
@@ -1562,7 +1562,7 @@ const PRODUKTE = [
           "Accetta i cilindri a vite di molte marche, non solo quelli di Grohe"
         ],
         fuer: "Se la ami davvero frizzante.",
-        hinweis: "Un frizzante forte richiede più gas, quindi il cilindro finisce prima. La bottiglia di plastica la lavi a mano. Stiftung Warentest ha giudicato l’uso solo sufficiente. La versione più cara “Advanced” mostra anche quanto è ancora pieno il cilindro.",
+        hinweis: "Un frizzante forte richiede più gas, quindi il cilindro finisce prima. La bottiglia di plastica la lavi a mano. Stiftung Warentest ha giudicato l’uso solo “discreto”. La versione più cara “Advanced” mostra anche quanto è ancora pieno il cilindro.",
         link: amazon("grohe blue fizz starter set", "grohe blue fizz")
       }
     ],
@@ -2017,7 +2017,7 @@ const PRODUKTE = [
         fuer: "Per te se vuoi qualcosa in più: adatta l’intensità alla tua pressione e ha un’app.",
         hinweis: "Il test è già del 2021. Per la maggior parte delle persone la fascia media basta e avanza.",
         alternativen: [
-          { name: "Oral-B iO Series 9", preis: 215, text: "Attuale vincitore del test di Stiftung Warentest (novembre 2026, “buono”, voto 1,8). A differenza del Prestige ha una testina rotonda invece di una testina sonica.", link: amazon("oral-b io series 9") },
+          { name: "Oral-B iO Series 9", preis: 215, text: "Vincitore del test di Stiftung Warentest (“buono”, voto 1,8, novembre 2026). A differenza del Prestige ha una testina rotonda invece di una testina sonica.", link: amazon("oral-b io series 9") },
           { name: "Philips Sonicare 7100", preis: 140, text: "“Buono” per Stiftung Warentest (voto 1,8, numero 12/2025), secondo dietro il Sonicare 5500, e più economico del Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")
@@ -2025,7 +2025,7 @@ const PRODUKTE = [
     ],
     fragen: [
       { f: "Uno spazzolino elettrico pulisce davvero meglio?", a: "Sì. Una grande analisi di 51 studi (Cochrane, 2014) mostra che chi si lava i denti con lo spazzolino elettrico per più di tre mesi ha in media il 21 % di placca in meno e l’11 % di infiammazione gengivale in meno rispetto allo spazzolino manuale." },
-      { f: "Sonico o con testina rotante: quale è meglio?", a: "Puliscono bene entrambi. Secondo Stiftung Warentest, nessuno dei due sistemi ha vantaggi chiari nella pulizia. Nel test più recente (novembre 2026) è in testa un Oral-B con testina rotonda, l’iO Series 9. Nel test precedente aveva vinto uno spazzolino sonico, il Philips Sonicare 5500. Prendi quello che ti piace usare." },
+      { f: "Sonico o con testina rotante: quale è meglio?", a: "Puliscono bene entrambi. Secondo Stiftung Warentest, nessuno dei due sistemi ha vantaggi chiari nella pulizia. Nel test di novembre 2026 è in testa un Oral-B con testina rotonda, l’iO Series 9. Nel test precedente aveva vinto uno spazzolino sonico, il Philips Sonicare 5500. Prendi quello che ti piace usare." },
       { f: "Ogni quanto cambio la testina?", a: "Circa ogni tre mesi, o prima se le setole si aprono. Alcuni modelli te lo ricordano." },
       { f: "Come mi lavo i denti nel modo giusto?", a: "Due volte al giorno per due minuti. Tieni la testina leggermente contro i denti e la guidi piano da un dente all’altro. Non devi strofinare, lo fa lo spazzolino." },
       { f: "Mi serve l’app?", a: "No. Sul Laifen Wave Pro con l’app regoli come pulisce e vedi un resoconto dei tuoi tempi di pulizia. Puoi lavarti i denti anche senza telefono." }

@@ -1995,7 +1995,7 @@ const PRODUKTE = [
         fuer: "Pour vous si vous voulez des extras : elle adapte son intensité à votre pression et a une appli.",
         hinweis: "Le test date déjà de 2021. Pour la plupart, le milieu de gamme suffit largement.",
         alternativen: [
-          { name: "Oral-B iO Series 9", preis: 215, text: "Vainqueur actuel du test de Stiftung Warentest (novembre 2026, « bien », note 1,8). Contrairement à la Prestige, elle a une tête ronde au lieu d’une tête sonique.", link: amazon("oral-b io series 9") },
+          { name: "Oral-B iO Series 9", preis: 215, text: "Vainqueur du test de Stiftung Warentest (« bien », note 1,8, novembre 2026). Contrairement à la Prestige, elle a une tête ronde au lieu d’une tête sonique.", link: amazon("oral-b io series 9") },
           { name: "Philips Sonicare 7100", preis: 140, text: "« Bien » chez Stiftung Warentest (note 1,8, numéro 12/2025), deuxième derrière la Sonicare 5500, et moins chère que la Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")
@@ -2003,7 +2003,7 @@ const PRODUKTE = [
     ],
     fragen: [
       { f: "Une brosse électrique nettoie-t-elle vraiment mieux ?", a: "Oui. Une grande synthèse de 51 études (Cochrane, 2014) montre que les personnes qui se brossent les dents à l’électrique pendant plus de trois mois ont en moyenne 21 % de plaque en moins et 11 % d’inflammation des gencives en moins qu’avec une brosse manuelle." },
-      { f: "Brosse sonique ou tête rotative : laquelle est la meilleure ?", a: "Les deux nettoient bien. Selon Stiftung Warentest, aucun des deux systèmes n’a d’avantage net pour le brossage. Dans le test le plus récent (novembre 2026), c’est une Oral-B à tête ronde qui est en tête, l’iO Series 9. Dans le test précédent, une brosse sonique avait gagné, la Philips Sonicare 5500. Prenez celle que vous aimez utiliser." },
+      { f: "Brosse sonique ou tête rotative : laquelle est la meilleure ?", a: "Les deux nettoient bien. Selon Stiftung Warentest, aucun des deux systèmes n’a d’avantage net pour le brossage. Dans le test de novembre 2026, c’est une Oral-B à tête ronde qui est en tête, l’iO Series 9. Dans le test précédent, une brosse sonique avait gagné, la Philips Sonicare 5500. Prenez celle que vous aimez utiliser." },
       { f: "Tous les combien change-t-on la tête de brosse ?", a: "Environ tous les trois mois, ou plus tôt si les poils s’écartent. Certains modèles vous le rappellent." },
       { f: "Comment bien se brosser les dents ?", a: "Deux fois par jour pendant deux minutes. Vous tenez la tête légèrement contre les dents et la guidez lentement de dent en dent. Inutile de frotter, la brosse s’en charge." },
       { f: "Ai-je besoin de l’appli ?", a: "Non. Sur la Laifen Wave Pro, l’appli vous permet de régler le brossage et affiche un bilan de vos temps de brossage. Vous pouvez vous brosser les dents sans téléphone." }

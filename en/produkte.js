@@ -1940,7 +1940,7 @@ const PRODUKTE = [
         fuer: "For you if you want extras: it adapts its strength to your pressure and has an app.",
         hinweis: "The test dates from 2021. For most people the mid-range is more than enough.",
         alternativen: [
-          { name: "Oral-B iO Series 9", preis: 215, text: "Current test winner at Stiftung Warentest (November 2026, good, grade 1.8). Unlike the Prestige it has a round brush head instead of a sonic head.", link: amazon("oral-b io series 9") },
+          { name: "Oral-B iO Series 9", preis: 215, text: "Test winner at Stiftung Warentest (good, grade 1.8, November 2026). Unlike the Prestige it has a round brush head instead of a sonic head.", link: amazon("oral-b io series 9") },
           { name: "Philips Sonicare 7100", preis: 140, text: "Rated good by Stiftung Warentest (grade 1.8, issue 12/2025), second behind the Sonicare 5500, and cheaper than the Prestige.", link: amazon("philips sonicare 7100") }
         ],
         link: amazon("philips sonicare prestige 9900")
@@ -1948,7 +1948,7 @@ const PRODUKTE = [
     ],
     fragen: [
       { f: "Does an electric toothbrush really clean better?", a: "Yes. A large review of 51 studies (Cochrane, 2014) shows: people who brush electrically for more than three months have on average 21% less plaque and 11% less gum inflammation than with a manual toothbrush." },
-      { f: "Sonic toothbrush or rotating head: which is better?", a: "Both clean well. According to Stiftung Warentest, neither system has a clear advantage when brushing. In the latest test (November 2026) an Oral-B with a round head is ahead, the iO Series 9. In the test before, a sonic toothbrush won, the Philips Sonicare 5500. Take the one you like using." },
+      { f: "Sonic toothbrush or rotating head: which is better?", a: "Both clean well. According to Stiftung Warentest, neither system has a clear advantage when brushing. In the November 2026 test an Oral-B with a round head is ahead, the iO Series 9. In the test before, a sonic toothbrush won, the Philips Sonicare 5500. Take the one you like using." },
       { f: "How often do I change the brush head?", a: "About every three months, or sooner if the bristles splay. Some models remind you." },
       { f: "How do I brush properly?", a: "Twice a day for two minutes. You hold the head lightly against your teeth and move it slowly from tooth to tooth. You don't need to scrub, the brush does that." },
       { f: "Do I need the app?", a: "No. On the Laifen Wave Pro the app lets you set how it brushes and shows you a report of your brushing times. You can brush without a phone at all." }

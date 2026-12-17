@@ -1370,13 +1370,13 @@ const RATGEBER = [
     "frage": "Une centrale de balcon avec batterie vaut-elle le coup ?",
     "seitenTitel": "Centrale de balcon avec batterie ?",
     "beschreibung": "Combien de courant solaire vous consommez en plus avec une batterie, en combien d’années elle est amortie et quand vous êtes mieux sans batterie.",
-    "kurzantwort": "Avec deux modules, une batterie est amortie bien plus lentement que la centrale de balcon elle-même, mais elle peut valoir le coup si elle coûte peu et qu’il reste beaucoup de courant à midi. Selon mon calculateur, deux personnes consomment alors bien les trois quarts de leur courant solaire eux-mêmes au lieu d’environ la moitié. Une batterie bon marché est alors amortie après environ sept ans. Si vous consommez de toute façon beaucoup de courant en journée ou si la batterie est chère, vous êtes en général mieux sans elle.",
+    "kurzantwort": "Avec deux modules, une batterie est amortie bien plus lentement que la centrale de balcon elle-même, mais elle peut valoir le coup si elle coûte peu et qu’il reste beaucoup de courant à midi. Selon mon calculateur, deux personnes consomment alors bien les trois quarts de leur courant solaire elles-mêmes au lieu d’environ la moitié. Une batterie bon marché est alors amortie après environ sept ans. Si vous consommez de toute façon beaucoup de courant en journée ou si la batterie est chère, vous êtes en général mieux sans elle.",
     "abschnitte": [
       {
         "titel": "Ce que change une batterie",
         "absaetze": [
           "Sans batterie, vous n’utilisez le courant solaire qu’au moment où il est produit. Ce que le réfrigérateur, la box et les autres appareils ne consomment pas à cet instant part sur le réseau, et en Allemagne vous n’obtenez en général pas d’argent pour cela.",
-          "Une batterie absorbe ce surplus à midi et le restitue le soir et la nuit. Les batteries de ma page ont l’onduleur intégré : les modules se branchent sur la batterie, et seule elle se branche sur la prise. Pour qu’elle sache combien de courant vous utilisez en ce moment, un petit appareil mesure au compteur électrique, le plus simple étant une tête de lecture (elle lit la consommation sur le compteur numérique et se fixe avec un aimant)."
+          "Une batterie absorbe ce surplus à midi et le restitue le soir et la nuit. Les batteries de ma page ont l’onduleur intégré : les modules se branchent sur la batterie, et seule elle se branche sur la prise. Pour qu’elle sache combien de courant vous utilisez en ce moment, un petit appareil mesure au compteur électrique. Le plus simple est une tête de lecture : elle lit la consommation sur le compteur numérique et se fixe avec un aimant."
         ]
       },
       {
