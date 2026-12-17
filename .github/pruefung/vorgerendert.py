@@ -4,7 +4,7 @@
 # jeweils eingerahmt von <!--vr--> (im <head>: <!--vr:Prüfsumme-->) und <!--/vr-->. app.js ersetzt das beim Laden.
 # Hier steht der Teil ohne Browser: Blöcke entfernen, Prüfsumme der Eingaben und die Prüfung für pruefe.py.
 # Ohne Argument: gibt die Seiten mit Adresse und Prüfsumme als JSON aus (für vorrendern.js).
-import hashlib, json, os, re, sys
+import hashlib, json, os, posixpath, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WURZEL = os.path.dirname(os.path.dirname(HIER))
@@ -31,7 +31,8 @@ def pruefsumme(datei):
     seite = re.sub(r"\?v=\w+", "", ohne_vr(lies(datei)))
     teile = [seite]
     for src in re.findall(r'<script src="([^"?]+)', seite):
-        p = os.path.normpath(os.path.join(os.path.dirname(datei), src))
+        # posixpath: gleiche Prüfsumme unter Windows und Linux (CI)
+        p = posixpath.normpath(posixpath.join(posixpath.dirname(datei.replace(os.sep, "/")), src))
         teile.append(p + "\n" + lies(p))
     teile.append(lies(".github/pruefung/vorrendern.js"))
     return hashlib.sha256("\n".join(teile).encode("utf-8")).hexdigest()[:16]
