@@ -36,6 +36,6 @@ def sitemap():
 
 
 if __name__ == "__main__":
-    with open(os.path.join(WURZEL, "sitemap.xml"), "w", encoding="utf-8") as f:
+    with open(os.path.join(WURZEL, "sitemap.xml"), "w", encoding="utf-8", newline="\n") as f:
         f.write(sitemap())
     print("sitemap.xml gebaut:", sum(1 for _ in seiten()), "Seiten")

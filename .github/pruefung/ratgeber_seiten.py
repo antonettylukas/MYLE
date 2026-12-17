@@ -89,7 +89,7 @@ def main():
             p = os.path.join(WURZEL, pre, datei)
             alt = BLOCK.sub("", open(p, encoding="utf-8").read()) if os.path.exists(p) else None
             if alt != text:
-                with open(p, "w", encoding="utf-8") as f:
+                with open(p, "w", encoding="utf-8", newline="\n") as f:
                     f.write(text)
                 print("geschrieben:", pre + datei)
 
