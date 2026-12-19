@@ -1538,5 +1538,186 @@ const RATGEBER = [
       }
     ],
     "geprueft": "2026-12-12"
+  },
+  {
+    "id": "wassersprudler-ab-wann",
+    "produkt": "wassersprudler",
+    "titel": "À partir de quand une machine à eau pétillante est-elle rentable ?",
+    "frage": "À partir de quand une machine à eau pétillante est-elle rentable ?",
+    "seitenTitel": "Machine à eau pétillante : rentable dès quand ?",
+    "beschreibung": "Dès combien de litres par semaine une machine à eau pétillante est rentable, ce que coûte un litre d’eau gazeuse et quand son prix est amorti.",
+    "kurzantwort": "Si vous achetez aujourd’hui de l’eau de marque, une machine à eau pétillante est rentable dès environ deux litres d’eau gazeuse par semaine. Selon mon calculateur, deux personnes qui boivent autant d’eau gazeuse que la moyenne l’ont amortie après environ dix mois à un an et demi. Par rapport à l’eau bon marché d’un discounter comme Aldi ou Lidl, vous n’économisez en revanche presque rien. En échange, vous portez chaque année environ 180 kilos d’eau en moins jusque chez vous.",
+    "abschnitte": [
+      {
+        "titel": "Ce que coûte un litre d’eau gazeuse",
+        "absaetze": [
+          "Quand vous gazéifiez vous-même, vous payez surtout le gaz. Une bouteille de gaz d’échange pleine coûte environ 6 à 10 € selon le fournisseur et suffit pour environ 40 à 60 litres. Bouteille d’échange signifie : vous rendez la bouteille de CO₂ vide en magasin et ne payez que le nouveau remplissage. Un litre d’eau gazeuse coûte ainsi environ 10 à 20 centimes, mon calculateur compte 15 centimes. L’eau du robinet ne pèse presque rien : selon l’Agence fédérale allemande de l’environnement (Umweltbundesamt), un centime vous donne environ cinq litres.",
+          "L’eau gazeuse du discounter coûte environ 20 centimes le litre, par exemple la bouteille de 1,5 litre de Quellbrunn Classic chez Aldi Süd à 19 centimes le litre en décembre 2026. L’eau de marque, c’est l’eau minérale de marques connues, souvent en bouteilles de verre par caisse. Elle coûte souvent de 50 centimes à plus d’un euro le litre, mon calculateur compte 60 centimes.",
+          "Par rapport à l’eau de marque, vous économisez donc environ 45 centimes par litre, par rapport au discounter seulement environ 5 centimes."
+        ]
+      },
+      {
+        "titel": "À partir de combien de litres c’est rentable",
+        "absaetze": [
+          "En Allemagne, chaque personne boit en moyenne un peu moins de deux litres d’eau gazeuse par semaine. C’est ce qu’indiquent les chiffres du Verband Deutscher Mineralbrunnen, la fédération allemande des producteurs d’eau minérale. Le tableau montre combien vous économisez ainsi par mois selon mon calculateur, et combien de temps il faut pour que l’un des trois appareils de ma page soit amorti. Le moins cher est amorti le plus vite, le plus cher le plus lentement."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Ce que vous achetez aujourd’hui",
+            "Économie par mois selon mon calculateur",
+            "Appareil amorti après"
+          ],
+          "zeilen": [
+            [
+              "1 personne, eau de marque (2 litres par semaine)",
+              "environ 4 €",
+              "environ un an et demi à trois ans"
+            ],
+            [
+              "2 personnes, eau de marque (3,5 litres par semaine)",
+              "environ 7 €",
+              "environ 10 à 19 mois"
+            ],
+            [
+              "4 personnes, eau de marque (7 litres par semaine)",
+              "environ 14 €",
+              "environ 5 à 10 mois"
+            ],
+            [
+              "2 personnes, discounter (3,5 litres par semaine)",
+              "moins de 1 €",
+              "environ 7 à 14 ans"
+            ],
+            [
+              "4 personnes, discounter (7 litres par semaine)",
+              "environ 1,50 €",
+              "environ 3,5 à 7 ans"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Eau de marque ou discounter : c’est là que tout se joue",
+        "absaetze": [
+          "Par rapport à l’eau de marque, une machine à eau pétillante est donc vite rentable. ÖKO-TEST est arrivé en 2023 à un résultat semblable. Qui passe des caisses de bouteilles en verre à la machine économise au moins 90 € par an pour un peu plus de cinq litres par semaine. L’appareil y est déjà compris, réparti sur huit ans.",
+          "Si vous achetez aujourd’hui au discounter, il ne reste qu’environ 5 centimes par litre. Pour deux personnes, un appareil n’est alors amorti qu’après sept à 14 ans selon mon calculateur.",
+          "Il reste un peu plus avec des bouteilles de gaz d’échange bon marché. Les bouteilles des marques de droguerie et de distributeur coûtent souvent moins que celles de SodaStream. Vous arrivez ainsi à environ 10 centimes par litre et économisez deux fois plus par rapport au discounter, mais toujours peu. Veillez à ce que la bouteille de gaz convienne à votre appareil."
+        ]
+      },
+      {
+        "titel": "Le plus grand gain : ne plus rien porter",
+        "absaetze": [
+          "Pour deux personnes, vous portez selon mon calculateur environ 180 kilos d’eau en moins par an jusque chez vous, sans compter les bouteilles vides. Stiftung Warentest l’a formulé ainsi : une bouteille de gaz qui fait 48 litres vous épargne 32 bouteilles de 1,5 litre.",
+          "Au lieu de porter des caisses et de rapporter les bouteilles vides à l’automate, vous échangez une bouteille de gaz toutes les quelques semaines. En Allemagne, on rapporte les bouteilles vides à un automate pour récupérer la consigne. Le stock dans la cuisine ou la cave disparaît, une bouteille de gaz et quelques bouteilles suffisent. Cela change beaucoup, surtout dans un petit logement ou sans ascenseur.",
+          "Vous ne gagnez presque pas de temps, car vous gazéifiez chaque bouteille vous-même. C’est pourquoi mon calculateur ne compte que l’argent."
+        ]
+      },
+      {
+        "titel": "Ce que vous devez encore prendre en compte",
+        "absaetze": [
+          "Sur les bouteilles en plastique figure une date jusqu’à laquelle vous devez les remplacer, car le plastique vieillit. Chez SodaStream, c’est environ trois ans. Les bouteilles en verre s’utilisent tant qu’elles n’ont pas de fissures, et elles vont au lave-vaisselle. Mon calculateur ne compte pas de nouvelles bouteilles en plastique.",
+          "Gardez tout propre : pour boire, versez de préférence l’eau dans un verre ou une carafe plutôt que de boire à la bouteille de la machine, et nettoyez régulièrement la buse. Laissez sécher les bouteilles et l’appareil après le rinçage. Selon la Verbraucherzentrale NRW, mieux vaut ajouter le sirop seulement dans le verre.",
+          "Si vous l’aimez très pétillante, la bouteille de gaz se vide plus vite. Et avant l’achat, regardez où vous pouvez échanger des bouteilles de gaz près de chez vous, car certains magasins ne reprennent que leur propre marque."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Combien une machine à eau pétillante vous fait économiser pour votre consommation et quand son prix est amorti, vous le calculez sur ma page de la machine à eau pétillante. Vous y trouvez aussi ma recommandation pour un petit, un moyen et un grand budget.",
+      "knopf": "Vers la machine à eau pétillante avec calculateur"
+    },
+    "wannNichtTitel": "Quand vous êtes mieux sans machine à eau pétillante",
+    "wannNicht": [
+      "Vous achetez aujourd’hui de l’eau bon marché au discounter et buvez peu d’eau gazeuse : l’appareil n’est alors amorti qu’après de nombreuses années selon mon calculateur.",
+      "Vous préférez l’eau plate : l’eau du robinet nature est alors la moins chère, environ un euro par an selon ÖKO-TEST.",
+      "Vous emportez surtout votre eau avec vous : selon Stiftung Warentest, les bouteilles en verre sont plus de deux fois plus lourdes que celles en plastique et moins pratiques en déplacement."
+    ],
+    "fragen": [
+      {
+        "f": "Combien coûte un litre d’eau gazéifiée soi-même ?",
+        "a": "Surtout le gaz, environ 10 à 20 centimes par litre, selon la bouteille de gaz et l’intensité avec laquelle vous gazéifiez. L’eau du robinet coûte moins d’un demi-centime par litre. S’y ajoutent l’appareil et, avec le temps, de nouvelles bouteilles en plastique."
+      },
+      {
+        "f": "À quelle fréquence dois-je échanger la bouteille de gaz ?",
+        "a": "Cela dépend de votre consommation. Mon calculateur part de 45 litres par bouteille de gaz. Pour deux personnes avec environ 3,5 litres d’eau gazeuse par semaine, vous l’échangez alors environ tous les trois mois, pour quatre personnes environ toutes les six semaines. Si vous gazéifiez fort, cela va plus vite."
+      },
+      {
+        "f": "L’eau du robinet est-elle aussi bonne que l’eau minérale ?",
+        "a": "En Allemagne, oui. L’eau potable fait partie des aliments les plus strictement contrôlés. L’eau minérale peut contenir plus de minéraux, mais beaucoup n’en contiennent guère plus que l’eau du robinet, comme le montrent les tests de Stiftung Warentest. Si l’eau a stagné plus de quatre heures dans la conduite, laissez-la couler jusqu’à ce qu’elle sorte nettement plus fraîche du robinet. C’est ce que conseille l’Agence fédérale allemande de l’environnement."
+      },
+      {
+        "f": "Combien de bouteilles en plastique est-ce que j’économise ?",
+        "a": "Pour deux personnes avec environ 3,5 litres d’eau gazeuse par semaine, ce sont environ 120 bouteilles de 1,5 litre par an. Mais sans aucun plastique, cela ne marche pas : les bouteilles en plastique de la machine doivent elles aussi être remplacées après quelques années."
+      },
+      {
+        "f": "Est-ce aussi valable en Autriche et en Suisse ?",
+        "a": "Les prix indiqués ici valent pour l’Allemagne, en Autriche et en Suisse ils peuvent être différents. En Suisse, l’émission de consommateurs « A Bon Entendeur » de la RTS a testé les machines en 2024 avec le Kassensturz de la SRF. Le calcul partait d’un litre par jour, de 50 centimes par litre d’eau gazeuse achetée et de 12,50 francs par bouteille de gaz. Les appareils bon marché étaient ainsi amortis en sept à huit mois. En Suisse, Migros, Coop et Lidl échangent aussi les bouteilles de gaz, souvent moins cher que SodaStream."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Mon calculateur",
+        "text": "gaz 15 centimes par litre, eau gazeuse du discounter 20 centimes, eau de marque 60 centimes, 45 litres par bouteille de gaz, les appareils de ma page avec leur prix d’achat ; les hypothèses figurent sur la page de la machine à eau pétillante, sous le calculateur"
+      },
+      {
+        "name": "Stiftung Warentest : Wassersprudler im Test et « Fünf Tipps für Selbersprudler » (numéro 7/2025)",
+        "text": "37 à 61 litres par bouteille de gaz, une bouteille de gaz de 48 litres épargne 32 bouteilles de 1,5 litre, remplacer les bouteilles en plastique à la date imprimée, le verre plus de deux fois plus lourd, verser l’eau dans un verre et nettoyer la buse, bouteilles de gaz d’autres fournisseurs souvent moins chères, certains magasins n’échangent qu’une marque"
+      },
+      {
+        "name": "Stiftung Warentest : Leitungs- und Mineralwasser (numéro 8/2016) et « Leitungswasser oder Mineralwasser: Was ist besser? »",
+        "text": "l’eau du robinet est l’aliment le plus strictement contrôlé, seules 8 eaux minérales plates sur 30 contenaient plus de minéraux que l’eau du robinet la plus riche en minéraux du test"
+      },
+      {
+        "name": "Verbraucherzentrale NRW : « Wassersprudler – das sollten Sie darüber wissen » (juillet 2026)",
+        "url": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/wassersprudler-das-sollten-sie-darueber-wissen-13872",
+        "text": "eau du robinet environ 100 fois moins chère, minéraux de l’eau gazeuse en bouteille souvent à peine plus élevés, ranger les bouteilles au sec, sirop seulement dans le verre, bouteilles de gaz faciles à racheter"
+      },
+      {
+        "name": "Hessen VerbraucherFenster : « Trinkwassersprudler – Nachhaltige Alternative zu Wasserflaschen? » (mars 2026)",
+        "url": "https://verbraucherfenster.hessen.de/digitales-technik/sichere-produkte/trinkwassersprudler-nachhaltige-alternative-zu-wasserflaschen",
+        "text": "cartouche d’échange environ 5 à 8 euros, gazéifiée soi-même environ 10 à 18 centimes par litre, discounter 15 à 20 centimes, eau de marque 50 centimes à plus d’un euro, nettoyer la buse, bouteilles en plastique avec date de péremption, même une machine à eau pétillante ne se passe pas totalement de plastique"
+      },
+      {
+        "name": "Agence fédérale allemande de l’environnement (Umweltbundesamt) : « Trinkwasser aus der Leitung: nachhaltig, gesund, günstig » (avril 2026)",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/trinkwasser-aus-der-leitung-nachhaltig-gesund",
+        "text": "environ 5 litres pour un centime, laisser couler d’abord après plus de 4 heures dans la conduite"
+      },
+      {
+        "name": "ÖKO-TEST : « Was kostet 1 Jahr Wassertrinken? » (juin 2023)",
+        "text": "275 litres par an, eau du robinet environ 0,4 centime par litre et environ un euro par an, prix de l’appareil réparti sur huit ans, bouteille de gaz environ six euros, qui passe des caisses de bouteilles en verre économise au moins 90 euros par an, eau de marque 45 centimes à plus d’un euro"
+      },
+      {
+        "name": "Verband Deutscher Mineralbrunnen, fédération allemande des producteurs d’eau minérale (2025 et 2026)",
+        "text": "un peu moins de 130 litres d’eau minérale par personne et par an, dont un peu plus de 70 pour cent gazeuse"
+      },
+      {
+        "name": "Prix dans le commerce (décembre 2026)",
+        "text": "Aldi Süd Quellbrunn Classic 1,5 litre à 19 centimes le litre, Gerolsteiner 1,5 litre à 1,09 euro au prix normal dans le prospectus d’Aldi Nord, soit environ 73 centimes le litre"
+      },
+      {
+        "name": "ROSSMANN : « SodaStream-Zylinder tauschen »",
+        "text": "l’échange coûte entre sept et dix euros, chez Rossmann 6,99 euros, le remplissage suffit pour 60 à 130 litres selon l’intensité de gazéification"
+      },
+      {
+        "name": "IMTEST : « Lohnt sich ein Wassersprudler? » (août 2026)",
+        "text": "bouteilles de gaz d’échange d’une marque de droguerie à 5,55 et 5,75 euros, environ 9 à 10 centimes de gaz par litre, qui achète de l’eau minérale bon marché n’économise pas automatiquement"
+      },
+      {
+        "name": "F.A.Z. Kaufkompass : Wassersprudler im Test (décembre 2026)",
+        "text": "un remplissage coûte le plus souvent 7 à 9 euros, bouteille de gaz standard de 425 grammes de CO₂ pour environ 60 litres"
+      },
+      {
+        "name": "ETM Testmagazin : « Wann lohnt sich ein Wassersprudler? » (août 2026)",
+        "text": "qui ne boit de l’eau gazeuse qu’occasionnellement économise peu, au lieu de caisses de boissons il faut surtout une bouteille de gaz et quelques bouteilles, surtout dans les petits logements"
+      },
+      {
+        "name": "RTS « A Bon Entendeur » et SRF Kassensturz : test des machines à eau pétillante (février 2024)",
+        "text": "un litre par jour, 50 centimes par litre d’eau minérale, 12,50 francs par bouteille de gaz, appareils bon marché amortis après 7 à 8 mois, Migros, Coop et Lidl échangent aussi les bouteilles de gaz de la concurrence"
+      },
+      {
+        "name": "Indications du fabricant",
+        "text": "selon SodaStream, les bouteilles en plastique peuvent être utilisées jusqu’à trois ans pour l’eau gazeuse"
+      }
+    ],
+    "geprueft": "2026-12-19"
   }
 ];

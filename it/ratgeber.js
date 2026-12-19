@@ -1536,5 +1536,185 @@ const RATGEBER = [
       }
     ],
     "geprueft": "2026-12-12"
+  },
+  {
+    "id": "wassersprudler-ab-wann",
+    "produkt": "wassersprudler",
+    "titel": "A partire da quando conviene un gasatore d’acqua?",
+    "frage": "A partire da quando conviene un gasatore d’acqua?",
+    "beschreibung": "Da quanti litri a settimana conviene un gasatore d’acqua, quanto costa un litro di acqua frizzante e quando il prezzo d’acquisto è ripagato.",
+    "kurzantwort": "Se oggi compri acqua di marca, un gasatore d’acqua conviene già da circa due litri di acqua frizzante a settimana. Secondo il mio calcolatore, due persone che bevono tanta acqua frizzante quanto la media lo hanno ripagato dopo circa dieci mesi fino a un anno e mezzo. Rispetto all’acqua economica di un discount come Aldi o Lidl, invece, non risparmi quasi niente. In compenso portate a casa circa 180 chili d’acqua in meno all’anno.",
+    "abschnitte": [
+      {
+        "titel": "Quanto costa un litro di acqua frizzante",
+        "absaetze": [
+          "Se la gasi tu, paghi soprattutto il gas. Un cilindro di scambio pieno costa circa 6-10 € a seconda del fornitore e basta per circa 40-60 litri. Cilindro di scambio vuol dire: consegni in negozio il cilindro di CO₂ vuoto e paghi solo la nuova ricarica. Un litro di acqua frizzante costa così circa 10-20 centesimi, il mio calcolatore conta 15 centesimi. L’acqua del rubinetto pesa pochissimo: secondo l’Agenzia federale tedesca per l’ambiente (Umweltbundesamt), con un centesimo hai circa cinque litri.",
+          "L’acqua frizzante del discount costa circa 20 centesimi al litro, per esempio la bottiglia da 1,5 litri di Quellbrunn Classic da Aldi Süd a 19 centesimi al litro a dicembre 2026. L’acqua di marca è l’acqua minerale di marche note, spesso in bottiglie di vetro a casse. Costa spesso da 50 centesimi a più di un euro al litro, il mio calcolatore conta 60 centesimi.",
+          "Rispetto all’acqua di marca risparmi quindi circa 45 centesimi al litro, rispetto al discount solo circa 5 centesimi."
+        ]
+      },
+      {
+        "titel": "Da quanti litri conviene",
+        "absaetze": [
+          "In Germania ognuno beve in media poco meno di due litri di acqua frizzante a settimana. Lo dicono i dati del Verband Deutscher Mineralbrunnen, l’associazione tedesca dei produttori di acqua minerale. La tabella mostra quanto risparmiate così al mese secondo il mio calcolatore, e quanto ci vuole perché uno dei tre apparecchi sulla mia pagina sia ripagato. Il più economico si ripaga più in fretta, il più caro più lentamente."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Cosa comprate oggi",
+            "Risparmio al mese secondo il mio calcolatore",
+            "Apparecchio ripagato dopo"
+          ],
+          "zeilen": [
+            [
+              "1 persona, acqua di marca (2 litri a settimana)",
+              "circa 4 €",
+              "da circa un anno e mezzo a tre anni"
+            ],
+            [
+              "2 persone, acqua di marca (3,5 litri a settimana)",
+              "circa 7 €",
+              "circa 10-19 mesi"
+            ],
+            [
+              "4 persone, acqua di marca (7 litri a settimana)",
+              "circa 14 €",
+              "circa 5-10 mesi"
+            ],
+            [
+              "2 persone, discount (3,5 litri a settimana)",
+              "meno di 1 €",
+              "circa 7-14 anni"
+            ],
+            [
+              "4 persone, discount (7 litri a settimana)",
+              "circa 1,50 €",
+              "circa 3,5-7 anni"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Acqua di marca o discount: è qui che si decide",
+        "absaetze": [
+          "Rispetto all’acqua di marca, quindi, un gasatore si ripaga in fretta. ÖKO-TEST nel 2023 è arrivato a un risultato simile. Chi passa dalle casse di bottiglie di vetro al gasatore risparmia almeno 90 € all’anno con poco più di cinque litri a settimana. L’apparecchio è già compreso, distribuito su otto anni.",
+          "Se oggi compri al discount, restano solo circa 5 centesimi al litro. Per due persone, secondo il mio calcolatore un apparecchio si ripaga allora solo dopo 7-14 anni.",
+          "Resta un po’ di più con cilindri di scambio economici. I cilindri delle marche delle drogherie e dei supermercati costano spesso meno di quelli di SodaStream. Così arrivi a circa 10 centesimi al litro e rispetto al discount risparmi il doppio, ma sempre poco. Controlla che il cilindro sia adatto al tuo apparecchio."
+        ]
+      },
+      {
+        "titel": "Il guadagno più grande: niente più pesi da portare",
+        "absaetze": [
+          "Per due persone, secondo il mio calcolatore portate a casa circa 180 chili d’acqua in meno all’anno, senza contare i vuoti. Stiftung Warentest l’ha detto così: un cilindro che fa 48 litri ti risparmia 32 bottiglie da 1,5 litri.",
+          "Invece di portare casse e riportare i vuoti alla macchinetta, cambi un cilindro ogni poche settimane. In Germania le bottiglie vuote si riportano a una macchinetta che restituisce il deposito. Spariscono le scorte in cucina o in cantina, bastano un cilindro e qualche bottiglia. Soprattutto in un appartamento piccolo o senza ascensore fa una grande differenza.",
+          "Tempo invece ne risparmi poco, perché ogni bottiglia la gasi tu. Per questo il mio calcolatore conta solo i soldi."
+        ]
+      },
+      {
+        "titel": "Cos’altro tenere presente",
+        "absaetze": [
+          "Sulle bottiglie di plastica c’è una data entro cui devi sostituirle, perché la plastica invecchia. Per SodaStream sono circa tre anni. Le bottiglie di vetro le usi finché non hanno crepe, e vanno in lavastoviglie. Il mio calcolatore non conta nuove bottiglie di plastica.",
+          "Tieni tutto pulito: per bere, versa l’acqua preferibilmente in un bicchiere o in una caraffa invece di bere dalla bottiglia del gasatore, e pulisci regolarmente l’ugello. Dopo il lavaggio lascia asciugare bottiglie e apparecchio. Lo sciroppo, secondo la Verbraucherzentrale NRW, è meglio aggiungerlo solo nel bicchiere.",
+          "Se ti piace molto frizzante, il cilindro finisce prima. E prima dell’acquisto guarda dove puoi cambiare i cilindri vicino a te, perché alcuni negozi accettano solo la propria marca."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Quanto ti fa risparmiare un gasatore d’acqua con le vostre quantità e quando il prezzo d’acquisto è ripagato, lo calcoli sulla mia pagina del gasatore d’acqua. Lì trovi anche la mia raccomandazione per budget piccolo, medio e grande.",
+      "knopf": "Al gasatore d’acqua con calcolatore"
+    },
+    "wannNichtTitel": "Quando stai meglio senza gasatore",
+    "wannNicht": [
+      "Oggi compri acqua economica del discount e bevi poca acqua frizzante: allora, secondo il mio calcolatore, l’apparecchio si ripaga solo dopo molti anni.",
+      "Preferisci l’acqua naturale: allora l’acqua del rubinetto così com’è costa meno di tutto, circa un euro all’anno secondo ÖKO-TEST.",
+      "Porti l’acqua soprattutto con te: secondo Stiftung Warentest le bottiglie di vetro pesano più del doppio di quelle di plastica e sono meno adatte fuori casa."
+    ],
+    "fragen": [
+      {
+        "f": "Quanto costa un litro di acqua gasata in casa?",
+        "a": "Soprattutto il gas, circa 10-20 centesimi al litro, a seconda del cilindro e di quanto la gasi. L’acqua del rubinetto costa meno di mezzo centesimo al litro. Poi ci sono l’apparecchio e, col tempo, nuove bottiglie di plastica."
+      },
+      {
+        "f": "Ogni quanto devo cambiare il cilindro?",
+        "a": "Dipende dalle vostre quantità. Il mio calcolatore parte da 45 litri per cilindro. Per due persone con circa 3,5 litri di acqua frizzante a settimana lo cambi allora circa ogni tre mesi, per quattro persone circa ogni sei settimane. Se gasi forte, va più in fretta."
+      },
+      {
+        "f": "L’acqua del rubinetto è buona come l’acqua minerale?",
+        "a": "In Germania sì. L’acqua potabile è tra gli alimenti più controllati. L’acqua minerale può contenere più sali minerali, ma molte ne contengono poco più dell’acqua del rubinetto, come mostrano i test di Stiftung Warentest. Se l’acqua è rimasta ferma nel tubo per più di quattro ore, lasciala scorrere finché esce dal rubinetto sensibilmente più fresca. Lo consiglia l’Agenzia federale tedesca per l’ambiente."
+      },
+      {
+        "f": "Quante bottiglie di plastica risparmio?",
+        "a": "Per due persone con circa 3,5 litri di acqua frizzante a settimana sono circa 120 bottiglie da 1,5 litri all’anno. Del tutto senza plastica però non si può: anche le bottiglie di plastica del gasatore vanno sostituite dopo qualche anno."
+      },
+      {
+        "f": "Vale anche in Austria e in Svizzera?",
+        "a": "I prezzi qui valgono per la Germania, in Austria e in Svizzera possono essere diversi. In Svizzera nel 2024 ha fatto i conti il Kassensturz, la trasmissione per i consumatori della televisione SRF. Ha calcolato con un litro al giorno, 50 centesimi al litro di acqua frizzante comprata e 12,50 franchi per cilindro. Secondo questo calcolo, gli apparecchi economici erano ripagati in sette-otto mesi. In Svizzera i cilindri li cambiano anche Migros, Coop e Lidl, spesso a meno di SodaStream."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Il mio calcolatore",
+        "text": "gas 15 centesimi al litro, acqua frizzante del discount 20 centesimi, acqua di marca 60 centesimi, 45 litri per cilindro, gli apparecchi sulla mia pagina con il loro prezzo d’acquisto; le ipotesi sono sulla pagina del gasatore d’acqua sotto il calcolatore"
+      },
+      {
+        "name": "Stiftung Warentest: Wassersprudler im Test e “Fünf Tipps für Selbersprudler” (numero 7/2025)",
+        "text": "37-61 litri per cilindro, un cilindro da 48 litri risparmia 32 bottiglie da 1,5 litri, sostituire le bottiglie di plastica entro la data stampata, il vetro pesa più del doppio, versare l’acqua in un bicchiere e pulire l’ugello, cilindri di altri fornitori spesso più economici, alcuni negozi cambiano una sola marca"
+      },
+      {
+        "name": "Stiftung Warentest: Leitungs- und Mineralwasser (numero 8/2016) e “Leitungswasser oder Mineralwasser: Was ist besser?”",
+        "text": "l’acqua del rubinetto è l’alimento più controllato, solo 8 acque minerali naturali su 30 contenevano più sali minerali dell’acqua del rubinetto più ricca di minerali del test"
+      },
+      {
+        "name": "Verbraucherzentrale NRW: “Wassersprudler – das sollten Sie darüber wissen” (luglio 2026)",
+        "url": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/wassersprudler-das-sollten-sie-darueber-wissen-13872",
+        "text": "acqua del rubinetto circa 100 volte più economica, sali minerali dell’acqua frizzante in bottiglia spesso appena più alti, conservare le bottiglie asciutte, sciroppo solo nel bicchiere, cilindri facili da ricomprare"
+      },
+      {
+        "name": "Hessen VerbraucherFenster: “Trinkwassersprudler – Nachhaltige Alternative zu Wasserflaschen?” (marzo 2026)",
+        "url": "https://verbraucherfenster.hessen.de/digitales-technik/sichere-produkte/trinkwassersprudler-nachhaltige-alternative-zu-wasserflaschen",
+        "text": "cartuccia di scambio circa 5-8 euro, gasata in casa circa 10-18 centesimi al litro, discount 15-20 centesimi, acqua di marca da 50 centesimi a più di un euro, pulire l’ugello, bottiglie di plastica con data di scadenza, anche un gasatore non fa del tutto a meno della plastica"
+      },
+      {
+        "name": "Agenzia federale tedesca per l’ambiente (Umweltbundesamt): “Trinkwasser aus der Leitung: nachhaltig, gesund, günstig” (aprile 2026)",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/trinkwasser-aus-der-leitung-nachhaltig-gesund",
+        "text": "circa 5 litri per un centesimo, dopo più di 4 ore nel tubo prima lasciar scorrere"
+      },
+      {
+        "name": "ÖKO-TEST: “Was kostet 1 Jahr Wassertrinken?” (giugno 2023)",
+        "text": "275 litri all’anno, acqua del rubinetto circa 0,4 centesimi al litro e circa un euro all’anno, prezzo dell’apparecchio distribuito su otto anni, cilindro circa sei euro, chi passa dalle casse di bottiglie di vetro risparmia almeno 90 euro all’anno, acqua di marca da 45 centesimi a più di un euro"
+      },
+      {
+        "name": "Verband Deutscher Mineralbrunnen, associazione tedesca dei produttori di acqua minerale (2025 e 2026)",
+        "text": "poco meno di 130 litri di acqua minerale a persona all’anno, di cui poco più del 70 per cento frizzante"
+      },
+      {
+        "name": "Prezzi nei negozi (dicembre 2026)",
+        "text": "Aldi Süd Quellbrunn Classic 1,5 litri a 19 centesimi al litro, Gerolsteiner 1,5 litri a 1,09 euro a prezzo pieno nel volantino di Aldi Nord, cioè circa 73 centesimi al litro"
+      },
+      {
+        "name": "ROSSMANN: “SodaStream-Zylinder tauschen”",
+        "text": "lo scambio costa tra sette e dieci euro, da Rossmann 6,99 euro, la ricarica basta per 60-130 litri a seconda di quanto gasi"
+      },
+      {
+        "name": "IMTEST: “Lohnt sich ein Wassersprudler?” (agosto 2026)",
+        "text": "cilindri di scambio di una marca di drogheria a 5,55 e 5,75 euro, circa 9-10 centesimi di gas al litro, chi compra acqua minerale economica non risparmia automaticamente"
+      },
+      {
+        "name": "F.A.Z. Kaufkompass: Wassersprudler im Test (dicembre 2026)",
+        "text": "una ricarica costa di solito 7-9 euro, cilindro standard con 425 grammi di CO₂ per circa 60 litri"
+      },
+      {
+        "name": "ETM Testmagazin: “Wann lohnt sich ein Wassersprudler?” (agosto 2026)",
+        "text": "chi beve acqua frizzante solo ogni tanto risparmia poco, invece delle casse di bibite servono soprattutto un cilindro e qualche bottiglia, in particolare negli appartamenti piccoli"
+      },
+      {
+        "name": "SRF Kassensturz e RTS “A Bon Entendeur”: Wassersprudler im Test (febbraio 2024)",
+        "text": "un litro al giorno, 50 centesimi al litro di acqua minerale, 12,50 franchi per cilindro, apparecchi economici ripagati dopo 7-8 mesi, Migros, Coop e Lidl cambiano anche i cilindri della concorrenza"
+      },
+      {
+        "name": "Indicazioni del produttore",
+        "text": "secondo SodaStream le bottiglie di plastica si possono usare per l’acqua frizzante fino a tre anni"
+      }
+    ],
+    "geprueft": "2026-12-19"
   }
 ];

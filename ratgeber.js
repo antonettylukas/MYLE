@@ -1619,5 +1619,186 @@ const RATGEBER = [
       }
     ],
     "geprueft": "2026-12-12"
+  },
+  {
+    "id": "wassersprudler-ab-wann",
+    "produkt": "wassersprudler",
+    "titel": "Ab wann lohnt sich ein Wassersprudler?",
+    "frage": "Ab wann lohnt sich ein Wassersprudler?",
+    "beschreibung": "Ab wie vielen Litern pro Woche sich ein Wassersprudler rechnet, was ein Liter Sprudel kostet und wann der Kaufpreis wieder drin ist.",
+    "kurzantwort": "Kaufst du bisher Markenwasser, lohnt sich ein Wassersprudler schon ab etwa zwei Litern Sprudel pro Woche. Zwei Personen, die so viel Sprudel trinken wie der Durchschnitt, haben ihn laut meinem Rechner nach etwa zehn Monaten bis anderthalb Jahren bezahlt. Gegenüber günstigem Wasser vom Discounter sparst du dagegen kaum Geld. Dafür tragt ihr im Jahr rund 180 Kilo Wasser weniger nach Hause.",
+    "abschnitte": [
+      {
+        "titel": "Was ein Liter Sprudel kostet",
+        "absaetze": [
+          "Selbst gesprudelt zahlst du vor allem das Gas. Ein voller Tauschzylinder kostet je nach Anbieter etwa 6 bis 10 € und reicht für etwa 40 bis 60 Liter. Ein Liter Sprudel kostet so etwa 10 bis 20 Cent, mein Rechner nimmt 15 Cent. Das Leitungswasser fällt kaum ins Gewicht: Laut Umweltbundesamt bekommst du für einen Cent rund fünf Liter.",
+          "Sprudel vom Discounter kostet um 20 Cent pro Liter, die 1,5-Liter-Flasche Quellbrunn Classic bei Aldi Süd zum Beispiel 19 Cent pro Liter im Dezember 2026. Markenwasser kostet oft 50 Cent bis über einen Euro pro Liter, mein Rechner nimmt 60 Cent.",
+          "Gegenüber Markenwasser sparst du also rund 45 Cent pro Liter, gegenüber dem Discounter nur etwa 5 Cent."
+        ]
+      },
+      {
+        "titel": "Ab wie vielen Litern es sich rechnet",
+        "absaetze": [
+          "In Deutschland trinkt jeder im Schnitt knapp zwei Liter Sprudel pro Woche, so die Zahlen des Verbands Deutscher Mineralbrunnen. So viel spart ihr damit laut meinem Rechner im Monat, und so lange dauert es, bis eines der drei Geräte auf meiner Seite bezahlt ist. Das günstigste ist am schnellsten bezahlt, das teuerste am langsamsten."
+        ],
+        "tabelle": {
+          "kopf": [
+            "Was ihr bisher kauft",
+            "Ersparnis im Monat laut meinem Rechner",
+            "Gerät bezahlt nach"
+          ],
+          "zeilen": [
+            [
+              "1 Person, Markenwasser (2 Liter pro Woche)",
+              "rund 4 €",
+              "etwa anderthalb bis drei Jahren"
+            ],
+            [
+              "2 Personen, Markenwasser (3,5 Liter pro Woche)",
+              "rund 7 €",
+              "etwa 10 bis 19 Monaten"
+            ],
+            [
+              "4 Personen, Markenwasser (7 Liter pro Woche)",
+              "rund 14 €",
+              "etwa 5 bis 10 Monaten"
+            ],
+            [
+              "2 Personen, Discounter (3,5 Liter pro Woche)",
+              "unter 1 €",
+              "etwa 7 bis 14 Jahren"
+            ],
+            [
+              "4 Personen, Discounter (7 Liter pro Woche)",
+              "rund 1,50 €",
+              "etwa 3,5 bis 7 Jahren"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Markenwasser oder Discounter macht den Unterschied",
+        "absaetze": [
+          "Gegenüber Markenwasser rechnet sich ein Sprudler also schnell. ÖKO-TEST kam 2023 auf ein ähnliches Ergebnis: Wer vom Kasten mit Glasflaschen auf den Sprudler umsteigt, spart bei gut fünf Litern pro Woche mindestens 90 € im Jahr. Darin ist das Gerät schon eingerechnet, verteilt auf acht Jahre.",
+          "Kaufst du bisher beim Discounter, bleiben pro Liter nur etwa 5 Cent übrig. Bei zwei Personen ist ein Gerät dann laut meinem Rechner erst nach sieben bis 14 Jahren bezahlt.",
+          "Etwas mehr bleibt mit günstigen Tauschzylindern. Zylinder von Drogerie- und Handelsmarken kosten oft weniger als die von SodaStream. Damit kommst du auf etwa 10 Cent pro Liter und sparst gegenüber dem Discounter doppelt so viel, aber immer noch wenig. Achte darauf, dass der Zylinder zu deinem Gerät passt."
+        ]
+      },
+      {
+        "titel": "Der größte Gewinn: nichts mehr schleppen",
+        "absaetze": [
+          "Bei zwei Personen tragt ihr laut meinem Rechner rund 180 Kilo Wasser im Jahr weniger nach Hause, das Leergut nicht mitgerechnet. Stiftung Warentest hat es so ausgedrückt: Ein Zylinder, der 48 Liter schafft, erspart dir 32 Flaschen mit 1,5 Litern.",
+          "Statt Kästen zu tragen und Leergut zum Automaten zu bringen, tauschst du alle paar Wochen einen Zylinder. Der Vorrat in Küche oder Keller fällt weg, ein Zylinder und ein paar Flaschen reichen. Gerade in einer kleinen Wohnung oder ohne Aufzug macht das viel aus.",
+          "Zeit sparst du dabei kaum, denn jede Flasche sprudelst du selbst. Mein Rechner zählt darum nur das Geld."
+        ]
+      },
+      {
+        "titel": "Was du sonst bedenken solltest",
+        "absaetze": [
+          "Auf Kunststoffflaschen steht ein Datum, bis zu dem du sie ersetzen musst, weil der Kunststoff altert. Bei SodaStream sind das rund drei Jahre. Glasflaschen nutzt du, solange sie keine Risse haben, und sie dürfen in die Spülmaschine. Neue Kunststoffflaschen rechnet mein Rechner nicht mit.",
+          "Halte alles sauber: Füll das Wasser zum Trinken am besten in ein Glas oder eine Karaffe um, statt aus der Sprudelflasche zu trinken, und reinige regelmäßig die Düse. Lass Flaschen und Gerät nach dem Spülen trocknen. Sirup gibst du laut Verbraucherzentrale NRW besser erst ins Glas.",
+          "Magst du es sehr spritzig, ist der Zylinder schneller leer. Und schau vor dem Kauf, wo du in deiner Nähe Zylinder tauschen kannst, denn manche Läden nehmen nur ihre eigene Marke."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "Wie viel dir ein Wassersprudler bei eurer Menge bringt und wann der Kaufpreis wieder drin ist, rechnest du auf meiner Seite zum Wassersprudler aus. Dort findest du auch meine Empfehlung für kleines, mittleres und großes Budget.",
+      "knopf": "Zum Wassersprudler mit Rechner",
+      "link": "/wassersprudler"
+    },
+    "wannNichtTitel": "Wann du ohne Sprudler besser fährst",
+    "wannNicht": [
+      "Du kaufst bisher günstiges Wasser vom Discounter und trinkst wenig Sprudel: Dann ist das Gerät laut meinem Rechner erst nach vielen Jahren bezahlt.",
+      "Du trinkst lieber stilles Wasser: Dann ist Leitungswasser pur am günstigsten, laut ÖKO-TEST rund einen Euro im Jahr.",
+      "Du nimmst dein Wasser meist mit: Glasflaschen sind laut Stiftung Warentest mehr als doppelt so schwer wie Kunststoffflaschen und für unterwegs weniger geeignet."
+    ],
+    "fragen": [
+      {
+        "f": "Was kostet ein Liter selbst gesprudeltes Wasser?",
+        "a": "Vor allem das Gas, etwa 10 bis 20 Cent pro Liter, je nach Zylinder und wie kräftig du sprudelst. Das Leitungswasser kostet weniger als einen halben Cent pro Liter. Dazu kommen das Gerät und mit der Zeit neue Kunststoffflaschen."
+      },
+      {
+        "f": "Wie oft muss ich den Zylinder tauschen?",
+        "a": "Das hängt von eurer Menge ab. Mein Rechner geht von 45 Litern pro Zylinder aus. Bei zwei Personen mit rund 3,5 Litern Sprudel pro Woche tauschst du dann etwa alle drei Monate, bei vier Personen etwa alle sechs Wochen. Sprudelst du kräftig, geht es schneller."
+      },
+      {
+        "f": "Ist Leitungswasser so gut wie Mineralwasser?",
+        "a": "In Deutschland ja. Trinkwasser gehört zu den am strengsten kontrollierten Lebensmitteln. Mineralwasser kann mehr Mineralstoffe enthalten, viele enthalten aber kaum mehr als Leitungswasser, das zeigen Tests der Stiftung Warentest. Hat das Wasser länger als vier Stunden in der Leitung gestanden, lass es laufen, bis es merklich kühler aus dem Hahn kommt. Das rät das Umweltbundesamt."
+      },
+      {
+        "f": "Wie viele Plastikflaschen spare ich?",
+        "a": "Bei zwei Personen mit rund 3,5 Litern Sprudel pro Woche sind es rund 120 Flaschen mit 1,5 Litern im Jahr. Ganz ohne Kunststoff geht es aber nicht: Auch die Kunststoffflaschen des Sprudlers musst du nach einigen Jahren ersetzen."
+      },
+      {
+        "f": "Gilt das auch in Österreich und der Schweiz?",
+        "a": "Die Preise hier gelten für Deutschland, in Österreich und der Schweiz können sie anders liegen. In der Schweiz hat der Kassensturz von SRF 2024 mit einem Liter am Tag, 50 Rappen pro Liter gekauftem Sprudel und 12,50 Franken pro Zylinder gerechnet. Die günstigen Geräte waren danach in sieben bis acht Monaten bezahlt. Zylinder tauschen dort auch Migros, Coop und Lidl, oft günstiger als SodaStream."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "Mein Rechner",
+        "text": "Gas 15 Cent pro Liter, Sprudel vom Discounter 20 Cent, Markenwasser 60 Cent, 45 Liter pro Zylinder, die Geräte auf meiner Seite mit ihrem Kaufpreis, die Annahmen stehen auf der Wassersprudler-Seite unter dem Rechner"
+      },
+      {
+        "name": "Stiftung Warentest: Wassersprudler im Test und „Fünf Tipps für Selbersprudler“ (Heft 7/2025)",
+        "text": "37 bis 61 Liter pro Zylinder, ein Zylinder mit 48 Litern erspart 32 Flaschen mit 1,5 Litern, Kunststoffflaschen bis zum aufgedruckten Datum ersetzen, Glas mehr als doppelt so schwer, Wasser umfüllen und die Düse reinigen, Zylinder anderer Anbieter oft günstiger, manche Läden tauschen nur eine Marke"
+      },
+      {
+        "name": "Stiftung Warentest: Leitungs- und Mineralwasser (Heft 8/2016) und „Leitungswasser oder Mineralwasser: Was ist besser?“",
+        "text": "Leitungswasser ist das am strengsten kontrollierte Lebensmittel, nur 8 von 30 stillen Mineralwässern enthielten mehr Mineralstoffe als das mineralstoffreichste Leitungswasser im Test"
+      },
+      {
+        "name": "Verbraucherzentrale NRW: „Wassersprudler – das sollten Sie darüber wissen“ (Juli 2026)",
+        "url": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/wassersprudler-das-sollten-sie-darueber-wissen-13872",
+        "text": "Leitungswasser rund 100-mal günstiger, Mineralstoffe im Flaschensprudel oft kaum höher, Flaschen trocken lagern, Sirup erst im Glas, Zylinder leicht nachkaufen können"
+      },
+      {
+        "name": "Hessen VerbraucherFenster: „Trinkwassersprudler – Nachhaltige Alternative zu Wasserflaschen?“ (März 2026)",
+        "url": "https://verbraucherfenster.hessen.de/digitales-technik/sichere-produkte/trinkwassersprudler-nachhaltige-alternative-zu-wasserflaschen",
+        "text": "Tauschkartusche etwa 5 bis 8 Euro, selbst gesprudelt etwa 10 bis 18 Cent pro Liter, Discounter 15 bis 20 Cent, Markenwasser 50 Cent bis über einen Euro, Düse reinigen, Kunststoffflaschen mit Verfallsdatum, auch ein Sprudler kommt nicht ganz ohne Plastik aus"
+      },
+      {
+        "name": "Umweltbundesamt: „Trinkwasser aus der Leitung: nachhaltig, gesund, günstig“ (April 2026)",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/trinkwasser-aus-der-leitung-nachhaltig-gesund",
+        "text": "für einen Cent etwa 5 Liter, nach über 4 Stunden in der Leitung erst ablaufen lassen"
+      },
+      {
+        "name": "ÖKO-TEST: „Was kostet 1 Jahr Wassertrinken?“ (Juni 2023)",
+        "text": "275 Liter im Jahr, Leitungswasser rund 0,4 Cent pro Liter und rund ein Euro im Jahr, der Gerätepreis auf acht Jahre verteilt, Zylinder etwa sechs Euro, wer vom Glasflaschen-Kasten umsteigt, spart mindestens 90 Euro im Jahr, Markenwasser 45 Cent bis über einen Euro"
+      },
+      {
+        "name": "Verband Deutscher Mineralbrunnen (2025 und 2026)",
+        "text": "knapp 130 Liter Mineralwasser pro Kopf im Jahr, gut 70 Prozent davon mit Kohlensäure"
+      },
+      {
+        "name": "Preise im Handel (Dezember 2026)",
+        "text": "Aldi Süd Quellbrunn Classic 1,5 Liter 19 Cent pro Liter, Gerolsteiner 1,5 Liter regulär 1,09 Euro im Aldi-Nord-Prospekt, also rund 73 Cent pro Liter"
+      },
+      {
+        "name": "ROSSMANN: „SodaStream-Zylinder tauschen“",
+        "text": "der Tausch kostet zwischen sieben und zehn Euro, bei Rossmann 6,99 Euro, die Füllung reicht je nach Sprudelstärke für 60 bis 130 Liter"
+      },
+      {
+        "name": "IMTEST: „Lohnt sich ein Wassersprudler?“ (August 2026)",
+        "text": "Tauschzylinder einer Drogerie-Eigenmarke für 5,55 und 5,75 Euro, rund 9 bis 10 Cent Gas pro Liter, wer preiswertes Mineralwasser kauft, spart nicht automatisch"
+      },
+      {
+        "name": "F.A.Z. Kaufkompass: Wassersprudler im Test (Dezember 2026)",
+        "text": "eine Füllung kostet meist 7 bis 9 Euro, Standardzylinder mit 425 Gramm CO₂ für circa 60 Liter"
+      },
+      {
+        "name": "ETM Testmagazin: „Wann lohnt sich ein Wassersprudler?“ (August 2026)",
+        "text": "wer nur gelegentlich Sprudel trinkt, spart wenig, statt Getränkekisten braucht man vor allem einen Zylinder und einige Flaschen, gerade in kleinen Wohnungen"
+      },
+      {
+        "name": "SRF Kassensturz und RTS „A Bon Entendeur“: Wassersprudler im Test (Februar 2024)",
+        "text": "ein Liter am Tag, 50 Rappen pro Liter Mineralwasser, 12,50 Franken pro Zylinder, günstige Geräte nach 7 bis 8 Monaten amortisiert, Zylinder bei Migros, Coop und Lidl auch von der Konkurrenz"
+      },
+      {
+        "name": "Herstellerangaben",
+        "text": "laut SodaStream können die Kunststoffflaschen bis zu drei Jahre lang für Sprudelwasser verwendet werden"
+      }
+    ],
+    "geprueft": "2026-12-19"
   }
 ];

@@ -1534,5 +1534,185 @@ const RATGEBER = [
       }
     ],
     "geprueft": "2026-12-12"
+  },
+  {
+    "id": "wassersprudler-ab-wann",
+    "produkt": "wassersprudler",
+    "titel": "When does a sparkling water maker pay off?",
+    "frage": "When does a sparkling water maker pay off?",
+    "beschreibung": "From how many litres a week a sparkling water maker pays off, what a litre of fizzy water costs and when you have earned back the price.",
+    "kurzantwort": "If you currently buy branded water, a sparkling water maker pays off from about two litres of fizzy water a week. According to my calculator, two people who drink as much fizzy water as the average have paid it off after about ten months to a year and a half. Compared with cheap water from a discount supermarket such as Aldi or Lidl, on the other hand, you hardly save any money. In return, you carry about 180 kilos less water home each year.",
+    "abschnitte": [
+      {
+        "titel": "What a litre of fizzy water costs",
+        "absaetze": [
+          "When you make it yourself, you mainly pay for the gas. A full exchange cylinder costs about €6 to €10 depending on the supplier and lasts for about 40 to 60 litres. Exchange cylinder means: you hand in the empty CO₂ cylinder at a shop and only pay for the new filling. A litre of fizzy water therefore costs about 10 to 20 cents, and my calculator uses 15 cents. The tap water hardly matters: according to the German Environment Agency (Umweltbundesamt), one cent buys you about five litres.",
+          "Fizzy water from a discount supermarket costs around 20 cents a litre, for example the 1.5-litre bottle of Quellbrunn Classic at Aldi Süd at 19 cents a litre in December 2026. Branded water means mineral water from well-known brands, often in glass bottles by the crate. It often costs 50 cents to over a euro a litre, and my calculator uses 60 cents.",
+          "Compared with branded water you therefore save about 45 cents a litre, compared with the discount supermarket only about 5 cents."
+        ]
+      },
+      {
+        "titel": "From how many litres it pays off",
+        "absaetze": [
+          "In Germany, each person drinks just under two litres of fizzy water a week on average. That is according to figures from the Verband Deutscher Mineralbrunnen, the German association of mineral water producers. The table shows how much you save per month according to my calculator, and how long it takes until one of the three devices on my page has paid for itself. The cheapest pays for itself fastest, the most expensive slowest."
+        ],
+        "tabelle": {
+          "kopf": [
+            "What you buy now",
+            "Saving per month according to my calculator",
+            "Device paid off after"
+          ],
+          "zeilen": [
+            [
+              "1 person, branded water (2 litres a week)",
+              "about €4",
+              "about one and a half to three years"
+            ],
+            [
+              "2 people, branded water (3.5 litres a week)",
+              "about €7",
+              "about 10 to 19 months"
+            ],
+            [
+              "4 people, branded water (7 litres a week)",
+              "about €14",
+              "about 5 to 10 months"
+            ],
+            [
+              "2 people, discount supermarket (3.5 litres a week)",
+              "under €1",
+              "about 7 to 14 years"
+            ],
+            [
+              "4 people, discount supermarket (7 litres a week)",
+              "about €1.50",
+              "about 3.5 to 7 years"
+            ]
+          ]
+        }
+      },
+      {
+        "titel": "Branded water or discount supermarket makes the difference",
+        "absaetze": [
+          "Compared with branded water, a sparkling water maker therefore pays off quickly. ÖKO-TEST came to a similar result in 2023. If you switch from crates of glass bottles to a sparkling water maker, you save at least €90 a year at a good five litres a week. That already includes the device, spread over eight years.",
+          "If you currently buy at the discount supermarket, only about 5 cents a litre are left over. For two people, a device then only pays for itself after seven to 14 years, according to my calculator.",
+          "A little more is left with cheap exchange cylinders. Cylinders from chemist’s and supermarket own brands often cost less than those from SodaStream. That gets you to about 10 cents a litre, so you save twice as much compared with the discount supermarket, but still little. Make sure the cylinder fits your device."
+        ]
+      },
+      {
+        "titel": "The biggest gain: no more carrying",
+        "absaetze": [
+          "For two people, you carry about 180 kilos less water home a year according to my calculator, not counting the empties. Stiftung Warentest put it like this: a cylinder that manages 48 litres saves you 32 bottles of 1.5 litres.",
+          "Instead of carrying crates and taking empty bottles back to the deposit machine, you swap a cylinder every few weeks. In Germany, you get a deposit back for empty bottles at such machines. The stock in the kitchen or cellar disappears, and one cylinder and a few bottles are enough. That makes a big difference, especially in a small flat or without a lift.",
+          "You hardly save any time, though, because you carbonate every bottle yourself. That is why my calculator only counts the money."
+        ]
+      },
+      {
+        "titel": "What else to consider",
+        "absaetze": [
+          "Plastic bottles have a date printed on them by which you must replace them, because the plastic ages. With SodaStream that is about three years. You can use glass bottles as long as they have no cracks, and they can go in the dishwasher. My calculator does not include new plastic bottles.",
+          "Keep everything clean: it is best to pour the water into a glass or a carafe to drink it rather than drinking from the carbonating bottle, and clean the nozzle regularly. Let bottles and device dry after rinsing. According to Verbraucherzentrale NRW, it is better to add syrup only in the glass.",
+          "If you like it very fizzy, the cylinder runs out faster. And before buying, check where near you can swap cylinders, because some shops only take their own brand."
+        ]
+      }
+    ],
+    "verweis": {
+      "text": "You can work out how much a sparkling water maker saves you for your amount, and when you have earned back the price, on my sparkling water maker page. There you will also find my recommendation for a small, medium and large budget.",
+      "knopf": "To the sparkling water maker with calculator"
+    },
+    "wannNichtTitel": "When you are better off without a sparkling water maker",
+    "wannNicht": [
+      "You currently buy cheap water from the discount supermarket and drink little fizzy water: then, according to my calculator, the device only pays for itself after many years.",
+      "You prefer still water: then plain tap water is cheapest, about one euro a year according to ÖKO-TEST.",
+      "You usually take your water with you: according to Stiftung Warentest, glass bottles are more than twice as heavy as plastic bottles and less suitable on the go."
+    ],
+    "fragen": [
+      {
+        "f": "What does a litre of home-made fizzy water cost?",
+        "a": "Mainly the gas, about 10 to 20 cents a litre, depending on the cylinder and how strongly you carbonate. The tap water costs less than half a cent a litre. On top of that come the device and, over time, new plastic bottles."
+      },
+      {
+        "f": "How often do I have to swap the cylinder?",
+        "a": "That depends on how much you drink. My calculator assumes 45 litres per cylinder. For two people with about 3.5 litres of fizzy water a week, you then swap about every three months, for four people about every six weeks. If you carbonate strongly, it goes faster."
+      },
+      {
+        "f": "Is tap water as good as mineral water?",
+        "a": "In Germany, yes. Drinking water is one of the most strictly controlled foods. Mineral water can contain more minerals, but many contain hardly more than tap water, as tests by Stiftung Warentest show. If the water has been standing in the pipe for more than four hours, let it run until it comes out of the tap noticeably cooler. That is what the German Environment Agency advises."
+      },
+      {
+        "f": "How many plastic bottles do I save?",
+        "a": "For two people with about 3.5 litres of fizzy water a week, it is about 120 bottles of 1.5 litres a year. It does not work entirely without plastic, though: you also have to replace the plastic bottles of the sparkling water maker after a few years."
+      },
+      {
+        "f": "Does this also apply in Austria and Switzerland?",
+        "a": "The prices here apply to Germany; in Austria and Switzerland they can be different. In Switzerland, Kassensturz, the consumer programme of Swiss television SRF, did the sums in 2024. It calculated with one litre a day, 50 centimes per litre of bought fizzy water and CHF 12.50 per cylinder. On that basis, the cheap devices had paid for themselves in seven to eight months. In Switzerland, Migros, Coop and Lidl also swap cylinders, often more cheaply than SodaStream."
+      }
+    ],
+    "quellen": [
+      {
+        "name": "My calculator",
+        "text": "gas 15 cents per litre, fizzy water from the discount supermarket 20 cents, branded water 60 cents, 45 litres per cylinder, the devices on my page with their purchase price; the assumptions are on the sparkling water maker page below the calculator"
+      },
+      {
+        "name": "Stiftung Warentest: Wassersprudler im Test and “Fünf Tipps für Selbersprudler” (issue 7/2025)",
+        "text": "37 to 61 litres per cylinder, a cylinder with 48 litres saves 32 bottles of 1.5 litres, replace plastic bottles by the printed date, glass more than twice as heavy, pour the water into a glass and clean the nozzle, cylinders from other suppliers often cheaper, some shops only swap one brand"
+      },
+      {
+        "name": "Stiftung Warentest: Leitungs- und Mineralwasser (issue 8/2016) and “Leitungswasser oder Mineralwasser: Was ist besser?”",
+        "text": "tap water is the most strictly controlled food, only 8 of 30 still mineral waters contained more minerals than the most mineral-rich tap water in the test"
+      },
+      {
+        "name": "Verbraucherzentrale NRW: “Wassersprudler – das sollten Sie darüber wissen” (July 2026)",
+        "url": "https://www.verbraucherzentrale.nrw/wissen/lebensmittel/gesund-ernaehren/wassersprudler-das-sollten-sie-darueber-wissen-13872",
+        "text": "tap water about 100 times cheaper, minerals in bottled fizzy water often hardly higher, store bottles dry, add syrup only in the glass, cylinders should be easy to buy again"
+      },
+      {
+        "name": "Hessen VerbraucherFenster: “Trinkwassersprudler – Nachhaltige Alternative zu Wasserflaschen?” (March 2026)",
+        "url": "https://verbraucherfenster.hessen.de/digitales-technik/sichere-produkte/trinkwassersprudler-nachhaltige-alternative-zu-wasserflaschen",
+        "text": "exchange cartridge about 5 to 8 euros, home-made about 10 to 18 cents per litre, discount supermarket 15 to 20 cents, branded water 50 cents to over one euro, clean the nozzle, plastic bottles with an expiry date, even a sparkling water maker does not manage entirely without plastic"
+      },
+      {
+        "name": "German Environment Agency (Umweltbundesamt): “Trinkwasser aus der Leitung: nachhaltig, gesund, günstig” (April 2026)",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/trinkwasser-aus-der-leitung-nachhaltig-gesund",
+        "text": "about 5 litres for one cent, let it run first after more than 4 hours in the pipe"
+      },
+      {
+        "name": "ÖKO-TEST: “Was kostet 1 Jahr Wassertrinken?” (June 2023)",
+        "text": "275 litres a year, tap water about 0.4 cents per litre and about one euro a year, the device price spread over eight years, cylinder about six euros, switching from crates of glass bottles saves at least 90 euros a year, branded water 45 cents to over one euro"
+      },
+      {
+        "name": "Verband Deutscher Mineralbrunnen, the German association of mineral water producers (2025 and 2026)",
+        "text": "just under 130 litres of mineral water per person a year, a good 70 percent of it sparkling"
+      },
+      {
+        "name": "Prices in shops (December 2026)",
+        "text": "Aldi Süd Quellbrunn Classic 1.5 litres 19 cents per litre, Gerolsteiner 1.5 litres regularly 1.09 euros in the Aldi Nord leaflet, so about 73 cents per litre"
+      },
+      {
+        "name": "ROSSMANN: “SodaStream-Zylinder tauschen”",
+        "text": "the swap costs between seven and ten euros, at Rossmann 6.99 euros, the filling lasts for 60 to 130 litres depending on how strongly you carbonate"
+      },
+      {
+        "name": "IMTEST: “Lohnt sich ein Wassersprudler?” (August 2026)",
+        "text": "exchange cylinders of a chemist’s own brand for 5.55 and 5.75 euros, about 9 to 10 cents of gas per litre, anyone who buys inexpensive mineral water does not automatically save"
+      },
+      {
+        "name": "F.A.Z. Kaufkompass: Wassersprudler im Test (December 2026)",
+        "text": "a filling usually costs 7 to 9 euros, standard cylinder with 425 grams of CO₂ for about 60 litres"
+      },
+      {
+        "name": "ETM Testmagazin: “Wann lohnt sich ein Wassersprudler?” (August 2026)",
+        "text": "anyone who only drinks fizzy water occasionally saves little, instead of drinks crates you mainly need a cylinder and a few bottles, especially in small flats"
+      },
+      {
+        "name": "SRF Kassensturz and RTS “A Bon Entendeur”: Wassersprudler im Test (February 2024)",
+        "text": "one litre a day, 50 centimes per litre of mineral water, CHF 12.50 per cylinder, cheap devices paid off after 7 to 8 months, Migros, Coop and Lidl also swap cylinders from competitors"
+      },
+      {
+        "name": "Manufacturer information",
+        "text": "according to SodaStream, the plastic bottles can be used for sparkling water for up to three years"
+      }
+    ],
+    "geprueft": "2026-12-19"
   }
 ];
