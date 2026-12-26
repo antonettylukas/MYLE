@@ -1134,7 +1134,7 @@ const PRODUKTE = [
           "Mit dem Lesekopf von Zendure am Stromzähler brauchst du keinen Elektriker"
         ],
         fuer: "Mein Tipp für den Balkon mit zwei Modulen: Er kostet am wenigsten und schneidet in Tests trotzdem gut ab.",
-        hinweis: "Module und Lesekopf sind nicht dabei. Nimm zwei Module mit zusammen höchstens 960 Watt oder die von deinem Set. Eine Steckdose für Stromausfälle hat er nicht. Stiftung Warentest hat ihn nicht getestet. Den größeren SolarFlow 800 Pro fand sie im März 2026 mangelhaft, vor allem wegen zu starker Störsignale.",
+        hinweis: "Module und Lesekopf sind nicht dabei. Nimm zwei Module mit zusammen höchstens 960 Watt oder die von deinem Set. Eine Steckdose für Stromausfälle hat er nicht. Stiftung Warentest hat ihn nicht getestet. Den größeren SolarFlow 800 Pro fand sie im März 2026 mangelhaft, vor allem wegen zu starker Störsignale. Im Dezember 2026 war der 800 Plus bei Zendure selbst und zeitweise bei Amazon ausverkauft.",
         link: amazon("zendure solarflow 800 plus")
       },
       {

@@ -226,23 +226,35 @@ const PRODUKTE = [
     modelle: [
       {
         stufe: "Budget", spanne: "up to €550",
-        name: "Hisense WD5S1045BW", preis: 490, preisText: "approx. €470 to €530", empfohlen: true,
+        name: "Hisense WD5S1045BW", preis: 490, preisText: "approx. €470 to €530",
         punkte: [
           "Washes 10.5 kg and dries 6 kg in one go",
           "Doses the detergent by itself, you only top it up now and then",
           "With a steam programme and app",
           "Very good in the test (93 out of 100 points at ETM Testmagazin, issue 10/2024)"
         ],
-        fuer: "For you if you want washing and drying in one and watch the price. My tip as long as the Bosch Serie 6 isn't available on amazon.co.uk.",
+        fuer: "For you if you want washing and drying in one and watch the price.",
         hinweis: "For washing and drying it uses more electricity and water than the AEG with its heat pump.",
         link: amazon("hisense wd5s1045bw waschtrockner", "hisense wd5s1045bw washer dryer")
+      },
+      // amazon.co.uk (Stand 24.12.2026): Der Bosch WNG25401GB (Serie 6, Schwestermodell des getesteten WNG24440) ist wieder lieferbar,
+      // zweimal bestätigt (18.12. und 24.12.: Amazon, In stock, £799). Haier HWD100-BD14979U1, Bosch WNG24442 und AEG L9WEF80690 gibt es
+      // dort nicht (Stand 01.11.). Darum steht hier der Bosch, und ohneTeuer unten nennt die AEG (verfuegbarkeit-19).
+      {
+        stufe: "Mid-range", spanne: "€550 to €1,000",
+        name: "Bosch Serie 6 (WNG25401GB)", preis: 950, preisText: "approx. €950 to €1,020", empfohlen: true,
+        punkte: [
+          "Washes 10.5 kg and dries 6 kg in one go",
+          "Spins at up to 1,400 rpm, with a delay timer",
+          "According to Bosch, it washes and dries small loads in 60 minutes",
+          "Its German sister model WNG24440 from the same series was the best-value tip among four washer dryers at Stiftung Warentest, Germany's best-known consumer tester (grade 2.1, issue 11/2023)"
+        ],
+        fuer: "For most households. My tip, because its sister model was the best-value tip in the 2023 test.",
+        hinweis: "Stiftung Warentest tested the WNG24440, which washes 9 kg, not this model. According to Bosch, it has no automatic detergent dosing and no app.",
+        link: amazon("bosch serie 6 wng25401gb waschtrockner", "bosch series 6 wng25401gb washer dryer")
       }
     ],
-    // amazon.co.uk (Stand 06.11.2026): Den Bosch WNG25401GB (Serie 6, Schwestermodell des getesteten WNG24440) gibt es dort gerade nicht
-    // („Currently unavailable“), den baugleichen grauen WNG254R1GB auch nicht. Haier HWD100-BD14979U1, Bosch WNG24442 und AEG L9WEF80690
-    // gibt es dort gar nicht. Darum ist der Hisense die Empfehlung, und ohneTeuer nennt hier ausnahmsweise beide teureren Preisklassen.
-    // Ist der WNG25401GB wieder lieferbar, kommt seine Karte zurück (verfuegbarkeit-12).
-    ohneTeuer: { stufe: "Pricier models", titel: "Not available right now", text: "Two pricier machines are not available on amazon.co.uk at the moment: the Bosch Serie 6 (WNG25401GB), whose German sister model WNG24440 was the best-value tip at Stiftung Warentest, Germany's best-known consumer tester (grade 2.1, issue 11/2023), and the AEG L9WEF80690 with a heat pump, the 2023 test winner among the four washer dryers tested there. As soon as one of them is, you'll find it here." },
+    ohneTeuer: { stufe: "Premium", titel: "Not available right now", text: "The AEG L9WEF80690 with a heat pump, the 2023 test winner at Stiftung Warentest among the four washer dryers tested there, is not available on amazon.co.uk at the moment. As soon as it is, you'll find it here." },
     fragen: [
       { f: "A washer dryer, or a separate washing machine and dryer?", a: "Two machines get more done at once: while the dryer is running, the washing machine is already washing the next load. But you need twice the space. A washer dryer fits where your washing machine is now, and you never have to move the wet laundry. That's exactly what makes it so convenient. If you wash several loads a day for a big family, two machines are the better choice." },
       { f: "How much laundry can it dry?", a: "Usually about 6 kg, even if it can wash 9 or 10 kg. 6 kg is, for example, around 40 T-shirts. If you want to wash and dry in one go, only put in as much as it can dry." },
