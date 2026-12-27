@@ -1,0 +1,216 @@
+/* Nur für die Startseiten (index.html in allen Sprachen), wird nach style.css geladen. Farben und gemeinsame Teile des Zeitkontos
+   (Knopf, Konto, Leiste) stehen in style.css. */
+
+/* ====================================================================
+   Startseite „Ein Tag mit deinen Helfern“ mit Zeitkonto (Lukas 15.11.2026), Zeitkonto auch auf den Produktseiten.
+   Sechs Tageszeiten als Grün-Verlauf (Lukas 15.11.): morgens ganz hell, mit jeder Tageszeit dunkler, am Ende das dunkle
+   MYLE-Grün #12312a. Die Zeichen stehen auf Gelb. Dunkel (Browser dunkel) derselbe Verlauf, nur zarter.
+   PC ab 1000 px Breite, darunter Handy und Tablet.
+   ==================================================================== */
+.tag-und-konto, .kt-leiste {
+  --tz-1: #cfecde; --tz-2: #b5d9c9; --tz-3: #99c6b2; --tz-4: #7bab96; --tz-5: #3f6454; --tz-6: #132a21;
+  --tz: var(--bg); --tz-ink: var(--ink); --tz-muted: var(--muted);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .tag-und-konto, :root:not([data-theme="light"]) .kt-leiste {
+    --tz-1: #537265; --tz-2: #415c51; --tz-3: #32493f; --tz-4: #253a31; --tz-5: #1b2b24; --tz-6: #0f1b16;
+  }
+}
+:root[data-theme="dark"] .tag-und-konto, :root[data-theme="dark"] .kt-leiste {
+  --tz-1: #537265; --tz-2: #415c51; --tz-3: #32493f; --tz-4: #253a31; --tz-5: #1b2b24; --tz-6: #0f1b16;
+}
+.tz-1 { --tz: var(--tz-1); } .tz-2 { --tz: var(--tz-2); } .tz-3 { --tz: var(--tz-3); }
+.tz-4 { --tz: var(--tz-4); --tz-muted: var(--ink); } .tz-3 { --tz-muted: var(--ink); } .tz-5 { --tz: var(--tz-5); } .tz-6 { --tz: var(--tz-6); }
+.tz-5, .tz-6 { --tz-ink: #eaf4f0; --tz-muted: #d3e3dc; }
+/* Dunkel: Morgens ein helleres, frisches Grün, dann zur Nacht hin dunkler und leicht ins Blaugrüne, oben mit größeren Stufen,
+   damit man die Tageszeiten auch im Dunkeln unterscheidet (Lukas 15.11.). Oben braucht die Schrift mehr Helligkeit für genug Kontrast. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .tz-1 { --tz-ink: #f4f8f6; --tz-muted: #f4f8f6; }
+  :root:not([data-theme="light"]) .tz-2 { --tz-muted: #d6e2dc; }
+}
+:root[data-theme="dark"] .tz-1 { --tz-ink: #f4f8f6; --tz-muted: #f4f8f6; }
+:root[data-theme="dark"] .tz-2 { --tz-muted: #d6e2dc; }
+.tz-icon { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--marker); color: #12312a; }
+.tz-icon svg { width: 55%; height: 55%; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Kachel: Ein Klick irgendwo auf die Kachel nimmt den Helfer ins Konto. Der Knopf sitzt auf dem oberen Rand, wie ein Etikett. */
+.kt-karte { position: relative; display: flex; flex-direction: column; min-width: 0; container-type: inline-size; }
+.kt-karte > .karte { flex: 1; }
+.kt-karte:hover > .karte { border-color: var(--accent); transform: translateY(-2px); box-shadow: var(--karte-schatten-hover); }
+.kt-karte.kt-an > .karte { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent), var(--karte-schatten); }
+.kt-karte { scroll-margin: 40px 16px 24px; }
+.kt-karte > .karte { cursor: pointer; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+/* Der Ring in der Farbe des Hintergrunds unterbricht den Rand der Kachel, so sitzt der Knopf genau auf der Linie */
+.kt-am-rand { position: absolute; top: 0; left: 14px; z-index: 3; transform: translateY(-50%); box-shadow: 0 0 0 4px var(--tz, var(--bg)); }
+.kt-karte:hover > .kt-am-rand { transform: translateY(calc(-50% - 2px)); }
+.kt-karte .kt-wert { flex-wrap: wrap; }
+/* Zurück von einer Produktseite: die Kachel leuchtet kurz auf */
+.kt-karte.kt-zurueck > .karte { animation: kt-zurueck 1.8s ease; }
+@keyframes kt-zurueck { 0%, 55% { box-shadow: 0 0 0 4px var(--marker), var(--karte-schatten-hover); } 100% { box-shadow: var(--karte-schatten); } }
+@media (prefers-reduced-motion: reduce) { .kt-karte.kt-zurueck > .karte { animation: none; } }
+
+/* Video-Vorschau über dem Konto: zeigt den Helfer unter der Maus */
+.kt-schau { display: block; border-radius: 16px; overflow: hidden; border: 1px solid var(--karte-rand); background: var(--karte-hg); box-shadow: var(--karte-schatten); color: var(--ink); text-decoration: none; }
+.kt-schau .v-bild { border-bottom: 1px solid var(--line); }
+.kt-schau-text { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; padding: 10px 16px 12px; }
+.kt-schau-name { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; line-height: 1.2; }
+.kt-schau-wert { font-size: 0.85rem; font-weight: 700; color: var(--accent); }
+
+@media (max-width: 640px) {
+  .kt-karte:hover > .karte { transform: none; }
+  .kt-karte:hover > .kt-am-rand { transform: translateY(-50%); }
+}
+
+/* ====================================================================
+   1 Tag und Konto: Bänder pro Tageszeit, rechts bleibt das Konto stehen
+   ==================================================================== */
+.tag-und-konto { overflow-x: clip; }
+.tag-und-konto .helfer-kopf p { max-width: 68ch; }
+.t1-raster { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 0 40px; }
+.t1-tag { min-width: 0; }
+.t1-band { position: relative; isolation: isolate; padding: 34px 0 40px 62px; color: var(--tz-ink); }
+.t1-band::before { content: ""; position: absolute; z-index: -1; inset: 0 -100vmax; background: linear-gradient(180deg,
+  color-mix(in oklab, var(--tz-v), var(--tz) var(--o0)) 0,
+  color-mix(in oklab, var(--tz-v), var(--tz) var(--o1)) calc(var(--ue-o) * .25),
+  color-mix(in oklab, var(--tz-v), var(--tz) var(--o2)) calc(var(--ue-o) * .5),
+  color-mix(in oklab, var(--tz-v), var(--tz) var(--o3)) calc(var(--ue-o) * .75),
+  var(--tz) var(--ue-o), var(--tz) calc(100% - var(--ue-u)),
+  color-mix(in oklab, var(--tz), var(--tz-n) var(--u0)) calc(100% - var(--ue-u) * .75),
+  color-mix(in oklab, var(--tz), var(--tz-n) var(--u1)) calc(100% - var(--ue-u) * .5),
+  color-mix(in oklab, var(--tz), var(--tz-n) var(--u2)) calc(100% - var(--ue-u) * .25),
+  color-mix(in oklab, var(--tz), var(--tz-n) var(--u3)) 100%); }
+/* Zwischen zwei Tageszeiten fließt die Farbe deutlich, aber ohne Kante über (Lukas 15.11.): eine S-Kurve über die Grenze,
+   unten bis zur Hälfte der nächsten Farbe, die nächste Tageszeit macht ab genau dort weiter. --tz-v = Farbe davor, --tz-n = danach. */
+.t1-band { --ue: 30px; --ue-o: var(--ue); --ue-u: var(--ue); --tz-v: var(--tz); --tz-n: var(--tz);
+  --o0: 50%; --o1: 68.4%; --o2: 84.4%; --o3: 95.7%; --u0: 4.3%; --u1: 15.6%; --u2: 31.6%; --u3: 50%; }
+.tz-1 { --tz-n: var(--tz-2); }
+.tz-2 { --tz-v: var(--tz-1); --tz-n: var(--tz-3); }
+.tz-3 { --tz-v: var(--tz-2); --tz-n: var(--tz-4); }
+.tz-4 { --tz-v: var(--tz-3); --tz-n: var(--tz-5); }
+.tz-5 { --tz-v: var(--tz-4); --tz-n: var(--tz-6); }
+.tz-6 { --tz-v: var(--tz-5); }
+/* Handy und Tablet: die Farbe geht über die ganze Breite, also auch oben aus der Seitenfarbe heraus und unten wieder hinein,
+   ganz weich statt mit Kante (Lukas 15.11.) */
+@media (max-width: 999px) {
+  .t1-band { --ue: 20px; }
+  .t1-band:first-child { --tz-v: var(--bg); --ue-o: 64px; --o0: 0%; --o1: 15.6%; --o2: 50%; --o3: 84.4%; }
+  .t1-band:last-child { --tz-n: var(--bg); --ue-u: 56px; --u0: 15.6%; --u1: 50%; --u2: 84.4%; --u3: 100%; }
+}
+/* Am PC bleibt die Farbe im Mittelbereich (Kacheln und Zeitkonto), links und rechts davon die normale Seitenfarbe (Lukas 15.11.) */
+@media (min-width: 1000px) {
+  .t1-band { padding-bottom: 64px; --ue: 22px; }
+  .t1-band::before { inset: 0 -404px 0 -24px; }
+  .t1-band:first-child::before { border-radius: 28px 28px 0 0; }
+  .t1-band:last-child::before { border-radius: 0 0 28px 28px; }
+}
+.t1-band::after { content: ""; position: absolute; z-index: -1; left: 19px; top: 0; bottom: 0; width: 2px; background: var(--strich); opacity: 0.8; }
+.t1-band:first-child::after { top: 54px; }
+.t1-band:last-child::after { bottom: auto; height: 54px; }
+.t1-zeit { display: flex; align-items: center; gap: 22px; margin: 0 0 32px -62px; }
+.t1-zeit .tz-icon { box-shadow: 0 0 0 6px var(--tz); }
+.t1-zeit h3 { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 1.9rem; line-height: 1.05; letter-spacing: -0.02em; }
+.t1-zeit p { margin: 4px 0 0; color: var(--tz-muted); }
+.t1-karten { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 18px; }
+.t1-seite { min-width: 0; }
+.t1-fest { position: sticky; top: 20px; display: flex; flex-direction: column; gap: 14px; padding-block: 34px 20px; }
+@media (max-height: 760px) { .t1-fest .kt-schau { display: none; } }
+/* Steht in der letzten Reihe nur ein Helfer, bekommt er die ganze Breite: Bild links, Text rechts */
+@media (min-width: 641px) {
+  .t1-karten > .kt-karte:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .t1-karten > .kt-karte:last-child:nth-child(odd) .karte { flex-direction: row; }
+  .t1-karten > .kt-karte:last-child:nth-child(odd) .karte-bild { align-self: flex-start; width: calc(50% - 10px); margin: 24px 0 12px 10px; }
+  .t1-karten > .kt-karte:last-child:nth-child(odd) .karte-text { justify-content: center; padding: 20px 24px; }
+  .t1-karten > .kt-karte:last-child:nth-child(odd) .karte-fuss { margin-top: 0; }
+}
+@media (max-width: 999px) {
+  .t1-raster { display: block; }
+  .t1-seite { padding-top: 28px; }
+  .t1-fest { position: static; padding: 0; max-width: 460px; }
+  .t1-fest .kt-schau { display: none; }
+}
+@media (max-width: 640px) {
+  .t1-band { padding: 26px 0 0; }
+  .t1-band::after { display: none; }
+  .t1-zeit .tz-icon { box-shadow: none; }
+  .t1-zeit { gap: 14px; margin: 0; }
+  .t1-zeit h3 { font-size: 1.55rem; }
+  .t1-zeit p { font-size: 0.95rem; line-height: 1.4; }
+}
+@media (max-width: 640px) {
+  /* Am Handy ein kurzer Kartenschatten, passend zu den flachen Zeilen der Liste (Aufbau der Liste ganz unten in dieser Datei) */
+  .t1-karten { --karte-schatten: 0 1px 3px rgba(18, 49, 42, 0.08), 0 4px 9px -4px rgba(18, 49, 42, 0.2); }
+  :root[data-theme="dark"] .t1-karten { --karte-schatten: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 1px 3px rgba(0, 0, 0, 0.5), 0 4px 9px -4px rgba(0, 0, 0, 0.6); }
+}
+@media (max-width: 640px) and (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .t1-karten { --karte-schatten: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 1px 3px rgba(0, 0, 0, 0.5), 0 4px 9px -4px rgba(0, 0, 0, 0.6); }
+}
+
+/* Das Bild sitzt eingerückt unter dem Knopf auf dem Rand: So verdeckt der Knopf nichts vom Video, auch keine Einblendungen
+   (Lukas 15.11.2026, z. B. beim Airfryer am Handy) */
+.kt-karte .karte-bild { margin: 24px 10px 0; border: 1px solid var(--line); border-radius: 12px; }
+/* „Ansehen“ als großer Knopf über die ganze Breite der Kachel (Lukas 15.11.2026: größer, der Platz daneben ist frei) */
+.kt-karte .karte-fuss { flex-direction: column; align-items: stretch; gap: 12px; }
+.kt-ansehen {
+  position: relative; z-index: 1; justify-content: center; gap: 10px; min-height: 46px; padding: 10px 16px; border-radius: 12px;
+  background: var(--accent-soft); color: var(--accent); font-size: 1rem; font-weight: 800; white-space: nowrap;
+  transition: background-color .15s, color .15s;
+}
+.kt-ansehen:hover { background: var(--accent); color: var(--accent-ink); }
+.kt-ansehen:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ====================================================================
+   Startseite am Handy (Lukas 27.12.2026): zwei Reiter „Helfer“ und „Zeitkonto“ statt Wischreihen und Leiste.
+   „Helfer“ ist eine flache Liste: Bild, Name, „Statt …“, Ersparnis. Ein Tipp auf die Zeile öffnet die Seite des Helfers,
+   das runde Plus daneben legt ihn ins Zeitkonto. Ab 641 px (Tablet und PC) bleibt alles wie bisher.
+   ==================================================================== */
+.t1-reiter { display: none; }
+@media (max-width: 640px) {
+  .t1-reiter { position: sticky; top: 8px; z-index: 20; display: flex; gap: 4px; margin: 18px 0 10px; padding: 4px; border-radius: 999px; background: var(--band); box-shadow: 0 0 0 1px var(--band-line), 0 8px 20px -10px rgba(0, 0, 0, 0.55); }
+  .t1-reiter button { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 6px 12px; border: 0; border-radius: 999px; background: none; color: var(--band-ink); font: inherit; font-size: 0.98rem; font-weight: 700; line-height: 1.2; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .15s, color .15s; }
+  .t1-reiter button[aria-selected="true"] { background: var(--marker); color: #12312a; }
+  .t1-reiter button:focus-visible { outline: 2px solid var(--marker); outline-offset: 3px; }
+  @media (min-width: 360px) { .t1-reiter button { min-width: max-content; } }
+  .t1-reiter-zahl { display: grid; place-items: center; min-width: 24px; height: 24px; padding: 0 7px; border-radius: 999px; background: var(--marker); color: #12312a; font-size: 0.82rem; font-weight: 800; }
+  .t1-reiter-zahl[hidden] { display: none; }
+  .t1-reiter button[aria-selected="true"] .t1-reiter-zahl { background: #12312a; color: var(--marker); }
+  /* Ohne Wahl (auch bevor app.js läuft) steht die Liste da */
+  .t1-raster:not([data-reiter="konto"]) > .t1-seite, .t1-raster[data-reiter="konto"] > .t1-tag { display: none; }
+  .t1-seite { padding-top: 14px; }
+  .t1-fest { max-width: none; }
+  .kt-start-leiste { display: none; }
+  .tag-und-konto.kt-mit-leiste { padding-bottom: 0; }
+
+  .t1-band { padding: 24px 0 22px; }
+  .t1-zeit { margin-bottom: 16px; }
+  .t1-karten { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .t1-karten .kt-karte { flex-direction: row-reverse; align-items: center; gap: 10px; scroll-margin-top: 84px; }
+  .t1-karten .karte { position: relative; flex-direction: row; align-items: center; gap: 12px; padding: 10px; }
+  .t1-karten .karte-bild { width: 104px; aspect-ratio: 4 / 3; margin: 0; border-radius: 10px; }
+  .t1-karten .karte-text { gap: 3px; padding: 0; container-type: normal; }
+  .t1-karten .karte-name { margin: 0; font-size: 1.08rem; overflow-wrap: break-word; }
+  .t1-karten .karte-zeile { display: none; }
+  .t1-karten .statt { order: 1; display: block; min-height: 0; margin: 0; padding: 0; border-radius: 0; background: none; color: var(--muted); font-size: 0.84rem; font-weight: 500; line-height: 1.3; text-wrap: pretty; }
+  .t1-karten .statt b { color: inherit; font-weight: 700; }
+  .t1-karten .karte-fuss { order: 2; align-items: flex-start; gap: 1px; margin: 0; padding: 0; }
+  /* Zeichen und Zahl fließen als Text, sonst stünde das Zeichen bei langen Werten allein in einer Zeile */
+  .t1-karten .kt-wert { display: block; font-size: 0.88rem; text-wrap: balance; }
+  .t1-karten .kt-wert::before { display: inline-block; margin-right: 6px; vertical-align: -2px; }
+  .t1-karten .kt-wert .kt-eigen { margin-left: 6px; }
+  /* „Ansehen“ ist der Link der Zeile: Seine Fläche liegt über der ganzen Karte */
+  .t1-karten .kt-ansehen { position: static; justify-content: flex-start; gap: 7px; min-height: 24px; padding: 0; border-radius: 0; font-size: 0.88rem; }
+  .t1-karten .kt-ansehen, .t1-karten .kt-ansehen:hover { background: none; color: var(--accent); }
+  .t1-karten .kt-ansehen::before { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+  .t1-karten .kt-ansehen:focus-visible { outline: none; }
+  .t1-karten .kt-ansehen:focus-visible::before { outline: 2px solid var(--accent); outline-offset: -4px; border-radius: var(--radius); }
+  /* Rundes Plus neben der Karte, gelb mit Haken, sobald der Helfer im Konto ist. Die Beschriftung bleibt für Vorleser da. */
+  .t1-karten .kt-am-rand, .t1-karten .kt-karte:hover > .kt-am-rand { position: relative; top: auto; left: auto; flex: none; justify-content: center; width: 46px; height: 46px; padding: 0; transform: none; box-shadow: none; }
+  .t1-karten .kt-am-rand svg { width: 20px; height: 20px; }
+  .t1-karten .kt-aus, .t1-karten .kt-ein { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+}
+/* Sehr schmale Handys: kleineres Bild, damit lange Namen in den anderen Sprachen ganz zu lesen sind */
+@media (max-width: 359px) {
+  .t1-karten .kt-karte { gap: 8px; }
+  .t1-karten .karte { gap: 10px; }
+  .t1-karten .karte-bild { width: 72px; }
+  .t1-karten .karte-name { font-size: 1rem; }
+}
