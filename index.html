@@ -45,9 +45,9 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="schriften/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="schriften/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261226a">
-<link rel="stylesheet" href="videos.css?v=20261226a">
-<!--vr:c9f6a341ecfd5827--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://myle.life/#website","url":"https://myle.life/","name":"MYLE","alternateName":"MYLE – make your life easier","description":"Haushaltshelfer, die dir wirklich Zeit sparen: zu jedem eine ehrliche Empfehlung je Budget und meist ein Rechner, der zeigt, ob es sich für dich lohnt.","inLanguage":"de","publisher":{"@id":"https://myle.life/#lukas"}},{"@type":"Person","@id":"https://myle.life/#lukas","name":"Lukas","url":"https://myle.life/#ueber-mich","image":"https://myle.life/bilder/lukas-trekking.webp"},{"@type":"Organization","@id":"https://myle.life/#organisation","name":"MYLE","url":"https://myle.life/","logo":{"@type":"ImageObject","url":"https://myle.life/apple-touch-icon.png"},"description":"Haushaltshelfer, die dir wirklich Zeit sparen: zu jedem eine ehrliche Empfehlung je Budget und meist ein Rechner, der zeigt, ob es sich für dich lohnt.","founder":{"@id":"https://myle.life/#lukas"}}]}</script><!--/vr-->
+<link rel="stylesheet" href="style.css?v=20261227a">
+<link rel="stylesheet" href="videos.css?v=20261227a">
+<!--vr:3c5bc664df6d06ca--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://myle.life/#website","url":"https://myle.life/","name":"MYLE","alternateName":"MYLE – make your life easier","description":"Haushaltshelfer, die dir wirklich Zeit sparen: zu jedem eine ehrliche Empfehlung je Budget und meist ein Rechner, der zeigt, ob es sich für dich lohnt.","inLanguage":"de","publisher":{"@id":"https://myle.life/#lukas"}},{"@type":"Person","@id":"https://myle.life/#lukas","name":"Lukas","url":"https://myle.life/#ueber-mich","image":"https://myle.life/bilder/lukas-trekking.webp"},{"@type":"Organization","@id":"https://myle.life/#organisation","name":"MYLE","url":"https://myle.life/","logo":{"@type":"ImageObject","url":"https://myle.life/apple-touch-icon.png"},"description":"Haushaltshelfer, die dir wirklich Zeit sparen: zu jedem eine ehrliche Empfehlung je Budget und meist ein Rechner, der zeigt, ob es sich für dich lohnt.","founder":{"@id":"https://myle.life/#lukas"}}]}</script><!--/vr-->
 </head>
 <body data-seite="start">
 <div id="kopf"><!--vr--><header class="top"><div class="wrap">
@@ -82,42 +82,46 @@
     <div class="wrap helfer-kopf">
       <div>
         <h2 class="abschnitt" id="helfer-titel">Ein Tag mit deinen Helfern</h2>
-        <p>Vom ersten Kaffee bis zum Wochenende. Nimm die Helfer, die dich interessieren, in dein Zeitkonto. Daneben siehst du, was im Jahr zusammenkommt.</p>
+        <p>Vom ersten Kaffee bis zum Wochenende. Nimm die Helfer, die dich interessieren, in dein Zeitkonto und sieh, was im Jahr zusammenkommt.</p>
         <p class="check-hinweis">Lieber gleich wissen, was zu dir passt? <a href="haushalts-check">Mach den Haushalts-Check: fünf kurze Fragen</a></p>
       </div>
     </div>
-    <div class="wrap t1-raster" id="uebersicht"><!--vr--><div class="t1-tag">
+    <div class="wrap t1-raster" id="uebersicht"><!--vr--><div class="t1-reiter" role="tablist" aria-label="Helfer und Zeitkonto">
+<button type="button" role="tab" id="t1-reiter-helfer" aria-controls="t1-liste" aria-selected="true" data-reiter="helfer" tabindex="0">Helfer</button>
+<button type="button" role="tab" id="t1-reiter-konto" aria-controls="t1-konto" aria-selected="false" tabindex="-1" data-reiter="konto">Zeitkonto<span class="t1-reiter-zahl" data-k="n" aria-hidden="true" hidden="">0</span><span class="kt-wer">, <span data-k="anzahl">Noch kein Helfer gewählt</span></span></button>
+</div>
+<div class="t1-tag" id="t1-liste">
 <section class="t1-band tz-1" aria-labelledby="t1-morgen">
 <div class="t1-zeit"><span class="tz-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 7.5v3M5.4 11.2l2 1.4M18.6 11.2l-2 1.4M9 21.5h6"></path></svg></span><div><h3 id="t1-morgen">Morgens</h3><p>Kaffee, Dusche, Zähne: Der Tag fängt entspannt an.</p></div></div>
 <div class="t1-karten">
 <div class="kt-karte" id="zu-kaffeevollautomat" data-kt="kaffeevollautomat" data-id="kaffeevollautomat">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="kaffeevollautomat" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Kaffeevollautomat</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async" srcset="/bilder/kacheln/kaffeevollautomat-400.webp 400w, /bilder/kacheln/kaffeevollautomat-600.webp 600w, /bilder/kacheln/kaffeevollautomat-800.webp 800w"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async" srcset="/bilder/kacheln/kaffeevollautomat-400.webp 400w, /bilder/kacheln/kaffeevollautomat-600.webp 600w, /bilder/kacheln/kaffeevollautomat-800.webp 800w"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Kapseln und Coffee to go</span></span>
 <span class="karte-name">Kaffeevollautomat</span>
 <span class="karte-zeile">Frisch gemahlener Kaffee und Cappuccino auf Knopfdruck, ganz ohne Kapseln.</span>
-<span class="karte-fuss"><span class="kt-wert kt-geld" data-wert="kaffeevollautomat"><span>ca. 125 € im Jahr</span></span><a class="mehr kt-ansehen" href="kaffeevollautomat" aria-label="Kaffeevollautomat ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert kt-geld" data-wert="kaffeevollautomat"><span>ca.&nbsp;125&nbsp;€ im Jahr</span></span><a class="mehr kt-ansehen" href="kaffeevollautomat" aria-label="Kaffeevollautomat ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-sparduschkopf" data-kt="sparduschkopf" data-id="sparduschkopf">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="sparduschkopf" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Sparduschkopf</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async" srcset="/bilder/kacheln/sparduschkopf-400.webp 400w, /bilder/kacheln/sparduschkopf-600.webp 600w, /bilder/kacheln/sparduschkopf-800.webp 800w"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async" srcset="/bilder/kacheln/sparduschkopf-400.webp 400w, /bilder/kacheln/sparduschkopf-600.webp 600w, /bilder/kacheln/sparduschkopf-800.webp 800w"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> 15 Liter Warmwasser pro Minute</span></span>
 <span class="karte-name">Sparduschkopf</span>
 <span class="karte-zeile">Bei jeder Dusche weniger warmes Wasser, gleich lange duschen.</span>
-<span class="karte-fuss"><span class="kt-wert kt-geld" data-wert="sparduschkopf"><span>ca. 90 € im Jahr</span></span><a class="mehr kt-ansehen" href="sparduschkopf" aria-label="Sparduschkopf ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert kt-geld" data-wert="sparduschkopf"><span>ca.&nbsp;90&nbsp;€ im Jahr</span></span><a class="mehr kt-ansehen" href="sparduschkopf" aria-label="Sparduschkopf ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-zahnbuerste" data-kt="zahnbuerste" data-id="zahnbuerste">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="zahnbuerste" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Elektrische Zahnbürste</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async" srcset="/bilder/kacheln/zahnbuerste-400.webp 400w, /bilder/kacheln/zahnbuerste-600.webp 600w, /bilder/kacheln/zahnbuerste-800.webp 800w"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async" srcset="/bilder/kacheln/zahnbuerste-400.webp 400w, /bilder/kacheln/zahnbuerste-600.webp 600w, /bilder/kacheln/zahnbuerste-800.webp 800w"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Handzahnbürste</span></span>
 <span class="karte-name">Elektrische Zahnbürste</span>
@@ -133,48 +137,48 @@
 <div class="kt-karte" id="zu-waschtrockner" data-kt="waschtrockner" data-id="waschtrockner">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="waschtrockner" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Waschtrockner</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/waschtrockner-400.webp 400w, /bilder/kacheln/waschtrockner-600.webp 600w, /bilder/kacheln/waschtrockner-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/waschtrockner-400.webp 400w, /bilder/kacheln/waschtrockner-600.webp 600w, /bilder/kacheln/waschtrockner-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Wäscheständer und Bügeln</span></span>
 <span class="karte-name">Waschtrockner</span>
 <span class="karte-zeile">Morgens rein, abends gewaschen und trocken.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="waschtrockner"><span>ca. 30 Std. im Jahr</span></span><a class="mehr kt-ansehen" href="waschtrockner" aria-label="Waschtrockner ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="waschtrockner"><span>ca.&nbsp;30&nbsp;Std. im Jahr</span></span><a class="mehr kt-ansehen" href="waschtrockner" aria-label="Waschtrockner ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-saugroboter" data-kt="saugroboter" data-id="saugroboter">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="saugroboter" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Saug- und Wischroboter</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/saugroboter-400.webp 400w, /bilder/kacheln/saugroboter-600.webp 600w, /bilder/kacheln/saugroboter-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/saugroboter-400.webp 400w, /bilder/kacheln/saugroboter-600.webp 600w, /bilder/kacheln/saugroboter-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Kabelsauger und Wischmopp</span></span>
 <span class="karte-name">Saug- und Wischroboter</span>
 <span class="karte-zeile">Putzt, während du bei der Arbeit bist.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="saugroboter"><span>ca. 50 Std. im Jahr</span></span><a class="mehr kt-ansehen" href="saugroboter" aria-label="Saug- und Wischroboter ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="saugroboter"><span>ca.&nbsp;50&nbsp;Std. im Jahr</span></span><a class="mehr kt-ansehen" href="saugroboter" aria-label="Saug- und Wischroboter ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-balkonkraftwerk" data-kt="balkonkraftwerk" data-id="balkonkraftwerk">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="balkonkraftwerk" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Balkonkraftwerk</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/balkonkraftwerk-400.webp 400w, /bilder/kacheln/balkonkraftwerk-600.webp 600w, /bilder/kacheln/balkonkraftwerk-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/balkonkraftwerk-400.webp 400w, /bilder/kacheln/balkonkraftwerk-600.webp 600w, /bilder/kacheln/balkonkraftwerk-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> jede Kilowattstunde zu kaufen</span></span>
 <span class="karte-name">Balkonkraftwerk</span>
 <span class="karte-zeile">Tagsüber eigener Strom, jedes Jahr eine kleinere Stromrechnung.</span>
-<span class="karte-fuss"><span class="kt-wert kt-geld" data-wert="balkonkraftwerk"><span>ca. 175 € im Jahr</span></span><a class="mehr kt-ansehen" href="balkonkraftwerk" aria-label="Balkonkraftwerk ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert kt-geld" data-wert="balkonkraftwerk"><span>ca.&nbsp;175&nbsp;€ im Jahr</span></span><a class="mehr kt-ansehen" href="balkonkraftwerk" aria-label="Balkonkraftwerk ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-thermostate" data-kt="thermostate" data-id="thermostate">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="thermostate" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Smarte Heizkörper-Thermostate</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/thermostate-400.webp 400w, /bilder/kacheln/thermostate-600.webp 600w, /bilder/kacheln/thermostate-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/thermostate-400.webp 400w, /bilder/kacheln/thermostate-600.webp 600w, /bilder/kacheln/thermostate-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Heizung auf- und zudrehen</span></span>
 <span class="karte-name">Smarte Heizkörper-Thermostate</span>
 <span class="karte-zeile">Warm, wenn du heimkommst. Runtergedreht, wenn du weg bist.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="thermostate"><span>ca. 6 Std. + 90 € im Jahr</span></span><a class="mehr kt-ansehen" href="thermostate" aria-label="Smarte Heizkörper-Thermostate ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="thermostate"><span>ca.&nbsp;6&nbsp;Std. +&nbsp;90&nbsp;€ im Jahr</span></span><a class="mehr kt-ansehen" href="thermostate" aria-label="Smarte Heizkörper-Thermostate ansehen">Ansehen</a></span>
 </div>
 </div>
 </div></div>
@@ -185,43 +189,43 @@
 <div class="kt-karte" id="zu-airfryer" data-kt="airfryer" data-id="airfryer">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="airfryer" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Airfryer mit zwei Körben</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/airfryer-400.webp 400w, /bilder/kacheln/airfryer-600.webp 600w, /bilder/kacheln/airfryer-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/airfryer-400.webp 400w, /bilder/kacheln/airfryer-600.webp 600w, /bilder/kacheln/airfryer-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Pfanne und Backofen</span></span>
 <span class="karte-name">Airfryer mit zwei Körben</span>
 <span class="karte-zeile">Ab auf die Couch, und danach fast kein Abwasch.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="airfryer"><span>ca. 50 Std. + 35 € im Jahr</span></span><a class="mehr kt-ansehen" href="airfryer" aria-label="Airfryer mit zwei Körben ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="airfryer"><span>ca.&nbsp;50&nbsp;Std. +&nbsp;35&nbsp;€ im Jahr</span></span><a class="mehr kt-ansehen" href="airfryer" aria-label="Airfryer mit zwei Körben ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-reiskocher" data-kt="reiskocher" data-id="reiskocher">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="reiskocher" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Reiskocher</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/reiskocher-400.webp 400w, /bilder/kacheln/reiskocher-600.webp 600w, /bilder/kacheln/reiskocher-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/reiskocher-400.webp 400w, /bilder/kacheln/reiskocher-600.webp 600w, /bilder/kacheln/reiskocher-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Topf, der überkocht</span></span>
 <span class="karte-name">Reiskocher</span>
 <span class="karte-zeile">Knopf drücken, er macht den Rest.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="reiskocher"><span>ca. 17 Std. im Jahr</span></span><a class="mehr kt-ansehen" href="reiskocher" aria-label="Reiskocher ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="reiskocher"><span>ca.&nbsp;17&nbsp;Std. im Jahr</span></span><a class="mehr kt-ansehen" href="reiskocher" aria-label="Reiskocher ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-kuechenmaschine-kochfunktion" data-kt="kuechenmaschine-kochfunktion" data-id="kuechenmaschine-kochfunktion">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="kuechenmaschine-kochfunktion" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Küchenmaschine mit Kochfunktion</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/kuechenmaschine-kochfunktion-400.webp 400w, /bilder/kacheln/kuechenmaschine-kochfunktion-600.webp 600w, /bilder/kacheln/kuechenmaschine-kochfunktion-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/kuechenmaschine-kochfunktion-400.webp 400w, /bilder/kacheln/kuechenmaschine-kochfunktion-600.webp 600w, /bilder/kacheln/kuechenmaschine-kochfunktion-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Rühren am Herd</span></span>
 <span class="karte-name">Küchenmaschine mit Kochfunktion</span>
 <span class="karte-zeile">Rührt und kocht für dich. Du machst etwas anderes.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="kuechenmaschine-kochfunktion"><span>ca. 35 Std. im Jahr</span></span><a class="mehr kt-ansehen" href="kuechenmaschine-kochfunktion" aria-label="Küchenmaschine mit Kochfunktion ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="kuechenmaschine-kochfunktion"><span>ca.&nbsp;35&nbsp;Std. im Jahr</span></span><a class="mehr kt-ansehen" href="kuechenmaschine-kochfunktion" aria-label="Küchenmaschine mit Kochfunktion ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-wassersprudler" data-kt="wassersprudler" data-id="wassersprudler">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="wassersprudler" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Wassersprudler</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/wassersprudler-400.webp 400w, /bilder/kacheln/wassersprudler-600.webp 600w, /bilder/kacheln/wassersprudler-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/wassersprudler-400.webp 400w, /bilder/kacheln/wassersprudler-600.webp 600w, /bilder/kacheln/wassersprudler-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Wasserkästen schleppen</span></span>
 <span class="karte-name">Wassersprudler</span>
@@ -237,19 +241,19 @@
 <div class="kt-karte" id="zu-mini-geschirrspueler" data-kt="mini-geschirrspueler" data-id="mini-geschirrspueler">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="mini-geschirrspueler" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Mini-Geschirrspüler</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/mini-geschirrspueler-400.webp 400w, /bilder/kacheln/mini-geschirrspueler-600.webp 600w, /bilder/kacheln/mini-geschirrspueler-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/mini-geschirrspueler-400.webp 400w, /bilder/kacheln/mini-geschirrspueler-600.webp 600w, /bilder/kacheln/mini-geschirrspueler-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Abwasch von Hand</span></span>
 <span class="karte-name">Mini-Geschirrspüler</span>
 <span class="karte-zeile">Spült für dich, auch ohne Platz für eine große Spülmaschine.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="mini-geschirrspueler"><span>ca. 90 Std. im Jahr</span></span><a class="mehr kt-ansehen" href="mini-geschirrspueler" aria-label="Mini-Geschirrspüler ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="mini-geschirrspueler"><span>ca.&nbsp;90&nbsp;Std. im Jahr</span></span><a class="mehr kt-ansehen" href="mini-geschirrspueler" aria-label="Mini-Geschirrspüler ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-stretchdeckel" data-kt="stretchdeckel" data-id="stretchdeckel">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="stretchdeckel" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Silikon-Stretchdeckel</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/stretchdeckel-400.webp 400w, /bilder/kacheln/stretchdeckel-600.webp 600w, /bilder/kacheln/stretchdeckel-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/stretchdeckel-400.webp 400w, /bilder/kacheln/stretchdeckel-600.webp 600w, /bilder/kacheln/stretchdeckel-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Frischhalte- und Alufolie</span></span>
 <span class="karte-name">Silikon-Stretchdeckel</span>
@@ -265,7 +269,7 @@
 <div class="kt-karte" id="zu-smarte-lampen" data-kt="smarte-lampen" data-id="smarte-lampen">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="smarte-lampen" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Smarte Lampen</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/smarte-lampen-400.webp 400w, /bilder/kacheln/smarte-lampen-600.webp 600w, /bilder/kacheln/smarte-lampen-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/smarte-lampen-400.webp 400w, /bilder/kacheln/smarte-lampen-600.webp 600w, /bilder/kacheln/smarte-lampen-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> im Dunkeln nach dem Schalter zu tasten</span></span>
 <span class="karte-name">Smarte Lampen</span>
@@ -277,19 +281,19 @@
 <div class="kt-karte" id="zu-kindle" data-kt="kindle" data-id="kindle">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="kindle" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, E-Reader</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/kindle-400.webp 400w, /bilder/kacheln/kindle-600.webp 600w, /bilder/kacheln/kindle-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/kindle-400.webp 400w, /bilder/kacheln/kindle-600.webp 600w, /bilder/kacheln/kindle-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> gedruckter Bücher</span></span>
 <span class="karte-name">E-Reader</span>
 <span class="karte-zeile">Tausende Bücher in einer Hand, jedes in Sekunden da.</span>
-<span class="karte-fuss"><span class="kt-wert kt-geld" data-wert="kindle"><span>ca. 55 € im Jahr</span></span><a class="mehr kt-ansehen" href="kindle" aria-label="E-Reader ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert kt-geld" data-wert="kindle"><span>ca.&nbsp;55&nbsp;€ im Jahr</span></span><a class="mehr kt-ansehen" href="kindle" aria-label="E-Reader ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-klimaanlage" data-kt="klimaanlage" data-id="klimaanlage">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="klimaanlage" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Klimaanlage</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/klimaanlage-400.webp 400w, /bilder/kacheln/klimaanlage-600.webp 600w, /bilder/kacheln/klimaanlage-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/klimaanlage-400.webp 400w, /bilder/kacheln/klimaanlage-600.webp 600w, /bilder/kacheln/klimaanlage-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Ventilator und heißem Schlafzimmer</span></span>
 <span class="karte-name">Klimaanlage</span>
@@ -305,47 +309,47 @@
 <div class="kt-karte" id="zu-akkusauger" data-kt="akkusauger" data-id="akkusauger">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="akkusauger" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Akku-Staubsauger</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/akkusauger-400.webp 400w, /bilder/kacheln/akkusauger-600.webp 600w, /bilder/kacheln/akkusauger-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/akkusauger-400.webp 400w, /bilder/kacheln/akkusauger-600.webp 600w, /bilder/kacheln/akkusauger-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Kabel und schwerem Sauger</span></span>
 <span class="karte-name">Akku-Staubsauger</span>
 <span class="karte-zeile">Von der Wand nehmen, saugen, zurückhängen.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="akkusauger"><span>ca. 15 Std. im Jahr</span></span><a class="mehr kt-ansehen" href="akkusauger" aria-label="Akku-Staubsauger ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="akkusauger"><span>ca.&nbsp;15&nbsp;Std. im Jahr</span></span><a class="mehr kt-ansehen" href="akkusauger" aria-label="Akku-Staubsauger ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-reinigungsbuerste" data-kt="reinigungsbuerste" data-id="reinigungsbuerste">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="reinigungsbuerste" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Elektrische Reinigungsbürste</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/reinigungsbuerste-400.webp 400w, /bilder/kacheln/reinigungsbuerste-600.webp 600w, /bilder/kacheln/reinigungsbuerste-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/reinigungsbuerste-400.webp 400w, /bilder/kacheln/reinigungsbuerste-600.webp 600w, /bilder/kacheln/reinigungsbuerste-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Schrubben von Hand</span></span>
 <span class="karte-name">Elektrische Reinigungsbürste</span>
 <span class="karte-zeile">Schrubbt für dich. Du stehst dabei aufrecht.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="reinigungsbuerste"><span>ca. 7 Std. im Jahr</span></span><a class="mehr kt-ansehen" href="reinigungsbuerste" aria-label="Elektrische Reinigungsbürste ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="reinigungsbuerste"><span>ca.&nbsp;7&nbsp;Std. im Jahr</span></span><a class="mehr kt-ansehen" href="reinigungsbuerste" aria-label="Elektrische Reinigungsbürste ansehen">Ansehen</a></span>
 </div>
 </div>
 </div>
 <div class="kt-karte" id="zu-kuechenmaschine" data-kt="kuechenmaschine" data-id="kuechenmaschine">
 <button type="button" class="kt-wahl kt-am-rand" data-wahl="kuechenmaschine" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="kt-plus" d="M8 3v10M3 8h10"></path><path class="kt-haken" d="M3 8.5l3 3 7-7"></path></svg><span class="kt-aus">Ins Zeitkonto</span><span class="kt-ein">Im Zeitkonto</span><span class="kt-wer">, Küchenmaschine zum Kneten und Rühren</span></button>
 <div class="karte">
-<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/kuechenmaschine-400.webp 400w, /bilder/kacheln/kuechenmaschine-600.webp 600w, /bilder/kacheln/kuechenmaschine-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
+<div class="karte-bild"><div class="v-bild"><img class="kachel-foto" data-srcset="/bilder/kacheln/kuechenmaschine-400.webp 400w, /bilder/kacheln/kuechenmaschine-600.webp 600w, /bilder/kacheln/kuechenmaschine-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async"></div></div>
 <div class="karte-text">
 <span class="statt"><span><b>Statt</b> Kneten von Hand</span></span>
 <span class="karte-name">Küchenmaschine zum Kneten und Rühren</span>
 <span class="karte-zeile">Knetet und rührt für dich. Deine Hände sind frei.</span>
-<span class="karte-fuss"><span class="kt-wert" data-wert="kuechenmaschine"><span>ca. 8 Std. im Jahr</span></span><a class="mehr kt-ansehen" href="kuechenmaschine" aria-label="Küchenmaschine zum Kneten und Rühren ansehen">Ansehen</a></span>
+<span class="karte-fuss"><span class="kt-wert" data-wert="kuechenmaschine"><span>ca.&nbsp;8&nbsp;Std. im Jahr</span></span><a class="mehr kt-ansehen" href="kuechenmaschine" aria-label="Küchenmaschine zum Kneten und Rühren ansehen">Ansehen</a></span>
 </div>
 </div>
 </div></div>
 </section>
 </div>
-<aside class="t1-seite" aria-label="Dein Zeitkonto"><div class="t1-fest">
+<aside class="t1-seite" id="t1-konto" aria-label="Dein Zeitkonto"><div class="t1-fest">
 <a class="kt-schau" href="saugroboter"><div class="v-bild"><div class="buehne standbild" aria-hidden="true"></div></div><span class="kt-schau-text"><span class="kt-schau-name">Saug- und Wischroboter</span><span class="kt-schau-wert">ca. 50 Std. im Jahr</span></span></a>
 <div class="kt-konto kt-korb">
 <h3 class="kt-korb-kopf" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg><span>Dein Zeitkonto</span><span class="kt-korb-zahl" data-k="n" hidden="">0</span><span class="kt-wer" data-k="anzahl">Noch kein Helfer gewählt</span></h3>
 <ul class="kt-korb-liste" data-k-liste=""></ul>
-<p class="kt-korb-leer" data-k-leer="">Noch leer. Tipp auf einen Helfer, dann landet er hier.</p>
+<p class="kt-korb-leer" data-k-leer=""><span class="nicht-handy">Noch leer. Tipp auf einen Helfer, dann landet er hier.</span><span class="nur-handy">Noch leer. Tipp bei einem Helfer auf das Plus, dann landet er hier.</span></p>
 <div class="kt-korb-summe">
 <p class="kt-korb-zeile"><span>Mehr Zeit im Jahr</span><strong data-k="std">0 Std.</strong></p>
 <p class="kt-korb-zeile"><span>Gespart im Jahr</span><strong data-k="eur">0 €</strong></p>
@@ -403,10 +407,10 @@
 </div>
 </footer><!--/vr--></div>
 
-<script src="einstellungen.js?v=20261226a" defer></script>
-<script src="produkte.js?v=20261226a" defer></script>
-<script src="rechner.js?v=20261226a" defer></script>
-<script src="videos.js?v=20261226a" defer></script>
-<script src="app.js?v=20261226a" defer></script>
+<script src="einstellungen.js?v=20261227a" defer></script>
+<script src="produkte.js?v=20261227a" defer></script>
+<script src="rechner.js?v=20261227a" defer></script>
+<script src="videos.js?v=20261227a" defer></script>
+<script src="app.js?v=20261227a" defer></script>
 </body>
 </html>

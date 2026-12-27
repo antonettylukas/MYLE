@@ -236,6 +236,12 @@ const UI_TEXTE = {
   "Im Zeitkonto mit dem Durchschnitt ({x}). Stellst du den Rechner um, zählen deine Zahlen.": "Dans votre compte-temps avec la moyenne ({x}). Si vous ajustez le calculateur, ce sont vos chiffres qui comptent.",
   "Im Zeitkonto sammelst du Helfer und siehst, wie viel Zeit und Geld im Jahr zusammenkommt.": "Dans le compte-temps, vous réunissez des appareils et voyez combien de temps et d’argent cela représente sur un an.",
   "Nimmst du ihn ins Zeitkonto, zählen deine Zahlen von hier.": "Si vous l’ajoutez au compte-temps, ce sont vos chiffres d’ici qui comptent.",
+  // Reiter der Startseite am Handy (27.12.2026)
+  "Helfer und Zeitkonto": "Appareils et compte-temps",
+  "Helfer": "Appareils",
+  "Zeitkonto": "Compte-temps",
+  "Noch leer. Tipp bei einem Helfer auf das Plus, dann landet er hier.": "Encore vide. Touchez le signe plus à côté d’un appareil pour l’ajouter ici.",
+  "Dein Zeitkonto ist noch leer. Auf der Startseite tippst du bei einem Helfer auf das Plus, dann steht er hier.": "Votre compte-temps est encore vide. Sur la page d’accueil, touchez le signe plus à côté d’un appareil et il apparaîtra ici.",
   // Schalter Hell/Dunkel (15.11.2026)
   "Dunkles Design": "Mode sombre",
   // Rechner-Übersicht und Haushalts-Check (29.11.2026)

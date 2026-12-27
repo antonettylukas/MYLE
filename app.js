@@ -661,7 +661,7 @@
       <div class="kt-konto kt-korb${cls ? " " + cls : ""}">
         <h3 class="kt-korb-kopf" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>${t("Dein Zeitkonto", "Your time account")}</span><span class="kt-korb-zahl" data-k="n"></span><span class="kt-wer" data-k="anzahl"></span></h3>
         <ul class="kt-korb-liste" data-k-liste></ul>
-        <p class="kt-korb-leer" data-k-leer>${t("Noch leer. Tipp auf einen Helfer, dann landet er hier.", "Still empty. Tap a helper to add it here.")}</p>
+        <p class="kt-korb-leer" data-k-leer><span class="nicht-handy">${t("Noch leer. Tipp auf einen Helfer, dann landet er hier.", "Still empty. Tap a helper to add it here.")}</span><span class="nur-handy">${t("Noch leer. Tipp bei einem Helfer auf das Plus, dann landet er hier.", "Still empty. Tap the plus next to a helper to add it here.")}</span></p>
         <div class="kt-korb-summe">
           <p class="kt-korb-zeile"><span>${t("Mehr Zeit im Jahr", "More time a year")}</span><strong data-k="std"></strong></p>
           <p class="kt-korb-zeile"><span>${t("Gespart im Jahr", "Saved a year")}</span><strong data-k="eur"></strong></p>
@@ -766,9 +766,11 @@
   }
 
   // Startseite: links die Tageszeiten mit ihren Helfern, rechts (am PC) bleibt das Zeitkonto stehen, darüber das Video des
-  // Helfers unter der Maus. Am Handy ist jede Tageszeit eine Reihe zum Wischen, das Konto steht als Leiste am unteren Rand.
+  // Helfers unter der Maus. Am Tablet steht das Konto als Leiste am unteren Rand. Am Handy (bis 640 px) gibt es zwei Reiter:
+  // „Helfer“ als flache Liste und „Zeitkonto“ mit dem Konto (Lukas 27.12.2026).
   function baueTagUndKonto(ziel) {
     const K = zeitkonto(), P = K.P;
+    const handy = window.matchMedia && matchMedia("(max-width: 640px)"), istHandy = () => !!(handy && handy.matches);
     const TAG = tageszeiten();
     const drin = new Set(TAG.flatMap(z => z.ids));
     TAG[TAG.length - 1].ids.push(...PRODUKTE.map(p => p.id).filter(id => !drin.has(id)));
@@ -778,13 +780,14 @@
       : `<span class="cat">${esc(p.kategorie)}</span>`;
     // Standbilder erst als leerer Rahmen; gebaut werden sie, wenn ihre Tageszeit in die Nähe des Bildschirms kommt (unten)
     // Gemalte Kachelbilder (Lukas hat sie am 16.11. pro Helfer ausgewählt). Neuer Helfer ohne Bild: Standbild aus dem Video.
-    // Das Video läuft am Handy weiterhin im Bild (darüber), am PC über dem Konto.
+    // Das Video läuft am Tablet im Bild (darüber), am PC über dem Konto. Am Handy sind die Bilder dafür zu klein.
     const kachelbild = p => KACHELBILDER.has(p.id)
-      ? `<img class="kachel-foto" data-srcset="/bilder/kacheln/${esc(p.id)}-400.webp 400w, /bilder/kacheln/${esc(p.id)}-600.webp 600w, /bilder/kacheln/${esc(p.id)}-800.webp 800w" sizes="(max-width: 640px) calc(84vw - 22px), (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async">`
+      ? `<img class="kachel-foto" data-srcset="/bilder/kacheln/${esc(p.id)}-400.webp 400w, /bilder/kacheln/${esc(p.id)}-600.webp 600w, /bilder/kacheln/${esc(p.id)}-800.webp 800w" sizes="(max-width: 640px) 104px, (max-width: 999px) 45vw, 340px" width="400" height="225" alt="" loading="lazy" decoding="async">`
       : "";
     const bild = p => `<div class="v-bild">${kachelbild(p) || (p.bild ? `<img src="${esc(p.bild)}" alt="${esc(p.name)}" loading="lazy">`
       : HAT_VIDEOS && VIDEOS[p.video] ? `<div class="buehne standbild" aria-hidden="true"></div>` : standbild(p))}</div>`;
     // Ein Klick irgendwo auf die Kachel nimmt den Helfer ins Konto. Der Knopf sitzt auf dem oberen Rand, „Ansehen“ öffnet die Seite.
+    // Am Handy umgekehrt (nur CSS): „Ansehen“ liegt über der ganzen Zeile, ins Konto geht es mit dem runden Plus daneben.
     const kachel = p => `
       <div class="kt-karte" id="zu-${esc(p.id)}" data-kt="${esc(p.id)}" data-id="${esc(p.id)}">
         ${K.knopf(p.id, "kt-am-rand")}
@@ -799,18 +802,22 @@
         </div>
       </div>`;
     ziel.innerHTML = `
-      <div class="t1-tag">${TAG.map((z, i) => ({ z, i, ps: z.ids.map(P).filter(Boolean) })).filter(x => x.ps.length).map(({ z, i, ps }) => `
+      <div class="t1-reiter" role="tablist" aria-label="${t("Helfer und Zeitkonto", "Helpers and time account")}">
+        <button type="button" role="tab" id="t1-reiter-helfer" aria-controls="t1-liste" aria-selected="true" data-reiter="helfer">${t("Helfer", "Helpers")}</button>
+        <button type="button" role="tab" id="t1-reiter-konto" aria-controls="t1-konto" aria-selected="false" tabindex="-1" data-reiter="konto">${t("Zeitkonto", "Time account")}<span class="t1-reiter-zahl" data-k="n" aria-hidden="true" hidden></span><span class="kt-wer">, <span data-k="anzahl"></span></span></button>
+      </div>
+      <div class="t1-tag" id="t1-liste">${TAG.map((z, i) => ({ z, i, ps: z.ids.map(P).filter(Boolean) })).filter(x => x.ps.length).map(({ z, i, ps }) => `
         <section class="t1-band tz-${i + 1}" aria-labelledby="t1-${z.id}">
           <div class="t1-zeit">${tzIcon(z.id)}<div><h3 id="t1-${z.id}">${esc(z.name)}</h3><p>${esc(z.text)}</p></div></div>
           <div class="t1-karten">${ps.map(kachel).join("")}</div>
         </section>`).join("")}
       </div>
-      <aside class="t1-seite" aria-label="${t("Dein Zeitkonto", "Your time account")}"><div class="t1-fest">
+      <aside class="t1-seite" id="t1-konto" aria-label="${t("Dein Zeitkonto", "Your time account")}"><div class="t1-fest">
         <a class="kt-schau" href="saugroboter"><div class="v-bild"></div><span class="kt-schau-text"><span class="kt-schau-name"></span><span class="kt-schau-wert"></span></span></a>
         ${kontoKarte()}
       </div></aside>`;
-    // Standbilder einer Tageszeit bauen, sobald sie in die Nähe des Bildschirms kommt, die ganze Reihe auf einmal (so kommt
-    // beim Wischen am Handy nichts nach). Alle 19 gleich beim Laden zu bauen hielt das Handy spürbar auf.
+    // Standbilder einer Tageszeit bauen, sobald sie in die Nähe des Bildschirms kommt, die ganze Reihe auf einmal.
+    // Alle 19 gleich beim Laden zu bauen hielt das Handy spürbar auf.
     // Die Kachelbilder bekommen ihre Quelle auch erst hier (sonst lädt der Browser am Handy fast alle 19 auf einmal)
     const fuelle = band => {
       band.querySelectorAll("img.kachel-foto[data-srcset]").forEach(i => { i.srcset = i.dataset.srcset; i.removeAttribute("data-srcset"); });
@@ -826,7 +833,7 @@
       baender.forEach(b => io.observe(b));
     } else baender.forEach(fuelle);
 
-    // Alles, was vom Konto abhängt, neu zeichnen (auch die Leiste am Handy)
+    // Alles, was vom Konto abhängt, neu zeichnen (auch die Leiste am Tablet)
     const bereiche = () => [ziel, document.querySelector(".kt-leiste")].filter(Boolean);
     function zeigen() {
       const s = K.summe();
@@ -847,16 +854,18 @@
       ziel.querySelectorAll("[data-wert]").forEach(el => {
         const id = el.dataset.wert, a = K.art(id);
         el.className = "kt-wert" + (a === "geld" ? " kt-geld" : a === "muehe" ? " kt-muehe" : "");
-        el.innerHTML = `<span>${esc(K.wertText(id))}</span>${K.eigen(id) ? `<span class="kt-eigen">${t("deine Zahlen", "your numbers")}</span>` : ""}`;
+        // Zahl und Einheit bleiben in der schmalen Liste am Handy zusammen: „ca. 50 Std.“ und „+ 35 €“ brechen nicht mitten durch
+        el.innerHTML = `<span>${esc(K.wertText(id)).replace(/(\d|\+|ca\.) (?=\d|€|h\b|Std\.)/g, "$1\u00a0")}</span>${K.eigen(id) ? `<span class="kt-eigen">${t("deine Zahlen", "your numbers")}</span>` : ""}`;
       });
     }
     K.beiAenderung(zeigen);
-    // Klick auf den Knopf oder irgendwo auf die Kachel: Helfer rein oder raus. Nur „Ansehen“ (ein Link) öffnet die Seite des Helfers.
+    // Klick auf den Knopf oder irgendwo auf die Kachel: Helfer rein oder raus. Nur „Ansehen“ (ein Link) öffnet die Seite des Helfers;
+    // am Handy liegt dieser Link über der ganzen Zeile.
     const klick = ev => {
       const el = ev.target;
       if (!el.closest) return;
       const b = el.closest("[data-wahl]");
-      if (b) { ev.preventDefault(); K.setze(b.dataset.wahl, !K.hat(b.dataset.wahl)); K.hupf(b); return; }
+      if (b) { ev.preventDefault(); K.setze(b.dataset.wahl, !K.hat(b.dataset.wahl)); K.hupf(b); if (istHandy()) K.hupf(reiter.querySelector(".t1-reiter-zahl")); return; }
       const weg = el.closest("[data-korb-weg]");
       if (weg) {
         // Danach den Fokus auf die Zeile an gleicher Stelle setzen (oder auf den Kopf, wenn die Liste leer ist)
@@ -871,14 +880,50 @@
       if (el.closest("[data-k-leeren]")) { K.leeren(); return; }
       if (el.closest("a, button, input, label, summary, select, textarea")) return;
       const k = el.closest(".kt-karte[data-kt]");
-      if (!k || ev.detail > 1) return; // Doppelklick zählt nur einmal
+      if (!k || ev.detail > 1 || istHandy()) return; // Doppelklick zählt nur einmal
       K.setze(k.dataset.kt, !K.hat(k.dataset.kt));
       K.hupf(k.querySelector("[data-wahl]"));
     };
     ziel.addEventListener("click", klick);
 
-    // Videos: Mit Maus läuft das Video des Helfers unter der Maus über dem Konto. Ohne Maus (Handy) läuft das Video der
+    // Am Handy zwei Reiter (Lukas 27.12.2026): „Helfer“ (Vorgabe) und „Zeitkonto“. Sie bleiben beim Scrollen oben stehen, so sieht
+    // man immer, wie viele Helfer im Konto sind. Am Tablet und PC sind sie ausgeblendet (CSS), dort ist beides zu sehen.
+    const reiter = ziel.querySelector(".t1-reiter"), reiterKnoepfe = [...reiter.querySelectorAll("[data-reiter]")];
+    function zeigeReiter(name) {
+      ziel.dataset.reiter = name;
+      reiterKnoepfe.forEach(b => { const an = b.dataset.reiter === name; b.setAttribute("aria-selected", String(an)); b.tabIndex = an ? 0 : -1; });
+    }
+    let listeStelle = 0; // wo man in der Liste war: Zurück auf „Helfer“ geht es dort weiter
+    function wechsleReiter(name) {
+      if (ziel.dataset.reiter === name) return;
+      const anfang = ziel.getBoundingClientRect().top + scrollY, unten = scrollY > anfang;
+      if (name === "konto") listeStelle = scrollY;
+      zeigeReiter(name);
+      if (name === "helfer" && listeStelle > anfang) scrollTo({ top: listeStelle, behavior: "instant" });
+      else if (unten) scrollTo({ top: anfang, behavior: "instant" });
+    }
+    reiter.addEventListener("click", ev => { const b = ev.target.closest("[data-reiter]"); if (b) wechsleReiter(b.dataset.reiter); });
+    reiter.addEventListener("keydown", ev => {
+      if (ev.key !== "ArrowLeft" && ev.key !== "ArrowRight") return;
+      ev.preventDefault();
+      wechsleReiter(ziel.dataset.reiter === "helfer" ? "konto" : "helfer");
+      reiterKnoepfe.find(b => b.dataset.reiter === ziel.dataset.reiter).focus({ preventScroll: true });
+    });
+    // Eine Zeile im Konto führt zum Helfer in der Liste: dafür zurück auf „Helfer“, den Sprung macht der Link selbst
+    ziel.addEventListener("click", ev => { if (ev.target.closest && ev.target.closest(".kt-korb-link")) zeigeReiter("helfer"); });
+    // Für Vorleser sind Liste und Konto nur am Handy die Felder zu den Reitern
+    const reiterRollen = () => [["#t1-liste", "t1-reiter-helfer"], ["#t1-konto", "t1-reiter-konto"]].forEach(([feld, id]) => {
+      const el = ziel.querySelector(feld);
+      if (istHandy()) { el.setAttribute("role", "tabpanel"); el.setAttribute("aria-labelledby", id); }
+      else { el.removeAttribute("role"); el.removeAttribute("aria-labelledby"); }
+    });
+    zeigeReiter("helfer");
+    reiterRollen();
+    if (handy && handy.addEventListener) handy.addEventListener("change", reiterRollen);
+
+    // Videos: Mit Maus läuft das Video des Helfers unter der Maus über dem Konto. Ohne Maus (Tablet) läuft das Video der
     // Kachel, die ganz zu sehen ist und der Bildschirmmitte am nächsten steht, nach kurzer Pause in ihrem Bild.
+    // Am Handy ist die Liste flach, da bleiben die Bilder stehen (Lukas 27.12.2026).
     let film = null;
     function filmStart(bildEl, p) {
       if (film && film.bildEl === bildEl) return;
@@ -938,7 +983,7 @@
         geplant = false;
         let best = null, bd = 1e9;
         const mitte = innerHeight * 0.5;
-        ziel.querySelectorAll(".kt-karte").forEach(k => {
+        if (!istHandy()) ziel.querySelectorAll(".kt-karte").forEach(k => {
           const r = bildVon(k).getBoundingClientRect();
           if (!r.width || r.top < 70 || r.bottom > innerHeight - 8 || r.left < -4 || r.right > innerWidth + 4) return;
           const d = Math.abs(r.top + r.height / 2 - mitte) - (k === jetzt ? 40 : 0);
@@ -951,16 +996,16 @@
       const bald = () => { if (!geplant) { geplant = true; requestAnimationFrame(waehle); } };
       addEventListener("scroll", bald, { passive: true });
       addEventListener("resize", bald);
-      ziel.addEventListener("scroll", bald, { passive: true, capture: true }); // Reihen zum Wischen
       bald();
     }
     ziel.addEventListener("focusin", ev => { const k = ev.target.closest(".kt-karte"); if (k) zeigeSchau(k.dataset.id); });
     zeigeSchau(K.ids()[0] || "saugroboter");
 
-    // Am Handy: das Konto als schmale Leiste am unteren Rand, solange man bei den Tageszeiten ist. Tippen klappt es auf.
+    // Am Tablet: das Konto als schmale Leiste am unteren Rand, solange man bei den Tageszeiten ist. Tippen klappt es auf.
+    // Am Handy blendet CSS sie aus, dort hat das Konto seinen Reiter.
     // Steht die ganze Konto-Kachel gerade sichtbar auf der Seite, macht die Leiste Platz (sonst stünde es doppelt da).
     const l = document.createElement("div");
-    l.className = "kt-leiste";
+    l.className = "kt-leiste kt-start-leiste";
     l.innerHTML = `
       <div class="kt-blatt" id="kt-blatt" hidden>${kontoKarte("kt-im-blatt")}</div>
       <button type="button" class="kt-leiste-knopf" aria-expanded="false" aria-controls="kt-blatt">
@@ -987,7 +1032,7 @@
       }, { threshold: [0, 0.5, 1], rootMargin: "0px 0px -90px 0px" });
       ziel.querySelectorAll(".kt-konto").forEach(k => io.observe(k));
     }
-    (ziel.closest(".helfer") || ziel).classList.add("kt-mit-leiste"); // am Handy Platz unter der letzten Reihe für die Leiste
+    (ziel.closest(".helfer") || ziel).classList.add("kt-mit-leiste"); // am Tablet Platz unter der letzten Reihe für die Leiste
     zeigen();
 
     // Zurück von einer Produktseite (#zu-<helfer>): Zur Kachel springt der Browser bzw. springeZumAnker, hier leuchtet sie kurz auf
@@ -1137,7 +1182,7 @@
         ziel.innerHTML = `<section class="wrap ks-kopf">
           <p class="ks-marke">${t("Dein Zeitkonto", "Your time account")}</p>
           <h1>${t("Deine Helfer im Überblick", "Your helpers at a glance")}</h1>
-          <p class="ks-intro">${t("Dein Zeitkonto ist noch leer. Auf der Startseite tippst du bei jedem Helfer auf „Ins Zeitkonto“, dann steht er hier.", "Your time account is still empty. On the home page, tap “Add to time account” on any helper and it will show up here.")}</p>
+          <p class="ks-intro"><span class="nicht-handy">${t("Dein Zeitkonto ist noch leer. Auf der Startseite tippst du bei jedem Helfer auf „Ins Zeitkonto“, dann steht er hier.", "Your time account is still empty. On the home page, tap “Add to time account” on any helper and it will show up here.")}</span><span class="nur-handy">${t("Dein Zeitkonto ist noch leer. Auf der Startseite tippst du bei einem Helfer auf das Plus, dann steht er hier.", "Your time account is still empty. On the home page, tap the plus next to a helper and it will show up here.")}</span></p>
           <p><a class="ks-modell" href="./#helfer">${t("Zu den Helfern", "See the helpers")}</a></p>
           <p class="ks-mehr"><a href="haushalts-check">${t("Oder mach den Haushalts-Check: fünf kurze Fragen", "Or take the household check: five short questions")}</a></p>
         </section>`;

@@ -236,6 +236,12 @@ const UI_TEXTE = {
   "Im Zeitkonto mit dem Durchschnitt ({x}). Stellst du den Rechner um, zählen deine Zahlen.": "Nel conto del tempo con la media ({x}). Se cambi il calcolatore, contano i tuoi numeri.",
   "Im Zeitkonto sammelst du Helfer und siehst, wie viel Zeit und Geld im Jahr zusammenkommt.": "Nel conto del tempo raccogli apparecchi e vedi quanto tempo e denaro mettono insieme in un anno.",
   "Nimmst du ihn ins Zeitkonto, zählen deine Zahlen von hier.": "Se lo aggiungi al conto del tempo, contano i tuoi numeri di qui.",
+  // Reiter der Startseite am Handy (27.12.2026)
+  "Helfer und Zeitkonto": "Apparecchi e conto del tempo",
+  "Helfer": "Apparecchi",
+  "Zeitkonto": "Conto del tempo",
+  "Noch leer. Tipp bei einem Helfer auf das Plus, dann landet er hier.": "Ancora vuoto. Tocca il segno più accanto a un apparecchio per aggiungerlo qui.",
+  "Dein Zeitkonto ist noch leer. Auf der Startseite tippst du bei einem Helfer auf das Plus, dann steht er hier.": "Il tuo conto del tempo è ancora vuoto. Nella pagina iniziale tocca il segno più accanto a un apparecchio e comparirà qui.",
   // Schalter Hell/Dunkel (15.11.2026)
   "Dunkles Design": "Modalità scura",
   // Rechner-Übersicht und Haushalts-Check (29.11.2026)
