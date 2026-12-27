@@ -1491,7 +1491,7 @@
           ${p.rechner ? `<a class="text-link" href="${esc(p.id)}#rechner">${t("Für deinen Haushalt ausrechnen", "Work it out for your household")}</a>` : ""}
         </div>
       </aside>` : "";
-    ziel.innerHTML = `${krume}
+    setzeInhalt(ziel, `${krume}
       <article class="wrap ratgeber-text">
         <span class="eyebrow">${t("Ratgeber", "Guide")}</span>
         <h1>${esc(r.frage)}</h1>
@@ -1525,7 +1525,7 @@
       </section>` : ""}
       ${quellenAbschnitt(r.quellen, t("Auf diese Tests und Seiten stütze ich mich in diesem Ratgeber.", "This guide is based on these tests and pages."))}
       ${ratgeberListe(R.filter(x => x.id !== r.id), t("Weitere Ratgeber", "More guides"))}
-      <section class="wrap p-block" id="newsletter"><div data-newsletter></div></section>`;
+      <section class="wrap p-block" id="newsletter"><div data-newsletter></div></section>`, ".ratgeber-text");
   }
   function ratgeberListe(R, titel, mitH1, id) {
     if (!R.length) return "";
@@ -1552,6 +1552,25 @@
     ziel.innerHTML = `<nav class="wrap brotkrumen" aria-label="${t("Brotkrumen", "Breadcrumb")}"><a href="./#helfer">${t("Alle Helfer", "All helpers")}</a><span aria-hidden="true">/</span><span>${t("Ratgeber", "Guides")}</span></nav>
       ${ratgeberListe(R, t("Ehrliche Antworten auf die Frage: Lohnt sich das?", "Honest answers to the question: is it worth it?"), true)}
       <section class="wrap p-block" id="newsletter"><div data-newsletter></div></section>`;
+  }
+
+  // Seite füllen, ohne den vorgerenderten Haupttext (sel) wegzunehmen: Ist er gleich, bleibt er stehen und nur alles darum herum wird
+  // neu gebaut. Sonst malt der Browser den schon sichtbaren Text ein zweites Mal, und die Seite gilt erst dann als geladen (Lighthouse,
+  // 27.12.2026). Weicht der Text ab oder fehlt er, wird wie immer alles neu gebaut.
+  function setzeInhalt(ziel, html, sel) {
+    const vorlage = document.createElement("template");
+    vorlage.innerHTML = html;
+    let alt = ziel.querySelector(sel), neu = vorlage.content.querySelector(sel);
+    const text = el => { const k = el.cloneNode(true); k.querySelectorAll(".kt-p-kopf").forEach(x => x.remove()); return k.outerHTML.replace(/\s+/g, " "); };
+    if (!alt || !neu || text(alt) !== text(neu)) { ziel.innerHTML = html; return; }
+    alt.querySelectorAll(".kt-p-kopf").forEach(x => x.remove()); // kommt aus dem Zeitkonto und wird gleich neu eingesetzt
+    for (;; alt = alt.parentNode, neu = neu.parentNode) {
+      const rest = [...neu.parentNode.childNodes], i = rest.indexOf(neu);
+      [...alt.parentNode.childNodes].forEach(x => { if (x !== alt) x.remove(); });
+      alt.before(...rest.slice(0, i));
+      alt.after(...rest.slice(i + 1));
+      if (alt.parentNode === ziel) return;
+    }
   }
 
   // ---------- Produktseite ----------
@@ -1735,8 +1754,8 @@
 
     const ratgeberBlock = ratgeberListe(passendeRatgeber, t("Passende Ratgeber", "Related guides"), false, "ratgeber");
 
-    ziel.innerHTML = hero + sprung + erfBlock + muehBlock + modellBlock + rechnerBlock + umrechnerBlock + fragenBlock + ratgeberBlock + quellenBlock + weitere +
-      `<section class="wrap p-block" id="newsletter"><div data-newsletter></div></section>`;
+    setzeInhalt(ziel, hero + sprung + erfBlock + muehBlock + modellBlock + rechnerBlock + umrechnerBlock + fragenBlock + ratgeberBlock + quellenBlock + weitere +
+      `<section class="wrap p-block" id="newsletter"><div data-newsletter></div></section>`, ".p-hero-text");
 
     if (video) baueVideo(p, video, ziel.querySelector("[data-video]"));
     // Umrechner Backofen -> Airfryer: 20 Grad weniger, ein Fünftel kürzer
