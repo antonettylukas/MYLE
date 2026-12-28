@@ -188,6 +188,7 @@
     "Bomann TSG 7405": "bomann-tsg-7405",
     "Bomann TSG 5702": "bomann-tsg-5702",
     "Kedoyoy 8-in-1 Akku-Reinigungsbürste": "kedoyoy-8-in-1",
+    "Kedoyoy 8-in-1 cordless cleaning brush": "kedoyoy-8-in-1",
     "Brosse de nettoyage sans fil Kedoyoy 8 en 1": "kedoyoy-8-in-1",
     "Spazzola elettrica a batteria Kedoyoy 8 in 1": "kedoyoy-8-in-1",
     "Yum Asia Tsuki Mini": "yum-asia-tsuki-mini",
@@ -209,20 +210,97 @@
     "Bosch Serie 6 (WNG25401GB)": "bosch-serie-6-wng25401gb",
     "Grohe Blue Fizz": "grohe-blue-fizz",
     "SodaStream Crystal 3.0": "sodastream-crystal-3-0",
-    "Laifen Wave Pro": "laifen-wave-pro"
+    "Laifen Wave Pro": "laifen-wave-pro",
+    "Gorenje WD2PA1X64ADW/DE": "gorenje-wd2pa1x64adw",
+    "AEG Serie 9000 L9WEF80690": "aeg-serie-9000-l9wef80690",
+    "Cosori Dual Blaze TwinFry 10 L": "cosori-dual-blaze-twinfry-10-l",
+    "SALCAR TRV801W": "salcar-trv801w",
+    "Bosch Smart Home Heizkörper-Thermostat II [+M]": "bosch-smart-home-thermostat-ii-m",
+    "Homematic IP Evo": "homematic-ip-evo",
+    "Philips Hue Essential Starter-Set": "philips-hue-essential-starter-set",
+    "WiZ A60 E27 Tunable White & Color": "wiz-a60-e27-tunable-white-color",
+    "Philips Hue White & Color Ambiance E27 (per Bluetooth)": "philips-hue-white-color-ambiance-e27",
+    "Hansgrohe Pulsify Select S EcoSmart": "hansgrohe-pulsify-select-s-ecosmart",
+    "Grohe Vitalio SmartActive 130 Cube": "grohe-vitalio-smartactive-130-cube",
+    "Zendure SolarFlow 800 Plus": "zendure-solarflow-800-plus",
+    "Solakon ONE mit 900 Watt Modulen": "solakon-one-900-watt",
+    "Anker SOLIX Solarbank 3 Pro": "anker-solix-solarbank-3-pro",
+    "Bosch Unlimited 10 (BTS1042WAC)": "bosch-unlimited-10-bts1042wac",
+    "Gastroback Design Reiskocher (42507)": "gastroback-design-reiskocher-42507",
+    "Yum Asia Bamboo": "yum-asia-bamboo",
+    "De'Longhi Magnifica Start": "delonghi-magnifica-start",
+    "De'Longhi Eletta Explore Cold Brew": "delonghi-eletta-explore-cold-brew",
+    "Melitta Latticia OT": "melitta-latticia-ot",
+    "Siemens EQ500 TP516DX3": "siemens-eq500-tp516dx3",
+    "Nivona NICR 793": "nivona-nicr-793",
+    "Moulinex ClickChef (HF4568)": "moulinex-clickchef-hf4568",
+    "WMF Avantgarde": "wmf-avantgarde",
+    "Bosch Serie 2 (MUMS2EW00)": "bosch-serie-2-mums2ew00",
+    "Bosch Serie 6 (MUMS6ZS13D)": "bosch-serie-6-mums6zs13d",
+    "Mysoda Woody": "mysoda-woody",
+    "HOTO Electric Spin Scrubber": "hoto-electric-spin-scrubber",
+    "Stretchdeckel, 12 Stück rund": "stretchdeckel-12-rund",
+    "Lékué elastische Deckel, 3er-Set": "lekue-elastische-deckel-3er-set",
+    "Kindle (2026)": "kindle-2026",
+    "Kindle Colorsoft (2026)": "kindle-colorsoft-2026",
+    "Philips Sonicare 3100": "philips-sonicare-3100",
+    "Philips Sonicare Prestige 9900": "philips-sonicare-prestige-9900",
+    "Hisense WD5S1045BW": "hisense-wd5s1045bw",
+    "Bosch Smart Home Radiator Thermostat II [+M]": "bosch-smart-home-thermostat-ii-m",
+    "Philips Hue Essential starter set": "philips-hue-essential-starter-set",
+    "Philips Hue White & Color Ambiance E27 (by Bluetooth)": "philips-hue-white-color-ambiance-e27",
+    "Solakon ONE with 900-watt panels": "solakon-one-900-watt",
+    "Bosch Unlimited 10 (BBS1041GGB)": "bosch-unlimited-10-bbs1041ggb",
+    "Vicmayun cordless cleaning brush": "vicmayun-akku-reinigungsbuerste",
+    "Stretch lids, 12 pieces, round": "stretchdeckel-12-rund",
+    "Lékué stretch lids, set of 3": "lekue-elastische-deckel-3er-set",
+    "ECOVACS DEEBOT X12S OmniCyclone": "ecovacs-deebot-x12s-omnicyclone",
+    "Bosch Smart Home Thermostat de radiateur II [+M]": "bosch-smart-home-thermostat-ii-m",
+    "Kit de démarrage Philips Hue Essential": "philips-hue-essential-starter-set",
+    "Philips Hue White & Color Ambiance E27 (en Bluetooth)": "philips-hue-white-color-ambiance-e27",
+    "Solakon ONE avec panneaux de 900 watts": "solakon-one-900-watt",
+    "Bosch Unlimited 10 (BKS1041RHF)": "bosch-unlimited-10-bks1041rhf",
+    "Siemens EQ500 classic TP511E19": "siemens-eq500-classic-tp511e19",
+    "Couvercles extensibles, lot de 12 ronds": "stretchdeckel-12-rund",
+    "Couvercles élastiques Lékué, lot de 3": "lekue-elastische-deckel-3er-set",
+    "Bosch Smart Home Termostato per radiatori II [+M]": "bosch-smart-home-thermostat-ii-m",
+    "Ariston Mobis Plus 10": "ariston-mobis-plus-10",
+    "Bosch Cool 4000": "bosch-cool-4000",
+    "Kit di avvio Philips Hue Essential": "philips-hue-essential-starter-set",
+    "Philips Hue White & Color Ambiance E27 (via Bluetooth)": "philips-hue-white-color-ambiance-e27",
+    "Solakon ONE con pannelli da 900 watt": "solakon-one-900-watt",
+    "Nivona NICR 790": "nivona-nicr-790",
+    "Coperchi elastici, 12 pezzi rotondi": "stretchdeckel-12-rund",
+    "Coperchi elastici Lékué, set da 3": "lekue-elastische-deckel-3er-set"
   };
+  // Führt der Link in einer Sprache zu einer anderen Farbe oder Packung, zeigt diese Sprache ein eigenes Bild.
+  const MODELLBILDER_SPRACHE = {
+    en: {
+      "WiZ A60 E27 Tunable White & Color": "wiz-a60-e27-tunable-white-color-einzeln",
+      "Yum Asia Tsuki Mini": "yum-asia-tsuki-mini-grau"
+    },
+    fr: {
+      "WiZ A60 E27 Tunable White & Color": "wiz-a60-e27-tunable-white-color-einzeln"
+    },
+    it: {
+      "WiZ A60 E27 Tunable White & Color": "wiz-a60-e27-tunable-white-color-einzeln",
+      "Panasonic SR-DA152": "panasonic-sr-da152-weiss"
+    }
+  }; // Ende MODELLBILDER_SPRACHE
   // Noch nicht gemalt: Die Kachel bleibt so lange ohne Bild. Sind die drei Dateien da, den Eintrag hier streichen (pruefe.py prüft das).
   const MODELLBILDER_OFFEN = new Set([
     "cosori-turbo-tower-pro-smart", "cosori-dual-basket-8-5-l", "rowenta-x-force-flex-13-60-allergy", "bulelink-zenith-g10", "solakon-onlite-900-w",
-    "delonghi-magnifica-evo-next", "kindle-paperwhite-2026", "midea-portasplit", "moulinex-companion-xl-hf8401", "moulinex-companion-xl-hf8408f1",
-    "bosch-serie-4-mum58w20", "bosch-serie-6-mums6zm00g", "bosch-serie-4-mum58200", "bosch-serie-4-mum5xw20", "bomann-tsg-7405",
-    "bomann-tsg-5702", "kedoyoy-8-in-1", "yum-asia-tsuki-mini", "panasonic-sr-da152", "dreame-l40s-pro-ultra",
-    "ecovacs-deebot-t90s-pro-omni", "philips-hue-starter-set-bridge-pro", "duravit-3jet-110-minusflow", "stretchdeckel-set-12-rund-eckig", "fritz-smart-thermo-302",
-    "aqara-w600", "haier-i-pro-serie-7-plus-hwd100-bd14979u1", "bosch-serie-6-wng25401gb", "grohe-blue-fizz", "sodastream-crystal-3-0",
-    "laifen-wave-pro"
+    "midea-portasplit", "bosch-serie-6-mums6zm00g", "bosch-serie-4-mum58200", "kedoyoy-8-in-1", "dreame-l40s-pro-ultra",
+    "ecovacs-deebot-t90s-pro-omni", "philips-hue-starter-set-bridge-pro", "duravit-3jet-110-minusflow", "fritz-smart-thermo-302", "aqara-w600",
+    "haier-i-pro-serie-7-plus-hwd100-bd14979u1", "bosch-serie-6-wng25401gb"
   ]);
+  // Pfad des Bildes in der Sprache der Seite, leer solange es fehlt
+  function modellbildPfad(name) {
+    const datei = (MODELLBILDER_SPRACHE[SPRACHE] || {})[name] || MODELLBILDER[name];
+    return datei && !MODELLBILDER_OFFEN.has(datei) ? `/bilder/modelle/${datei}` : "";
+  }
   function modellbild(name, sizes) {
-    const datei = MODELLBILDER[name], d = datei && !MODELLBILDER_OFFEN.has(datei) && `/bilder/modelle/${datei}`;
+    const d = modellbildPfad(name);
     return d ? `<figure class="modell-bild"><img src="${d}-800.webp" srcset="${[400, 600, 800].map(w => `${d}-${w}.webp ${w}w`).join(", ")}" sizes="${sizes}" width="800" height="450" alt="${esc(t("Illustration: {name}", "Illustration: {name}", { name }))}" loading="lazy" decoding="async"><figcaption>${t("Illustration, kein Foto", "Illustration, not a photo")}</figcaption></figure>` : "";
   }
   // Ein Standbild aus dem Erklärvideo, solange es kein Foto gibt
@@ -1744,6 +1822,10 @@
         </div>
       </section>`;
 
+    // Bilder in den Karten nur, wenn alle Modelle der Seite eines haben: keine Reihen halb mit, halb ohne Bild.
+    // Kommt das letzte fehlende Bild dazu, schaltet sich die Seite von selbst frei.
+    const kartenbilder = gs.every(g => g.modelle.every(m => m.bild || modellbildPfad(m.name)));
+
     // Bei mehreren Gruppen (z. B. mit und ohne Wischen) schaltet man oben zwischen ihnen um.
     // Ist im Shop dieses Landes gerade kein Modell lieferbar (keinModell), steht hier nur die Hinweiskarte.
     const mitAlternativen = ms.some(m => m.alternativen && m.alternativen.length);
@@ -1759,7 +1841,7 @@
         ${gs.map((g, gi) => `
         <div class="gruppe" id="gruppe-${gi}" data-gruppe="${gi}"${gi > 0 ? " hidden" : ""}>
           ${mitGruppen && g.text ? `<p class="gruppe-text">${esc(g.text)}</p>` : ""}
-          <div class="modelle">${g.modelle.map((m, mi) => modellKarte(m, gi > 0 ? g.name : "", mi)).join("")}${gi === 0 && p.ohneTeuer ? leerKarte(p.ohneTeuer) : ""}</div>
+          <div class="modelle">${g.modelle.map((m, mi) => modellKarte(m, gi > 0 ? g.name : "", mi, kartenbilder)).join("")}${gi === 0 && p.ohneTeuer ? leerKarte(p.ohneTeuer) : ""}</div>
         </div>`).join("")}
         ${zubehoerBlock(p)}
       </section>` : p.keinModell ? `
@@ -1916,14 +1998,14 @@
       </article>`;
   }
 
-  function modellKarte(m, vorsilbe, nr = 0) {
+  function modellKarte(m, vorsilbe, nr = 0, mitBild = false) {
     const alt = (m.alternativen || []).filter(a => a && a.name);
     return `
       <article class="modell${m.empfohlen ? " empfohlen" : ""}" id="${slug((vorsilbe ? vorsilbe + " " : "") + m.stufe)}">
         ${m.empfohlen ? `<span class="modell-band">${t("Meine Empfehlung", "My recommendation")}</span>` : ""}
         <div class="modell-oben">
         <div class="modell-kopf"><span class="stufe stufe-${Math.min(nr, 2) + 1}">${esc(m.stufe)}</span></div>
-        ${m.bild ? foto(m.bild, m.name, "modell-foto") : modellbild(m.name, "(min-width: 1160px) 322px, (min-width: 900px) calc(33.3vw - 65px), (min-width: 612px) 538px, calc(100vw - 74px)")}
+        ${m.bild ? foto(m.bild, m.name, "modell-foto") : mitBild ? modellbild(m.name, "(min-width: 1160px) 322px, (min-width: 900px) calc(33.3vw - 65px), (min-width: 612px) 538px, calc(100vw - 74px)") : ""}
         <h3>${esc(m.name)}</h3>
         <ul class="haken-liste">${(m.punkte || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul>
         ${m.fuer ? `<p class="modell-fuer">${esc(m.fuer)}</p>` : ""}

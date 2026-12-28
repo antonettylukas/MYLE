@@ -58,6 +58,12 @@ for p in dateien(".js"):
 # Gemalte Modellbilder (app.js): Jedes Bild der Liste gibt es in drei Größen, außer es steht noch in MODELLBILDER_OFFEN
 app = lies("app.js")
 modelle = set(re.findall(r'": "([a-z0-9-]+)"', app.split("const MODELLBILDER = {")[1].split("};")[0]))
+# eigene Bilder einzelner Sprachen (andere Farbe oder Packung); der Modellname muss auch in MODELLBILDER stehen
+je_sprache = re.findall(r'"([^"]+)": "([a-z0-9-]+)"', app.split("const MODELLBILDER_SPRACHE = {")[1].split("// Ende MODELLBILDER_SPRACHE")[0])
+modelle |= {d for _, d in je_sprache}
+for n in sorted({n for n, _ in je_sprache}):
+    if f'"{n}": "' not in app.split("const MODELLBILDER = {")[1].split("};")[0]:
+        fehler.append(f"app.js: {n} steht in MODELLBILDER_SPRACHE, aber nicht in MODELLBILDER")
 offen = set(re.findall(r'"([a-z0-9-]+)"', app.split("const MODELLBILDER_OFFEN = new Set([")[1].split("]);")[0]))
 for m in sorted(offen - modelle):
     fehler.append(f"app.js: {m} steht in MODELLBILDER_OFFEN, aber nicht in MODELLBILDER")
