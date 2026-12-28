@@ -280,11 +280,13 @@
       "Yum Asia Tsuki Mini": "yum-asia-tsuki-mini-grau"
     },
     fr: {
-      "WiZ A60 E27 Tunable White & Color": "wiz-a60-e27-tunable-white-color-einzeln"
+      "WiZ A60 E27 Tunable White & Color": "wiz-a60-e27-tunable-white-color-einzeln",
+      "Cosori Dual Blaze TwinFry 10 L": "cosori-dual-blaze-twinfry-10-l-grau"
     },
     it: {
       "WiZ A60 E27 Tunable White & Color": "wiz-a60-e27-tunable-white-color-einzeln",
-      "Panasonic SR-DA152": "panasonic-sr-da152-weiss"
+      "Panasonic SR-DA152": "panasonic-sr-da152-weiss",
+      "Cosori Dual Blaze TwinFry 10 L": "cosori-dual-blaze-twinfry-10-l-grau"
     }
   }; // Ende MODELLBILDER_SPRACHE
   // Noch nicht gemalt: Die Kachel bleibt so lange ohne Bild. Sind die drei Dateien da, den Eintrag hier streichen (pruefe.py prüft das).
