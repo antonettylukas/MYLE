@@ -482,6 +482,19 @@ a { color: var(--accent); }
 .modell-hinweis .block-titel { font-size: 0.72rem; margin-bottom: 2px; }
 .modell-hinweis p { margin: 0; }
 .modell-knoepfe { display: flex; flex-direction: column; align-items: stretch; gap: 4px; margin-top: auto; padding-top: 4px; }
+.modell-oben { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+/* Gemaltes Bild in der Karte: so breit wie der Inhalt, der Hinweis kleiner als in der Empfehlungs-Kachel */
+.modell .modell-bild { margin: 0; max-width: none; }
+.modell .modell-bild figcaption { margin-top: 4px; font-size: 0.75rem; line-height: 1.3; }
+/* Karten mit Bild nebeneinander: Knöpfe und „Auch gut“ stehen in allen Karten auf gleicher Höhe */
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 900px) {
+    .modelle:has(.modell-bild) { row-gap: 0; }
+    .modelle:has(.modell-bild) > .modell { grid-row: span 3; }
+    .modelle:has(.modell-bild) > .modell:not(.modell-leer) { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; row-gap: 0; }
+    .modelle:has(.modell-bild) .modell-knoepfe, .modelle:has(.modell-bild) .alternativen { margin-top: 12px; }
+  }
+}
 /* "Auch gut": weitere Geräte derselben Preisklasse */
 .alternativen { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--line); padding-top: 12px; }
 .alt-titel { font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }

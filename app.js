@@ -168,6 +168,9 @@
     "ECOVACS DEEBOT T80 OMNI": "ecovacs-deebot-t80-omni",
     "MOVA Z60 Ultra Roller Complete": "mova-z60-ultra-roller-complete",
     "Dreame Aqua20 Pro Ultra Roller X Complete": "dreame-aqua20-pro-ultra-roller-x-complete",
+    "MOVA V50 Ultra Complete": "mova-v50-ultra-complete",
+    "Dreame X60 Pro Ultra Complete": "dreame-x60-pro-ultra-complete",
+    "Roborock Q10 S5+": "roborock-q10-s5-plus",
     "Cosori Turbo Tower Pro Smart": "cosori-turbo-tower-pro-smart",
     "Cosori Dual Basket 8,5 L": "cosori-dual-basket-8-5-l",
     "Rowenta X-Force Flex 13.60 Allergy": "rowenta-x-force-flex-13-60-allergy",
@@ -1918,12 +1921,14 @@
     return `
       <article class="modell${m.empfohlen ? " empfohlen" : ""}" id="${slug((vorsilbe ? vorsilbe + " " : "") + m.stufe)}">
         ${m.empfohlen ? `<span class="modell-band">${t("Meine Empfehlung", "My recommendation")}</span>` : ""}
+        <div class="modell-oben">
         <div class="modell-kopf"><span class="stufe stufe-${Math.min(nr, 2) + 1}">${esc(m.stufe)}</span></div>
-        ${foto(m.bild, m.name, "modell-foto")}
+        ${m.bild ? foto(m.bild, m.name, "modell-foto") : modellbild(m.name, "(min-width: 1160px) 322px, (min-width: 900px) calc(33.3vw - 65px), (min-width: 612px) 538px, calc(100vw - 74px)")}
         <h3>${esc(m.name)}</h3>
         <ul class="haken-liste">${(m.punkte || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul>
         ${m.fuer ? `<p class="modell-fuer">${esc(m.fuer)}</p>` : ""}
         ${m.hinweis ? `<div class="modell-hinweis"><span class="block-titel">${t("Ehrlich gesagt", "To be honest")}</span><p>${esc(m.hinweis)}</p></div>` : ""}
+        </div>
         <div class="modell-knoepfe">
           <a class="buy${m.empfohlen ? "" : " buy-zweit"}" href="${esc(partnerLink(m.link))}" target="_blank" rel="sponsored nofollow noopener">${PREIS_KNOPF}</a>
           ${mmKnopf(m.name)}
