@@ -55,6 +55,19 @@ for p in dateien(".js"):
             if not os.path.exists(ziel):
                 fehler.append(f"{p}: {ziel} fehlt")
 
+# Gemalte Modellbilder (app.js): Jedes Bild der Liste gibt es in drei Größen, außer es steht noch in MODELLBILDER_OFFEN
+app = lies("app.js")
+modelle = set(re.findall(r'": "([a-z0-9-]+)"', app.split("const MODELLBILDER = {")[1].split("};")[0]))
+offen = set(re.findall(r'"([a-z0-9-]+)"', app.split("const MODELLBILDER_OFFEN = new Set([")[1].split("]);")[0]))
+for m in sorted(offen - modelle):
+    fehler.append(f"app.js: {m} steht in MODELLBILDER_OFFEN, aber nicht in MODELLBILDER")
+for m in sorted(modelle):
+    da = [os.path.exists(f"bilder/modelle/{m}-{w}.webp") for w in (400, 600, 800)]
+    if m not in offen and not all(da):
+        fehler.append(f"app.js: Modellbild {m} fehlt unter bilder/modelle/ (400, 600 und 800)")
+    if m in offen and all(da):
+        fehler.append(f"app.js: Modellbild {m} ist da, steht aber noch in MODELLBILDER_OFFEN")
+
 # 3. Produkte: jedes Produkt hat seine Seite und jede Produktseite ihr Produkt, in jeder Sprache
 for s in SPRACHEN:
     ids = re.findall(r'^ {4}id: "([a-z0-9-]+)"', lies(s + "produkte.js"), re.M)

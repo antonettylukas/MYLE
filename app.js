@@ -161,15 +161,65 @@
   const KACHELBILDER = new Set(["saugroboter", "waschtrockner", "airfryer", "thermostate", "klimaanlage", "smarte-lampen", "sparduschkopf",
     "balkonkraftwerk", "akkusauger", "reiskocher", "kaffeevollautomat", "kuechenmaschine-kochfunktion", "kuechenmaschine", "wassersprudler",
     "mini-geschirrspueler", "reinigungsbuerste", "stretchdeckel", "kindle", "zahnbuerste"]);
-  // Modelle mit gemaltem Bild unter /bilder/modelle/<Datei>-400.webp, -600.webp und -800.webp, Schlüssel ist der Modellname
-  // (gilt in allen Sprachen). Frei gezeichnet, kein Herstellerfoto: Der Hinweis „Illustration, kein Foto“ gehört immer dazu.
+  // Modelle mit gemaltem Bild unter /bilder/modelle/<Datei>-400.webp, -600.webp und -800.webp, Schlüssel ist der Modellname.
+  // Heißt ein Gerät in den Sprachen verschieden, zeigen alle Namen auf dasselbe Bild. Frei gezeichnet, kein Herstellerfoto:
+  // Der Hinweis „Illustration, kein Foto“ gehört immer dazu.
   const MODELLBILDER = {
     "ECOVACS DEEBOT T80 OMNI": "ecovacs-deebot-t80-omni",
     "MOVA Z60 Ultra Roller Complete": "mova-z60-ultra-roller-complete",
-    "Dreame Aqua20 Pro Ultra Roller X Complete": "dreame-aqua20-pro-ultra-roller-x-complete"
+    "Dreame Aqua20 Pro Ultra Roller X Complete": "dreame-aqua20-pro-ultra-roller-x-complete",
+    "Cosori Turbo Tower Pro Smart": "cosori-turbo-tower-pro-smart",
+    "Cosori Dual Basket 8,5 L": "cosori-dual-basket-8-5-l",
+    "Rowenta X-Force Flex 13.60 Allergy": "rowenta-x-force-flex-13-60-allergy",
+    "Bulelink Zenith G10": "bulelink-zenith-g10",
+    "Solakon onLite 900 W": "solakon-onlite-900-w",
+    "De'Longhi Magnifica Evo Next": "delonghi-magnifica-evo-next",
+    "Kindle Paperwhite (2026)": "kindle-paperwhite-2026",
+    "Midea PortaSplit": "midea-portasplit",
+    "Moulinex Companion XL (HF8401)": "moulinex-companion-xl-hf8401",
+    "Moulinex Companion XL (HF8408F1)": "moulinex-companion-xl-hf8408f1",
+    "Bosch Serie 4 (MUM58W20)": "bosch-serie-4-mum58w20",
+    "Bosch Serie 6 (MUMS6ZM00G)": "bosch-serie-6-mums6zm00g",
+    "Bosch Serie 4 (MUM58200)": "bosch-serie-4-mum58200",
+    "Bosch Serie 4 (MUM5XW20)": "bosch-serie-4-mum5xw20",
+    "Bomann TSG 7405": "bomann-tsg-7405",
+    "Bomann TSG 5702": "bomann-tsg-5702",
+    "Kedoyoy 8-in-1 Akku-Reinigungsbürste": "kedoyoy-8-in-1",
+    "Brosse de nettoyage sans fil Kedoyoy 8 en 1": "kedoyoy-8-in-1",
+    "Spazzola elettrica a batteria Kedoyoy 8 in 1": "kedoyoy-8-in-1",
+    "Yum Asia Tsuki Mini": "yum-asia-tsuki-mini",
+    "Panasonic SR-DA152": "panasonic-sr-da152",
+    "Dreame L40s Pro Ultra": "dreame-l40s-pro-ultra",
+    "ECOVACS DEEBOT T90S PRO OMNI": "ecovacs-deebot-t90s-pro-omni",
+    "Philips Hue White & Color Ambiance Starter-Set mit Bridge Pro": "philips-hue-starter-set-bridge-pro",
+    "Philips Hue White & Color Ambiance starter set with Bridge Pro": "philips-hue-starter-set-bridge-pro",
+    "Kit de démarrage Philips Hue White & Color Ambiance avec Bridge Pro": "philips-hue-starter-set-bridge-pro",
+    "Kit di avvio Philips Hue White & Color Ambiance con Bridge Pro": "philips-hue-starter-set-bridge-pro",
+    "Duravit 3jet 110 MinusFlow": "duravit-3jet-110-minusflow",
+    "Stretchdeckel-Set, 12 Stück, rund und eckig": "stretchdeckel-set-12-rund-eckig",
+    "Stretch lid set, 12 pieces, round and square": "stretchdeckel-set-12-rund-eckig",
+    "Lot de 12 couvercles extensibles, ronds et carrés": "stretchdeckel-set-12-rund-eckig",
+    "Set di coperchi elastici, 12 pezzi, rotondi e quadrati": "stretchdeckel-set-12-rund-eckig",
+    "FRITZ!Smart Thermo 302": "fritz-smart-thermo-302",
+    "Aqara W600": "aqara-w600",
+    "Haier I-Pro Serie 7 Plus (HWD100-BD14979U1)": "haier-i-pro-serie-7-plus-hwd100-bd14979u1",
+    "Bosch Serie 6 (WNG25401GB)": "bosch-serie-6-wng25401gb",
+    "Grohe Blue Fizz": "grohe-blue-fizz",
+    "SodaStream Crystal 3.0": "sodastream-crystal-3-0",
+    "Laifen Wave Pro": "laifen-wave-pro"
   };
+  // Noch nicht gemalt: Die Kachel bleibt so lange ohne Bild. Sind die drei Dateien da, den Eintrag hier streichen (pruefe.py prüft das).
+  const MODELLBILDER_OFFEN = new Set([
+    "cosori-turbo-tower-pro-smart", "cosori-dual-basket-8-5-l", "rowenta-x-force-flex-13-60-allergy", "bulelink-zenith-g10", "solakon-onlite-900-w",
+    "delonghi-magnifica-evo-next", "kindle-paperwhite-2026", "midea-portasplit", "moulinex-companion-xl-hf8401", "moulinex-companion-xl-hf8408f1",
+    "bosch-serie-4-mum58w20", "bosch-serie-6-mums6zm00g", "bosch-serie-4-mum58200", "bosch-serie-4-mum5xw20", "bomann-tsg-7405",
+    "bomann-tsg-5702", "kedoyoy-8-in-1", "yum-asia-tsuki-mini", "panasonic-sr-da152", "dreame-l40s-pro-ultra",
+    "ecovacs-deebot-t90s-pro-omni", "philips-hue-starter-set-bridge-pro", "duravit-3jet-110-minusflow", "stretchdeckel-set-12-rund-eckig", "fritz-smart-thermo-302",
+    "aqara-w600", "haier-i-pro-serie-7-plus-hwd100-bd14979u1", "bosch-serie-6-wng25401gb", "grohe-blue-fizz", "sodastream-crystal-3-0",
+    "laifen-wave-pro"
+  ]);
   function modellbild(name, sizes) {
-    const d = MODELLBILDER[name] && `/bilder/modelle/${MODELLBILDER[name]}`;
+    const datei = MODELLBILDER[name], d = datei && !MODELLBILDER_OFFEN.has(datei) && `/bilder/modelle/${datei}`;
     return d ? `<figure class="modell-bild"><img src="${d}-800.webp" srcset="${[400, 600, 800].map(w => `${d}-${w}.webp ${w}w`).join(", ")}" sizes="${sizes}" width="800" height="450" alt="${esc(t("Illustration: {name}", "Illustration: {name}", { name }))}" loading="lazy" decoding="async"><figcaption>${t("Illustration, kein Foto", "Illustration, not a photo")}</figcaption></figure>` : "";
   }
   // Ein Standbild aus dem Erklärvideo, solange es kein Foto gibt
