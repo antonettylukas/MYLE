@@ -288,12 +288,7 @@
     }
   }; // Ende MODELLBILDER_SPRACHE
   // Noch nicht gemalt: Die Kachel bleibt so lange ohne Bild. Sind die drei Dateien da, den Eintrag hier streichen (pruefe.py prüft das).
-  const MODELLBILDER_OFFEN = new Set([
-    "cosori-turbo-tower-pro-smart", "cosori-dual-basket-8-5-l", "rowenta-x-force-flex-13-60-allergy", "bulelink-zenith-g10", "solakon-onlite-900-w",
-    "midea-portasplit", "bosch-serie-6-mums6zm00g", "bosch-serie-4-mum58200", "kedoyoy-8-in-1", "dreame-l40s-pro-ultra",
-    "ecovacs-deebot-t90s-pro-omni", "philips-hue-starter-set-bridge-pro", "duravit-3jet-110-minusflow", "fritz-smart-thermo-302", "aqara-w600",
-    "haier-i-pro-serie-7-plus-hwd100-bd14979u1", "bosch-serie-6-wng25401gb"
-  ]);
+  const MODELLBILDER_OFFEN = new Set([]);
   // Pfad des Bildes in der Sprache der Seite, leer solange es fehlt
   function modellbildPfad(name) {
     const datei = (MODELLBILDER_SPRACHE[SPRACHE] || {})[name] || MODELLBILDER[name];
