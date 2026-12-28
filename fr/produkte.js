@@ -1512,12 +1512,12 @@ const PRODUKTE = [
         name: "Mysoda Woody", preis: 65,
         punkte: [
           "Meilleur rapport qualité-prix chez Stiftung Warentest, l’organisme de tests consommateurs le plus connu d’Allemagne (bien, note 2,3, numéro 7/2025)",
-          "Une bouteille de gaz est fournie. Dans le test, elle a suffi pour environ 48 litres, plus qu’avec tout autre bon appareil",
+          "Dans le test, une bouteille de gaz a suffi pour environ 48 litres, plus qu’avec tout autre bon appareil",
           "Accepte les bouteilles de gaz à visser de nombreuses marques",
           "Boîtier en composite de bois renouvelable, selon le fabricant"
         ],
         fuer: "Pour débuter, si vous voulez commencer à petit prix et qu’un pétillant moyen vous suffit.",
-        hinweis: "Il gazéifie un peu moins fort que les appareils plus chers, seulement satisfaisant dans le test. La bouteille en plastique ne va pas au lave-vaisselle. Mysoda n’échange pas elle-même les bouteilles de gaz en Allemagne, vous prenez alors une bouteille à visser d’un autre fournisseur. Renseignez-vous d’abord en magasin : certains n’échangent que leur propre marque.",
+        hinweis: "Selon l’offre, la bouteille de gaz est fournie ou non : vérifiez avant d’acheter. Si elle manque, achetez-la à part et ajoutez-la au prix. Le Woody gazéifie un peu moins fort que les appareils plus chers, seulement satisfaisant dans le test. La bouteille en plastique ne va pas au lave-vaisselle. Mysoda n’échange pas elle-même les bouteilles de gaz en Allemagne, vous prenez alors une bouteille à visser d’un autre fournisseur. Renseignez-vous d’abord en magasin : certains n’échangent que leur propre marque.",
         link: amazon("mysoda woody wassersprudler", "mysoda woody")
       },
       {

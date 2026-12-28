@@ -1755,12 +1755,12 @@ const PRODUKTE = [
         name: "Mysoda Woody", preis: 65,
         punkte: [
           "Bei Stiftung Warentest Preis-Leistungs-Sieger (gut, Note 2,3, Heft 7/2025)",
-          "Ein Gaszylinder ist schon dabei. Er reichte im Test für rund 48 Liter, so viel wie bei keinem anderen guten Gerät",
+          "Ein Gaszylinder reichte im Test für rund 48 Liter, so viel wie bei keinem anderen guten Gerät",
           "Nimmt Schraubzylinder vieler Marken",
           "Gehäuse laut Hersteller aus nachwachsendem Holzverbundstoff"
         ],
         fuer: "Zum Einstieg, wenn du günstig anfangen willst und dir mittlerer Sprudel reicht.",
-        hinweis: "Er sprudelt etwas schwächer als die teureren Geräte, im Test nur befriedigend. Die Kunststoffflasche gehört nicht in die Spülmaschine. Mysoda selbst tauscht in Deutschland keine Zylinder, du nimmst dann einen Schraubzylinder eines anderen Anbieters. Frag vorher im Laden: Manche tauschen nur ihre eigene Marke.",
+        hinweis: "Ein Gaszylinder ist beim verlinkten Angebot nicht dabei. Kauf ihn extra und rechne ihn zum Preis dazu. Der Woody sprudelt etwas schwächer als die teureren Geräte, im Test nur befriedigend. Die Kunststoffflasche gehört nicht in die Spülmaschine. Mysoda selbst tauscht in Deutschland keine Zylinder, du nimmst dann einen Schraubzylinder eines anderen Anbieters. Frag vorher im Laden: Manche tauschen nur ihre eigene Marke.",
         link: amazon("mysoda woody wassersprudler")
       },
       {
