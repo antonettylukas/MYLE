@@ -161,6 +161,17 @@
   const KACHELBILDER = new Set(["saugroboter", "waschtrockner", "airfryer", "thermostate", "klimaanlage", "smarte-lampen", "sparduschkopf",
     "balkonkraftwerk", "akkusauger", "reiskocher", "kaffeevollautomat", "kuechenmaschine-kochfunktion", "kuechenmaschine", "wassersprudler",
     "mini-geschirrspueler", "reinigungsbuerste", "stretchdeckel", "kindle", "zahnbuerste"]);
+  // Modelle mit gemaltem Bild unter /bilder/modelle/<Datei>-400.webp, -600.webp und -800.webp, Schlüssel ist der Modellname
+  // (gilt in allen Sprachen). Frei gezeichnet, kein Herstellerfoto: Der Hinweis „Illustration, kein Foto“ gehört immer dazu.
+  const MODELLBILDER = {
+    "ECOVACS DEEBOT T80 OMNI": "ecovacs-deebot-t80-omni",
+    "MOVA Z60 Ultra Roller Complete": "mova-z60-ultra-roller-complete",
+    "Dreame Aqua20 Pro Ultra Roller X Complete": "dreame-aqua20-pro-ultra-roller-x-complete"
+  };
+  function modellbild(name, sizes) {
+    const d = MODELLBILDER[name] && `/bilder/modelle/${MODELLBILDER[name]}`;
+    return d ? `<figure class="modell-bild"><img src="${d}-800.webp" srcset="${[400, 600, 800].map(w => `${d}-${w}.webp ${w}w`).join(", ")}" sizes="${sizes}" width="800" height="450" alt="${esc(t("Illustration: {name}", "Illustration: {name}", { name }))}" loading="lazy" decoding="async"><figcaption>${t("Illustration, kein Foto", "Illustration, not a photo")}</figcaption></figure>` : "";
+  }
   // Ein Standbild aus dem Erklärvideo, solange es kein Foto gibt
   function standbild(p) {
     const v = HAT_VIDEOS && VIDEOS[p.video];
@@ -1619,6 +1630,7 @@
           ${empf ? `
           <div class="empf-box">
             <span class="empf-label">${t("Meine Empfehlung", "My recommendation")}</span>
+            ${modellbild(empf.name, "(max-width: 555px) calc(100vw - 76px), 480px")}
             <strong class="empf-name">${esc(empf.name)}</strong>
             <span class="price">${t("Preisklasse", "Price range")}${DOPPELPUNKT} ${esc(empf.stufe)}</span>
             <div class="empf-knoepfe">

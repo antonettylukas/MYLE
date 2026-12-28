@@ -357,6 +357,10 @@ a { color: var(--accent); }
 }
 .empf-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
 .empf-name { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.2; }
+/* Gemaltes Bild des Modells mit Hinweis darunter */
+.modell-bild { margin: 8px 0 4px; min-width: 0; max-width: 480px; }
+.modell-bild img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; background: var(--tile); }
+.modell-bild figcaption { margin-top: 5px; font-size: 0.8rem; color: var(--muted); }
 .empf-knoepfe { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 10px; }
 .price { font-size: 0.85rem; color: var(--muted); }
 .buy {

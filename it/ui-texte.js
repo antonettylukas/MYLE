@@ -6,6 +6,9 @@
 */
 
 const UI_TEXTE = {
+  // Gemaltes Bild des Modells (28.12.2026)
+  "Illustration: {name}": "Illustrazione: {name}",
+  "Illustration, kein Foto": "Illustrazione, non una foto",
   // Rundgang-Hinweis und Übersicht /konto (16.11. abends)
   "Zur Übersicht deiner Helfer": "Alla sintesi dei tuoi apparecchi",
   "zur Übersicht": "alla sintesi",
