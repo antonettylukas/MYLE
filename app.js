@@ -2246,24 +2246,37 @@
     // Statt Zahlen gehen auch Einträge wie { wert: 0.37, kurz: "DE", name: "Deutschland", zusatz: "…" }, z. B. der Strompreis pro Land.
     // Fährt man mit der Maus darüber (oder tippt darauf), zeigt eine kleine Sprechblase über dem Regler die Haushaltsgröße oder das Land
     const personen = i => i === 0 ? t("1 Person", "1 person") : i < 3 ? t("{n} Personen", "{n} people", { n: i + 1 }) : t("4 oder mehr Personen", "4 or more people");
-    // Liegen zwei Werte nah beieinander (unter 8 % der Skala), teilen sie sich eine Marke (z. B. "AT · CH"), damit sich nichts
-    // überdeckt und jede Marke auf dem Handy mindestens 24 px Platz zum Tippen hat
+    // Jede Haushaltsgröße hat ihre eigene Marke: 1, 2, 3 und 4+ (Lukas 30.12.2026). Vom 14.11. bis dahin teilten sich nahe Werte
+    // eine Marke („2 · 3“), das sah aus, als fehlten Durchschnittswerte. Nur gleiche Werte stehen zusammen (z. B. "AT · CH").
     const schnittMarken = f => {
       const marken = [];
       f.schnitt.forEach((v, i) => {
         const e = typeof v === "number"
           ? { wert: v, kurz: i < 3 ? String(i + 1) : "4+", name: personen(i), d: Number.isInteger(v) ? 0 : 1 }
           : { ...v, d: dezimalen(f.step) };
-        const m = marken.find(m => Math.abs(m[0].wert - e.wert) < (f.max - f.min) * 0.08);
+        const m = marken.find(m => Math.abs(m[0].wert - e.wert) < (f.max - f.min) * 0.01);
         if (m) m.push(e); else marken.push([e]);
       });
       return marken;
     };
-    const schnittHtml = (f, id) => !f.schnitt ? "" : `
-          <div class="schnitt" id="${id}-schnitt">${schnittMarken(f).map(m => {
+    // Der Strich steht genau beim Wert. Liegen Werte nah beieinander, rücken nur die Zahlen darunter so weit auseinander, dass jede
+    // mindestens 24 px Platz zum Tippen hat (sonst meldet die Qualitätsprüfung target-size). Das rechnet der Browser selbst aus
+    // (max/min in left), darum stimmt es bei jeder Breite.
+    const schnittHtml = (f, id) => {
+      if (!f.schnitt) return "";
+      const marken = schnittMarken(f).sort((a, b) => a[0].wert - b[0].wert).map(m => {
+        const kurz = m.map(e => e.kurz).join(" · "), p = ((m[0].wert - f.min) / (f.max - f.min)).toFixed(4);
+        return { m, kurz, p, platz: m.length > 1 ? 40 : 24, strich: `var(--daumen) / 2 + ${p} * (100% - var(--daumen))` };
+      });
+      const abstand = (a, b) => { let px = 0; for (let k = a; k < b; k++) px += (marken[k].platz + marken[k + 1].platz) / 2; return px; };
+      return `
+          <div class="schnitt" id="${id}-schnitt">${marken.map(({ m, kurz, p, strich }, i) => {
             const zeilen = m.map(e => [e.name, `${t("im Schnitt", "on average")} ${mitEinheit(e.wert, e.d, f.einheit)}${e.zusatz ? ` (${e.zusatz})` : ""}`]);
-            return `<button type="button" data-wert="${m[0].wert}" style="--p:${((m[0].wert - f.min) / (f.max - f.min)).toFixed(4)}" aria-label="${esc(m.map(e => e.kurz).join(" · ") + " – " + zeilen.map(z => `${z[0]}: ${z[1]}`).join(", "))}">${esc(m.map(e => e.kurz).join(" · "))}<span class="blase" aria-hidden="true">${zeilen.map(z => `<b>${esc(z[0])}</b>${esc(z[1])}`).join("")}</span></button>`;
+            const links = marken.slice(0, i + 1).map((x, j) => `${x.strich} + ${abstand(j, i)}px`).join(", ");
+            const rechts = marken.slice(i).map((x, j) => `${x.strich} - ${abstand(i, i + j)}px`).join(", ");
+            return `<button type="button" data-wert="${m[0].wert}" style="--p:${p};left:calc((max(${links}) + min(${rechts})) / 2)" aria-label="${esc(kurz + " – " + zeilen.map(z => `${z[0]}: ${z[1]}`).join(", "))}">${esc(kurz)}<span class="blase" aria-hidden="true">${zeilen.map(z => `<b>${esc(z[0])}</b>${esc(z[1])}`).join("")}</span></button><i style="left:calc(${strich})"></i>`;
           }).join("")}</div>`;
+    };
 
     const feldHtml = f => {
       const id = `${p.id}-${f.id}`;
@@ -2345,7 +2358,9 @@
         el.addEventListener("input", () => {
           w[f.id] = Number(el.value);
           neu(true);
-          if (leiste) blaseZeigen(leiste.querySelector("button.an"));
+          // Passen zwei Marken (z. B. 3,5 und 4 bei Schritten von 1), zählt die nähere
+          const weg = b => Math.abs(w[f.id] - Number(b.dataset.wert));
+          if (leiste) blaseZeigen([...leiste.querySelectorAll("button.an")].sort((a, b) => weg(a) - weg(b))[0]);
         });
         // Tipp auf einen Durchschnitt: Der Regler springt dorthin (auf seine Schrittweite gerundet)
         if (leiste) leiste.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
