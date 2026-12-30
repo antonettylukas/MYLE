@@ -2266,7 +2266,7 @@
       if (!f.schnitt) return "";
       const marken = schnittMarken(f).sort((a, b) => a[0].wert - b[0].wert).map(m => {
         const kurz = m.map(e => e.kurz).join(" · "), p = ((m[0].wert - f.min) / (f.max - f.min)).toFixed(4);
-        return { m, kurz, p, platz: m.length > 1 ? 40 : 24, strich: `var(--daumen) / 2 + ${p} * (100% - var(--daumen))` };
+        return { m, kurz, p, platz: [24, 40, 60][m.length - 1] || 72, strich: `var(--daumen) / 2 + ${p} * (100% - var(--daumen))` };
       });
       const abstand = (a, b) => { let px = 0; for (let k = a; k < b; k++) px += (marken[k].platz + marken[k + 1].platz) / 2; return px; };
       return `

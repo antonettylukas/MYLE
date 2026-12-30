@@ -365,7 +365,7 @@ const RECHNER = {
           { wert: "gemischt", label: "A bit of everything" },
           { wert: "braten", label: "Lots of fried food" }
         ] },
-      { id: "anzahl", label: "How often do you cook a hot meal?", min: 1, max: 14, step: 1, wert: 4, einheit: "× per week" }
+      { id: "anzahl", label: "How often do you cook a hot meal?", min: 1, max: 14, step: 1, wert: 4, einheit: "× per week", schnitt: [3, 4, 4, 4], schnittHinweis: "The numbers on the slider show the average by household size. For 2, 3 and 4 or more people it is the same." }
     ],
     berechne(w) {
       const PROFILE = {
@@ -401,7 +401,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "No test has measured how much time a food processor with cooking function saves. My estimate: with soups, sauces and risotto you save about 15 minutes per meal, because you don't have to chop or stand next to the pan. With mixed meals it's about 10 minutes. With lots of fried food only about 5, because searing is still better done in the frying pan. I have already subtracted the time for washing the mixing bowl, blade and lid. I don't include electricity: whether the machine uses more or less than your hob depends on the dish."
+    annahmen: "No test has measured how much time a food processor with cooking function saves. My estimate: with soups, sauces and risotto you save about 15 minutes per meal, because you don't have to chop or stand next to the pan. With mixed meals it's about 10 minutes. With lots of fried food only about 5, because searing is still better done in the frying pan. I have already subtracted the time for washing the mixing bowl, blade and lid. I don't include electricity: whether the machine uses more or less than your hob depends on the dish. The numbers on the slider are worked out from the German nutrition report 2023 (forsa for the Federal Ministry of Food): people living alone cook for themselves just over three times a week on average, and from two people upwards it's about four times. That's why 2, 3 and 4+ share one mark. A survey by the Max Rubner Institute (Germany, 2025) arrives at a similar figure across all households."
   },
 
   kneten: {
@@ -592,7 +592,7 @@ const RECHNER = {
           { wert: "nein", label: "No, a fixed charge or no charge" }
         ] },
       { id: "jetzt", label: "How much does your shower head let through now?", hinweis: "Let the shower run into a bucket for 30 seconds and multiply the litres by two.", min: 9, max: 20, step: 0.5, wert: 12, einheit: "litres per minute" },
-      { id: "duschen", label: "How many showers are taken in your home per week?", hinweis: "Everyone together: if two people shower four times each, that's 8.", min: 1, max: 35, step: 1, wert: 8, einheit: "× per week" },
+      { id: "duschen", label: "How many showers are taken in your home per week?", hinweis: "Everyone together: if two people shower four times each, that's 8.", min: 1, max: 35, step: 1, wert: 8, einheit: "× per week", schnitt: [5, 9, 14, 18] },
       { id: "minuten", label: "How long does the water run when showering?", hinweis: "Typically 5 to 10 minutes (surveys in Germany and Switzerland).", min: 2, max: 15, step: 1, wert: 8, einheit: "minutes" }
     ],
     berechne(w) {
@@ -619,7 +619,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "I compare your current shower head with a water-saving one that lets through 8.5 litres per minute. That's how much the three models here let through in the Stiftung Warentest test, 8.2 to 8.8 litres. Older shower heads often let through 10 to 15 litres per minute; I start at 12. A typical shower lasts 5 to 10 minutes: in a Civey survey for t-online (Germany, 2023) that is the largest group, in Berlin more than two thirds are done within 10 minutes (Berliner Wasserbetriebe, Berlin's water utility, 2023), and in Switzerland the average is 5.5 minutes, 7.6 with hair washing (GFS Zürich, 2024). I start at 8 minutes. If you shower for longer than 15 minutes, you save correspondingly more. For showers per week I start at 8: in Germany a household has 2 people on average (Federal Statistical Office, microcensus 2025), and most people do not shower every day (surveys by Civey for t-online, by the Link Institute for Galaxus and by Berliner Wasserbetriebe, all 2023). So I cautiously assume four showers each. Heating one litre of shower water from cold to about 37 degrees takes around 0.03 kWh. The prices apply to Great Britain. For electricity I calculate with 26.3p per kWh, about 31 cents, for the heating with the gas price of 7.97p, about 9.5 cents (Ofgem price cap, October to December 2026). With a water meter, water and sewage together cost £4.20 to £5.50 per cubic metre, depending on the company (Severn Trent, Thames Water and United Utilities, 2026/27); I calculate with £4.80, about €5.70, so 0.57 cents per litre. Without a water meter your water bill stays the same; then you only save the energy for heating the water. The result is a rough figure. You don't save time: you shower as long as before."
+    annahmen: "I compare your current shower head with a water-saving one that lets through 8.5 litres per minute. That's how much the three models here let through in the Stiftung Warentest test, 8.2 to 8.8 litres. Older shower heads often let through 10 to 15 litres per minute; I start at 12. A typical shower lasts 5 to 10 minutes: in a Civey survey for t-online (Germany, 2023) that is the largest group, in Berlin more than two thirds are done within 10 minutes (Berliner Wasserbetriebe, Berlin's water utility, 2023), and in Switzerland the average is 5.5 minutes, 7.6 with hair washing (GFS Zürich, 2024). I start at 8 minutes. If you shower for longer than 15 minutes, you save correspondingly more. For showers per week I start at 8: in Germany a household has 2 people on average (Federal Statistical Office, microcensus 2025), and most people do not shower every day (surveys by Civey for t-online, by the Link Institute for Galaxus and by Berliner Wasserbetriebe, all 2023). So I cautiously assume four showers each. The numbers on the slider are scaled up from about 4.6 showers per person per week, which follows from the Berliner Wasserbetriebe survey. A survey from Hamburg (ISOE, 2021) fits with that; in Switzerland the average is 5.2 (GFS Zürich, 2024). Heating one litre of shower water from cold to about 37 degrees takes around 0.03 kWh. The prices apply to Great Britain. For electricity I calculate with 26.3p per kWh, about 31 cents, for the heating with the gas price of 7.97p, about 9.5 cents (Ofgem price cap, October to December 2026). With a water meter, water and sewage together cost £4.20 to £5.50 per cubic metre, depending on the company (Severn Trent, Thames Water and United Utilities, 2026/27); I calculate with £4.80, about €5.70, so 0.57 cents per litre. Without a water meter your water bill stays the same; then you only save the energy for heating the water. The result is a rough figure. You don't save time: you shower as long as before."
   },
   thermostate: {
     mit: "smart radiator thermostats",

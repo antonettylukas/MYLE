@@ -365,7 +365,7 @@ const RECHNER = {
           { wert: "gemischt", label: "Un po’ di tutto" },
           { wert: "braten", label: "Molti piatti in padella" }
         ] },
-      { id: "anzahl", label: "Quante volte cucini un pasto caldo?", min: 1, max: 14, step: 1, wert: 4, einheit: "× a settimana" }
+      { id: "anzahl", label: "Quante volte cucini un pasto caldo?", min: 1, max: 14, step: 1, wert: 4, einheit: "× a settimana", schnitt: [3, 4, 4, 4], schnittHinweis: "I numeri sul cursore mostrano la media in base alle persone in casa. Per 2, 3 e 4 o più persone è la stessa." }
     ],
     berechne(w) {
       const PROFILE = {
@@ -401,7 +401,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Nessun test ha misurato quanto tempo fa risparmiare un robot da cucina con cottura. La mia stima: con zuppe, sughi e risotti risparmi circa 15 minuti a pasto, perché non devi tagliare né stare accanto. Con pasti misti sono circa 10 minuti. Con molti piatti in padella solo circa 5, perché è meglio continuare a rosolare in padella. Il tempo per lavare boccale, lame e coperchio l’ho già sottratto. Non calcolo la corrente: se il robot consuma più o meno del tuo piano cottura dipende dal piatto."
+    annahmen: "Nessun test ha misurato quanto tempo fa risparmiare un robot da cucina con cottura. La mia stima: con zuppe, sughi e risotti risparmi circa 15 minuti a pasto, perché non devi tagliare né stare accanto. Con pasti misti sono circa 10 minuti. Con molti piatti in padella solo circa 5, perché è meglio continuare a rosolare in padella. Il tempo per lavare boccale, lame e coperchio l’ho già sottratto. Non calcolo la corrente: se il robot consuma più o meno del tuo piano cottura dipende dal piatto. I numeri sul cursore li ho ricavati dal rapporto tedesco sull’alimentazione 2023 (forsa per il ministero federale dell’Alimentazione): chi vive da solo cucina in media poco più di tre volte a settimana, da due persone in su sono circa quattro volte. Per questo 2, 3 e 4+ hanno un unico segno. Un’indagine del Max Rubner-Institut (Germania, 2025) arriva a un valore simile per tutte le famiglie."
   },
 
   kneten: {
@@ -587,7 +587,7 @@ const RECHNER = {
           { wert: "strom", label: "Con la corrente (scaldabagno istantaneo, boiler)" }
         ] },
       { id: "jetzt", label: "Quanta acqua fa passare adesso il tuo soffione?", hinweis: "Lascia scorrere la doccia per 30 secondi in un secchio e moltiplica i litri per due.", min: 9, max: 20, step: 0.5, wert: 12, einheit: "litri al minuto" },
-      { id: "duschen", label: "Quante docce si fanno da voi a settimana?", hinweis: "Tutti insieme: se due persone fanno la doccia quattro volte ciascuna, sono 8.", min: 1, max: 35, step: 1, wert: 8, einheit: "× a settimana" },
+      { id: "duschen", label: "Quante docce si fanno da voi a settimana?", hinweis: "Tutti insieme: se due persone fanno la doccia quattro volte ciascuna, sono 8.", min: 1, max: 35, step: 1, wert: 8, einheit: "× a settimana", schnitt: [5, 9, 14, 18] },
       { id: "minuten", label: "Quanto scorre l’acqua durante la doccia?", hinweis: "Di solito da 5 a 10 minuti (sondaggi in Germania e Svizzera).", min: 2, max: 15, step: 1, wert: 8, einheit: "minuti" }
     ],
     berechne(w) {
@@ -614,7 +614,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Confronto il tuo soffione attuale con un soffione a risparmio che fa passare 8,5 litri al minuto. Tanto fanno passare i tre modelli qui nel test di Stiftung Warentest, da 8,2 a 8,8 litri. I soffioni più vecchi fanno passare spesso da 10 a 15 litri al minuto, io parto da 12. Di solito una doccia dura da 5 a 10 minuti: in un sondaggio Civey per t-online (Germania, 2023) è il gruppo più numeroso, a Berlino più di due terzi finiscono entro 10 minuti (Berliner Wasserbetriebe, l’azienda idrica di Berlino, 2023) e in Svizzera la media è di 5,5 minuti, 7,6 con lo shampoo (GFS Zürich, 2024). Io parto da 8 minuti. Se fai la doccia per più di 15 minuti, risparmi di conseguenza di più. Per le docce a settimana parto da 8: in Germania un nucleo familiare conta in media 2 persone (Ufficio federale di statistica tedesco, microcensimento 2025) e la maggior parte delle persone non fa la doccia tutti i giorni (sondaggi di Civey per t-online, dell’istituto Link per Galaxus e dei Berliner Wasserbetriebe, tutti del 2023). Per questo conto con prudenza quattro docce a testa. Per portare un litro d’acqua della doccia da fredda a circa 37 gradi servono circa 0,03 kWh. I prezzi valgono per l’Italia. Per la corrente calcolo 43 centesimi al kWh (prezzo di riferimento ARERA per il cliente tipo, imposte incluse, ottobre-dicembre 2026), per il riscaldamento il prezzo del gas di circa 1,79 € al metro cubo, cioè circa 17 centesimi al kWh (prezzo di riferimento ARERA per i clienti vulnerabili, imposte incluse, novembre 2026). Acqua, fognatura e depurazione costano in media circa 2,80 € al metro cubo, cioè 0,28 centesimi al litro (bollette medie del 2025 secondo Cittadinanzattiva e UIL). Il risultato è un valore indicativo. Tempo non ne risparmi: fai la doccia tanto quanto prima."
+    annahmen: "Confronto il tuo soffione attuale con un soffione a risparmio che fa passare 8,5 litri al minuto. Tanto fanno passare i tre modelli qui nel test di Stiftung Warentest, da 8,2 a 8,8 litri. I soffioni più vecchi fanno passare spesso da 10 a 15 litri al minuto, io parto da 12. Di solito una doccia dura da 5 a 10 minuti: in un sondaggio Civey per t-online (Germania, 2023) è il gruppo più numeroso, a Berlino più di due terzi finiscono entro 10 minuti (Berliner Wasserbetriebe, l’azienda idrica di Berlino, 2023) e in Svizzera la media è di 5,5 minuti, 7,6 con lo shampoo (GFS Zürich, 2024). Io parto da 8 minuti. Se fai la doccia per più di 15 minuti, risparmi di conseguenza di più. Per le docce a settimana parto da 8: in Germania un nucleo familiare conta in media 2 persone (Ufficio federale di statistica tedesco, microcensimento 2025) e la maggior parte delle persone non fa la doccia tutti i giorni (sondaggi di Civey per t-online, dell’istituto Link per Galaxus e dei Berliner Wasserbetriebe, tutti del 2023). Per questo conto con prudenza quattro docce a testa. I numeri sul cursore partono da circa 4,6 docce a persona a settimana, come risulta dal sondaggio dei Berliner Wasserbetriebe. Un sondaggio di Amburgo (ISOE, 2021) è in linea, in Svizzera la media è di 5,2 (GFS Zürich, 2024). Per portare un litro d’acqua della doccia da fredda a circa 37 gradi servono circa 0,03 kWh. I prezzi valgono per l’Italia. Per la corrente calcolo 43 centesimi al kWh (prezzo di riferimento ARERA per il cliente tipo, imposte incluse, ottobre-dicembre 2026), per il riscaldamento il prezzo del gas di circa 1,79 € al metro cubo, cioè circa 17 centesimi al kWh (prezzo di riferimento ARERA per i clienti vulnerabili, imposte incluse, novembre 2026). Acqua, fognatura e depurazione costano in media circa 2,80 € al metro cubo, cioè 0,28 centesimi al litro (bollette medie del 2025 secondo Cittadinanzattiva e UIL). Il risultato è un valore indicativo. Tempo non ne risparmi: fai la doccia tanto quanto prima."
   },
   thermostate: {
     mit: "valvole termostatiche smart",

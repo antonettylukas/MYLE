@@ -380,7 +380,7 @@ const RECHNER = {
           { wert: "gemischt", label: "Mal so, mal so" },
           { wert: "braten", label: "Viel Gebratenes" }
         ] },
-      { id: "anzahl", label: "Wie oft kochst du warm?", min: 1, max: 14, step: 1, wert: 4, einheit: "× pro Woche" }
+      { id: "anzahl", label: "Wie oft kochst du warm?", min: 1, max: 14, step: 1, wert: 4, einheit: "× pro Woche", schnitt: [3, 4, 4, 4], schnittHinweis: "Die Zahlen am Regler zeigen den Durchschnitt je nach Personen im Haushalt. Bei 2, 3 und 4 oder mehr ist er gleich." }
     ],
     berechne(w) {
       const PROFILE = {
@@ -416,7 +416,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Wie viel Zeit eine Küchenmaschine mit Kochfunktion spart, hat kein Test gemessen. Ich schätze: Bei Suppen, Soßen und Risotto sparst du etwa 15 Minuten pro Mahlzeit, weil du nicht schneiden und nicht danebenstehen musst. Bei gemischtem Essen sind es etwa 10 Minuten. Bei viel Gebratenem nur etwa 5, denn anbraten machst du besser weiter in der Pfanne. Die Zeit fürs Spülen von Mixtopf, Messer und Deckel habe ich schon abgezogen. Strom rechne ich nicht mit: Ob die Maschine mehr oder weniger braucht als dein Herd, hängt vom Gericht ab."
+    annahmen: "Wie viel Zeit eine Küchenmaschine mit Kochfunktion spart, hat kein Test gemessen. Ich schätze: Bei Suppen, Soßen und Risotto sparst du etwa 15 Minuten pro Mahlzeit, weil du nicht schneiden und nicht danebenstehen musst. Bei gemischtem Essen sind es etwa 10 Minuten. Bei viel Gebratenem nur etwa 5, denn anbraten machst du besser weiter in der Pfanne. Die Zeit fürs Spülen von Mixtopf, Messer und Deckel habe ich schon abgezogen. Strom rechne ich nicht mit: Ob die Maschine mehr oder weniger braucht als dein Herd, hängt vom Gericht ab. Die Zahlen am Regler habe ich aus dem Ernährungsreport 2023 umgerechnet (forsa für das Bundesernährungsministerium): Wer allein lebt, kocht im Schnitt gut dreimal pro Woche selbst, ab zwei Personen sind es rund viermal. Darum teilen sich 2, 3 und 4+ eine Marke. Eine Befragung des Max Rubner-Instituts (2025) kommt über alle Haushalte auf einen ähnlichen Wert."
   },
 
   kneten: {
@@ -602,7 +602,7 @@ const RECHNER = {
           { wert: "strom", label: "Mit Strom (Durchlauferhitzer, Boiler)" }
         ] },
       { id: "jetzt", label: "Wie viel lässt dein Duschkopf jetzt durch?", hinweis: "Lass die Dusche 30 Sekunden in einen Eimer laufen und nimm die Liter mal zwei.", min: 9, max: 20, step: 0.5, wert: 12, einheit: "Liter pro Minute" },
-      { id: "duschen", label: "Wie oft wird bei euch pro Woche geduscht?", hinweis: "Alle zusammen: Duschen zwei Personen je viermal, sind das 8.", min: 1, max: 35, step: 1, wert: 8, einheit: "× pro Woche" },
+      { id: "duschen", label: "Wie oft wird bei euch pro Woche geduscht?", hinweis: "Alle zusammen: Duschen zwei Personen je viermal, sind das 8.", min: 1, max: 35, step: 1, wert: 8, einheit: "× pro Woche", schnitt: [5, 9, 14, 18] },
       { id: "minuten", label: "Wie lange läuft das Wasser beim Duschen?", hinweis: "Typisch sind 5 bis 10 Minuten.", min: 2, max: 15, step: 1, wert: 8, einheit: "Minuten" }
     ],
     berechne(w) {
@@ -629,7 +629,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Ich vergleiche deinen jetzigen Duschkopf mit einem Sparduschkopf, der 8,5 Liter pro Minute durchlässt. So viel lassen die drei Modelle hier im Test von Stiftung Warentest durch, 8,2 bis 8,8 Liter. Ältere Duschköpfe lassen oft 10 bis 15 Liter pro Minute durch, ich starte bei 12. Typisch sind 5 bis 10 Minuten pro Dusche: in einer Civey-Umfrage für t-online (2023) ist das die größte Gruppe, in Berlin sind mehr als zwei Drittel nach höchstens 10 Minuten fertig (Berliner Wasserbetriebe 2023), und in der Schweiz sind es im Schnitt 5,5 Minuten, mit Haarewaschen 7,6 (GFS Zürich 2024). Ich starte bei 8 Minuten. Duschst du länger als 15 Minuten, sparst du entsprechend mehr. Bei den Duschen pro Woche starte ich mit 8: in Deutschland hat ein Haushalt im Schnitt 2 Personen (Statistisches Bundesamt, Mikrozensus 2025), und die meisten duschen nicht jeden Tag (Umfragen von Civey für t-online, vom Link-Institut für Galaxus und von den Berliner Wasserbetrieben, alle 2023). Darum rechne ich vorsichtig mit je vier Duschen. Um einen Liter Duschwasser von kalt auf etwa 37 Grad zu bringen, braucht es rund 0,03 kWh. Mit Strom rechne ich mit 37 Cent pro kWh (BDEW, August 2026), über die Heizung mit dem Gaspreis von rund 12 Cent (Statistisches Bundesamt und BDEW, 2026). Wasser und Abwasser kosten zusammen etwa 4 € pro Kubikmeter, also 0,4 Cent pro Liter. Alle Preise gelten für Deutschland, das Ergebnis ist ein grober Wert. Zeit sparst du nicht: Du duschst so lange wie vorher."
+    annahmen: "Ich vergleiche deinen jetzigen Duschkopf mit einem Sparduschkopf, der 8,5 Liter pro Minute durchlässt. So viel lassen die drei Modelle hier im Test von Stiftung Warentest durch, 8,2 bis 8,8 Liter. Ältere Duschköpfe lassen oft 10 bis 15 Liter pro Minute durch, ich starte bei 12. Typisch sind 5 bis 10 Minuten pro Dusche: in einer Civey-Umfrage für t-online (2023) ist das die größte Gruppe, in Berlin sind mehr als zwei Drittel nach höchstens 10 Minuten fertig (Berliner Wasserbetriebe 2023), und in der Schweiz sind es im Schnitt 5,5 Minuten, mit Haarewaschen 7,6 (GFS Zürich 2024). Ich starte bei 8 Minuten. Duschst du länger als 15 Minuten, sparst du entsprechend mehr. Bei den Duschen pro Woche starte ich mit 8: in Deutschland hat ein Haushalt im Schnitt 2 Personen (Statistisches Bundesamt, Mikrozensus 2025), und die meisten duschen nicht jeden Tag (Umfragen von Civey für t-online, vom Link-Institut für Galaxus und von den Berliner Wasserbetrieben, alle 2023). Darum rechne ich vorsichtig mit je vier Duschen. Die Zahlen am Regler habe ich aus rund 4,6 Duschen pro Person und Woche hochgerechnet, das ergibt die Umfrage der Berliner Wasserbetriebe. Eine Umfrage aus Hamburg (ISOE 2021) passt dazu, in der Schweiz sind es im Schnitt 5,2 (GFS Zürich 2024). Um einen Liter Duschwasser von kalt auf etwa 37 Grad zu bringen, braucht es rund 0,03 kWh. Mit Strom rechne ich mit 37 Cent pro kWh (BDEW, August 2026), über die Heizung mit dem Gaspreis von rund 12 Cent (Statistisches Bundesamt und BDEW, 2026). Wasser und Abwasser kosten zusammen etwa 4 € pro Kubikmeter, also 0,4 Cent pro Liter. Alle Preise gelten für Deutschland, das Ergebnis ist ein grober Wert. Zeit sparst du nicht: Du duschst so lange wie vorher."
   },
   thermostate: {
     mit: "smarten Heizkörper-Thermostaten",
