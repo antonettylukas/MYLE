@@ -1545,8 +1545,8 @@
         const ids = (CHECK_HELFER[a] || []).filter(id => P(id) && !P(id).keinModell);
         return ids.length ? { id: ids[0], auch: ids.slice(1), ...rechne(P(ids[0]), i) } : null;
       }).filter(Boolean);
-      // Reihenfolge nach dem, was wichtiger ist. „Beides“: eine Stunde zählt wie der Mindestlohn (13,90 €), wie im Hinweis am Rechner
-      const gewicht = x => wichtig === "zeit" ? x.std * 1000 + x.eur : wichtig === "geld" ? x.eur * 1000 + x.std : x.std * 13.9 + x.eur;
+      // Reihenfolge nach dem, was wichtiger ist. „Beides“: eine Stunde zählt wie der Mindestlohn (14,60 € ab 2027), wie im Hinweis am Rechner
+      const gewicht = x => wichtig === "zeit" ? x.std * 1000 + x.eur : wichtig === "geld" ? x.eur * 1000 + x.std : x.std * 14.6 + x.eur;
       treffer.sort((a, b) => gewicht(b) - gewicht(a));
       const kopf = `<h2 class="p-titel" id="ergebnis-titel">${esc(C.ergebnisTitel)}</h2>`;
       if (!treffer.length) { box.innerHTML = `${kopf}<p class="p-intro">${esc(C.leer)}</p>`; return; }
@@ -2209,7 +2209,7 @@
     return [
       ...r.felder,
       { id: "preis", label: r.preisLabel || t("Was kostet dein Gerät?", "How much does your device cost?"), hinweis: r.preisHinweis || t("Den aktuellen Preis siehst du bei Amazon. Stell ihn hier ein.", "You can see the current price on Amazon. Set it here."), min: Math.max(step, Math.floor((lo * 0.5) / step) * step), max: Math.ceil((hi * 1.2) / step) * step, step, wert: start, einheit: "€" },
-      { id: "stundenwert", label: t("Was ist dir eine Stunde Freizeit wert?", "What is an hour of free time worth to you?"), hinweis: t("0 € heißt: Nur echtes Geld zählt. Zum Vergleich: Der Mindestlohn liegt bei 13,90 € pro Stunde.", "€0 means only real money counts. For comparison: the German minimum wage is €13.90 per hour."), min: 0, max: 30, step: 0.5, wert: r.stundenwert || 0, einheit: t("€ pro Std.", "€ per hour") }
+      { id: "stundenwert", label: t("Was ist dir eine Stunde Freizeit wert?", "What is an hour of free time worth to you?"), hinweis: t("0 € heißt: Nur echtes Geld zählt. Zum Vergleich: Der Mindestlohn liegt ab 2027 bei 14,60 € pro Stunde.", "€0 means only real money counts. For comparison: from 2027 the German minimum wage is €14.60 per hour."), min: 0, max: 30, step: 0.5, wert: r.stundenwert || 0, einheit: t("€ pro Std.", "€ per hour") }
     ];
   }
   // r.kaufpreis: rechnet den ganzen Kaufpreis aus, z. B. Preis pro Thermostat mal Anzahl der Heizkörper

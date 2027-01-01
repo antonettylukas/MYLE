@@ -271,7 +271,7 @@ const PRODUKTE = [
       { name: "Stiftung Warentest: dryer with ironing aid (June 2007)", text: "steam saves around half of the ironing time" },
       { name: "German Cosmetic, Toiletry, Perfumery and Detergent Association (IKW): washing figures for Germany", url: "https://www.ikw.org/fileadmin/IKW_Dateien/Haushaltpflege_Bilder/Wissen/Informationsserie/WM/dateien/pdf/3_5.pdf", text: "about 90 washes per person a year, for the calculator (in German)" },
       { name: "IKW press release on saving money when washing, drying and dishwashing (October 2023)", url: "https://www.ikw.org/fileadmin/IKW_Dateien/downloads/Haushaltspflege/2023_10_01_Mit_7_Tipps_Geld_sparen.pdf", text: "210 washes a year in a four-person household, for the calculator (in German)" },
-      { name: "Ofgem: energy price cap from 1 October to 31 December 2026", url: "https://www.ofgem.gov.uk/publications/changes-energy-price-cap-between-1-october-and-31-december-2026", text: "26.32p per kWh by direct debit, average for England, Scotland and Wales, for the electricity price slider" },
+      { name: "Ofgem: energy price cap from 1 January to 31 March 2027", url: "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027", text: "32.69p per kWh by direct debit, average for England, Scotland and Wales, for the electricity price slider" },
       { name: "Selectra: Irish electricity price index (October 2026)", text: "about 41 cents per kWh in Ireland, for the electricity price slider" },
       { name: "Manufacturer information and EU energy labels", text: "capacity, programme times and power use of the models" }
     ],
@@ -362,7 +362,7 @@ const PRODUKTE = [
       { name: "German Federal Institute for Risk Assessment (BfR): questions and answers on PTFE non-stick cookware (December 2018)", url: "https://www.bfr.bund.de/cm/343/ausgewaehlte-fragen-und-antworten-zu-geschirr-mit-antihaftbeschichtung-aus-ptfe-fuer-das-braten-kochen-und-backen.pdf", text: "safe in normal use, only breaks down from around 360 °C (in German)" },
       { name: "Other tests", text: "including netzwelt.de, homeandsmart.de, Tech Advisor and Que Choisir" },
       { name: "Öko-Institut, Öko-Test and inside-digital.de", text: "power use of oven, hob, deep fryer and air fryer, for the calculator" },
-      { name: "Ofgem: energy price cap from 1 October to 31 December 2026", url: "https://www.ofgem.gov.uk/publications/changes-energy-price-cap-between-1-october-and-31-december-2026", text: "26.32p per kWh by direct debit, average for England, Scotland and Wales, for the electricity price slider" },
+      { name: "Ofgem: energy price cap from 1 January to 31 March 2027", url: "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027", text: "32.69p per kWh by direct debit, average for England, Scotland and Wales, for the electricity price slider" },
       { name: "Selectra: Irish electricity price index (October 2026)", text: "about 41 cents per kWh in Ireland, for the electricity price slider" },
       { name: "Manufacturer information", text: "baskets, capacities and features of the models, “PFAS-free” according to Cosori" }
     ],
@@ -994,7 +994,7 @@ const PRODUKTE = [
       { name: "Grid operators in Austria and E-Control", text: "Energie Klagenfurt, LINZ NETZ, Energienetze Steiermark, Wiener Netze and Netz NÖ: with a battery at most 800 watts for everything together according to the data sheet, state the battery when registering, on the Schuko plug E-Control, Wiener Netze and the state of Tyrol disagree" },
       { name: "Swiss Federal Inspectorate for Heavy Current ESTI: plug and play photovoltaic systems (bulletin 7/2014)", url: "https://www.esti.admin.ch/inhalte/pdf/MUB/Deutsch/Mitteilungen/2014_2013/2014-07_plug-play_d.pdf", text: "at most 600 watts per connection, Swiss plug, residual current protection, written notice before switching on, declaration of conformity for the whole kit, a battery is part of it (in German)" },
       { name: "SwissEnergy (Swiss Federal Office of Energy): FAQ on plug and play photovoltaic systems (December 2024)", url: "https://pubdb.bfe.admin.ch/de/publication/download/11259", text: "600 watts per connection, written notice to the grid operator, not allowed without the consent of the landlord, the grid operator must take and pay for power fed in (in German)" },
-      { name: "Ofgem: energy price cap from 1 October to 31 December 2026", url: "https://www.ofgem.gov.uk/publications/changes-energy-price-cap-between-1-october-and-31-december-2026", text: "26.32p per kWh by direct debit, average for England, Scotland and Wales, for the electricity price slider" },
+      { name: "Ofgem: energy price cap from 1 January to 31 March 2027", url: "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027", text: "32.69p per kWh by direct debit, average for England, Scotland and Wales, for the electricity price slider" },
       { name: "Selectra: Irish electricity price index (October 2026)", text: "about 41 cents per kWh in Ireland, for the electricity price slider" },
       { name: "Manufacturer information", text: "output, battery, inputs, scope of delivery and socket for power cuts according to Solakon, SUNNIVA, EcoFlow, Zendure and Anker" }
     ],

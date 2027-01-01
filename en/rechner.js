@@ -7,10 +7,10 @@
 
 // Average electricity price per country, as marks on the electricity price slider (sources in STROM_QUELLEN)
 const STROM_LAENDER = [
-  { wert: 0.31, kurz: "GB", name: "Great Britain", zusatz: "26.3p" },
+  { wert: 0.39, kurz: "GB", name: "Great Britain", zusatz: "32.7p" },
   { wert: 0.41, kurz: "IE", name: "Ireland" }
 ];
-const STROM_QUELLEN = " The letters on the electricity price slider: Great Britain 26.3p per kWh, about €0.31 (Ofgem price cap from October 2026), Ireland about 41 cents (Selectra price index, October 2026).";
+const STROM_QUELLEN = " The letters on the electricity price slider: Great Britain 32.7p per kWh, about €0.39 (Ofgem price cap from January 2027), Ireland about 41 cents (Selectra price index, October 2026).";
 
 const RECHNER = {
   saugroboter: {
@@ -68,7 +68,7 @@ const RECHNER = {
           { wert: "fritteuse", label: "Deep fryer" }
         ] },
       { id: "anzahl", label: "How often would you cook with it?", min: 1, max: 14, step: 1, wert: 4, einheit: "× per week" },
-      { id: "strom", label: "Your electricity price", min: 0.2, max: 0.6, step: 0.01, wert: 0.31, einheit: "€ per kWh", schnitt: STROM_LAENDER, schnittHinweis: "The letters on the slider show the average electricity price in Great Britain (GB) and Ireland (IE)." }
+      { id: "strom", label: "Your electricity price", min: 0.2, max: 0.6, step: 0.01, wert: 0.39, einheit: "€ per kWh", schnitt: STROM_LAENDER, schnittHinweis: "The letters on the slider show the average electricity price in Great Britain (GB) and Ireland (IE)." }
     ],
     berechne(w) {
       const PROFILE = {
@@ -209,7 +209,7 @@ const RECHNER = {
     felder: [
       { id: "ladungen", label: "How often do you do the washing per week?", min: 1, max: 10, step: 1, wert: 3, einheit: "× per week", schnitt: [2, 3, 3.5, 4] },
       { id: "buegeln", label: "How many items do you iron per week?", min: 0, max: 20, step: 1, wert: 4, einheit: "items" },
-      { id: "strom", label: "Your electricity price", min: 0.2, max: 0.6, step: 0.01, wert: 0.31, einheit: "€ per kWh", schnitt: STROM_LAENDER, schnittHinweis: "The letters on the slider show the average electricity price in Great Britain (GB) and Ireland (IE)." }
+      { id: "strom", label: "Your electricity price", min: 0.2, max: 0.6, step: 0.01, wert: 0.39, einheit: "€ per kWh", schnitt: STROM_LAENDER, schnittHinweis: "The letters on the slider show the average electricity price in Great Britain (GB) and Ireland (IE)." }
     ],
     berechne(w) {
       const stromMonat = ((w.ladungen * 52) / 12) * 2.2 * w.strom;
@@ -529,7 +529,7 @@ const RECHNER = {
           { wert: "ostwest", label: "East or west" }
         ] },
       { id: "verbrauch", label: "How much electricity do you use per year?", hinweis: "It is on your electricity bill.", min: 800, max: 6000, step: 100, wert: 1900, einheit: "kWh per year", schnitt: [1200, 1900, 2400, 2600], schnittHinweis: "The numbers on the slider show the average for a flat with 1, 2, 3 and 4 people (German Stromspiegel 2025, without hot water from electricity)." },
-      { id: "strom", label: "Your electricity price", min: 0.2, max: 0.6, step: 0.01, wert: 0.31, einheit: "€ per kWh", schnitt: STROM_LAENDER, schnittHinweis: "The letters on the slider show the average electricity price in Great Britain (GB) and Ireland (IE)." },
+      { id: "strom", label: "Your electricity price", min: 0.2, max: 0.6, step: 0.01, wert: 0.39, einheit: "€ per kWh", schnitt: STROM_LAENDER, schnittHinweis: "The letters on the slider show the average electricity price in Great Britain (GB) and Ireland (IE)." },
       { id: "speicher", label: "How much does your battery cost?", hinweis: "You can see the current price on Amazon. Add a reading head for the electricity meter if none is included.", min: 300, max: 1500, step: 10, wert: 450, einheit: "€" }
     ],
     berechne(w) {
@@ -598,7 +598,7 @@ const RECHNER = {
     berechne(w) {
       const NEU = 8.5;                                  // Liter pro Minute, die drei Modelle liegen im Test bei 8,2 bis 8,8
       const KWH_PRO_LITER = 0.03;                       // Duschwasser von kalt auf etwa 37 Grad bringen
-      const ENERGIE = { heizung: 0.095, strom: 0.31 };  // € pro kWh in Großbritannien: Ofgem-Preisdeckel Oktober bis Dezember 2026, Gas 7,97p, Strom 26,3p, 1 £ etwa 1,19 €
+      const ENERGIE = { heizung: 0.13, strom: 0.39 };   // € pro kWh in Großbritannien: Ofgem-Preisdeckel Januar bis März 2027, Gas 10,96p, Strom 32,69p, 1 £ etwa 1,19 €
       const WASSER = 0.0057;                            // Wasser und Abwasser mit Wasserzähler, € pro Liter: England 2026/27 je nach Versorger 4,20 bis 5,50 £ pro m³, gerechnet mit 4,80 £
       const literJahr = (w.jetzt - NEU) * w.minuten * w.duschen * 52;
       const gerundet = Math.round(literJahr / 100) * 100;
@@ -619,7 +619,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "I compare your current shower head with a water-saving one that lets through 8.5 litres per minute. That's how much the three models here let through in the Stiftung Warentest test, 8.2 to 8.8 litres. Older shower heads often let through 10 to 15 litres per minute; I start at 12. A typical shower lasts 5 to 10 minutes: in a Civey survey for t-online (Germany, 2023) that is the largest group, in Berlin more than two thirds are done within 10 minutes (Berliner Wasserbetriebe, Berlin's water utility, 2023), and in Switzerland the average is 5.5 minutes, 7.6 with hair washing (GFS Zürich, 2024). I start at 8 minutes. If you shower for longer than 15 minutes, you save correspondingly more. For showers per week I start at 8: in Germany a household has 2 people on average (Federal Statistical Office, microcensus 2025), and most people do not shower every day (surveys by Civey for t-online, by the Link Institute for Galaxus and by Berliner Wasserbetriebe, all 2023). So I cautiously assume four showers each. The numbers on the slider are scaled up from about 4.6 showers per person per week, which follows from the Berliner Wasserbetriebe survey. A survey from Hamburg (ISOE, 2021) fits with that; in Switzerland the average is 5.2 (GFS Zürich, 2024). Heating one litre of shower water from cold to about 37 degrees takes around 0.03 kWh. The prices apply to Great Britain. For electricity I calculate with 26.3p per kWh, about 31 cents, for the heating with the gas price of 7.97p, about 9.5 cents (Ofgem price cap, October to December 2026). With a water meter, water and sewage together cost £4.20 to £5.50 per cubic metre, depending on the company (Severn Trent, Thames Water and United Utilities, 2026/27); I calculate with £4.80, about €5.70, so 0.57 cents per litre. Without a water meter your water bill stays the same; then you only save the energy for heating the water. The result is a rough figure. You don't save time: you shower as long as before."
+    annahmen: "I compare your current shower head with a water-saving one that lets through 8.5 litres per minute. That's how much the three models here let through in the Stiftung Warentest test, 8.2 to 8.8 litres. Older shower heads often let through 10 to 15 litres per minute; I start at 12. A typical shower lasts 5 to 10 minutes: in a Civey survey for t-online (Germany, 2023) that is the largest group, in Berlin more than two thirds are done within 10 minutes (Berliner Wasserbetriebe, Berlin's water utility, 2023), and in Switzerland the average is 5.5 minutes, 7.6 with hair washing (GFS Zürich, 2024). I start at 8 minutes. If you shower for longer than 15 minutes, you save correspondingly more. For showers per week I start at 8: in Germany a household has 2 people on average (Federal Statistical Office, microcensus 2025), and most people do not shower every day (surveys by Civey for t-online, by the Link Institute for Galaxus and by Berliner Wasserbetriebe, all 2023). So I cautiously assume four showers each. The numbers on the slider are scaled up from about 4.6 showers per person per week, which follows from the Berliner Wasserbetriebe survey. A survey from Hamburg (ISOE, 2021) fits with that; in Switzerland the average is 5.2 (GFS Zürich, 2024). Heating one litre of shower water from cold to about 37 degrees takes around 0.03 kWh. The prices apply to Great Britain. For electricity I calculate with 32.7p per kWh, about 39 cents, for the heating with the gas price of 10.96p, about 13 cents (Ofgem price cap, January to March 2027). With a water meter, water and sewage together cost £4.20 to £5.50 per cubic metre, depending on the company (Severn Trent, Thames Water and United Utilities, 2026/27); I calculate with £4.80, about €5.70, so 0.57 cents per litre. Without a water meter your water bill stays the same; then you only save the energy for heating the water. The result is a rough figure. You don't save time: you shower as long as before."
   },
   thermostate: {
     mit: "smart radiator thermostats",

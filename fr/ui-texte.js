@@ -127,7 +127,7 @@ const UI_TEXTE = {
   "Was kostet dein Gerät?": "Combien coûte votre appareil\u202f?",
   "Den aktuellen Preis siehst du bei Amazon. Stell ihn hier ein.": "Le prix actuel est indiqué sur Amazon. Réglez-le ici.",
   "Was ist dir eine Stunde Freizeit wert?": "Combien vaut pour vous une heure de temps libre\u202f?",
-  "0 € heißt: Nur echtes Geld zählt. Zum Vergleich: Der Mindestlohn liegt bei 13,90 € pro Stunde.": "0\u00a0€ signifie\u202f: seul l’argent réel compte. À titre de comparaison\u202f: le salaire minimum allemand est de 13,90\u00a0€ de l’heure.",
+  "0 € heißt: Nur echtes Geld zählt. Zum Vergleich: Der Mindestlohn liegt ab 2027 bei 14,60 € pro Stunde.": "0\u00a0€ signifie\u202f: seul l’argent réel compte. À titre de comparaison\u202f: à partir de 2027, le salaire minimum allemand est de 14,60\u00a0€ de l’heure.",
   "€ pro Std.": "€ par heure",
   "1 Person": "1 personne",
   "{n} Personen": "{n} personnes",
