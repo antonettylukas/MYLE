@@ -7,10 +7,10 @@
 
 // Prezzo medio della corrente per paese, come segni sul cursore del prezzo della corrente (fonti in STROM_QUELLEN)
 const STROM_LAENDER = [
-  { wert: 0.43, kurz: "IT", name: "Italia" },
+  { wert: 0.40, kurz: "IT", name: "Italia" },
   { wert: 0.30, kurz: "CH", name: "Svizzera", zusatz: "27,7 centesimi di franco" }
 ];
-const STROM_QUELLEN = " Le sigle sul cursore del prezzo della corrente: Italia 43 centesimi al kWh (prezzo di riferimento ARERA per il cliente tipo, imposte incluse, ottobre-dicembre 2026), Svizzera 27,7 centesimi di franco, cioè circa 30 centesimi di euro (ElCom, famiglia tipo 2026).";
+const STROM_QUELLEN = " Le sigle sul cursore del prezzo della corrente: Italia 40 centesimi al kWh (prezzo di riferimento ARERA per il cliente tipo, imposte incluse, gennaio-marzo 2027), Svizzera 27,7 centesimi di franco, cioè circa 30 centesimi di euro (ElCom, famiglia tipo 2026).";
 
 const RECHNER = {
   saugroboter: {
@@ -68,7 +68,7 @@ const RECHNER = {
           { wert: "fritteuse", label: "Friggitrice" }
         ] },
       { id: "anzahl", label: "Quante volte cucineresti con lei?", min: 1, max: 14, step: 1, wert: 4, einheit: "× a settimana" },
-      { id: "strom", label: "Il tuo prezzo della corrente", min: 0.2, max: 0.6, step: 0.01, wert: 0.43, einheit: "€ al kWh", schnitt: STROM_LAENDER, schnittHinweis: "Le sigle sul cursore mostrano il prezzo medio della corrente in Italia (IT) e in Svizzera (CH)." }
+      { id: "strom", label: "Il tuo prezzo della corrente", min: 0.2, max: 0.6, step: 0.01, wert: 0.40, einheit: "€ al kWh", schnitt: STROM_LAENDER, schnittHinweis: "Le sigle sul cursore mostrano il prezzo medio della corrente in Italia (IT) e in Svizzera (CH)." }
     ],
     berechne(w) {
       const PROFILE = {
@@ -209,7 +209,7 @@ const RECHNER = {
     felder: [
       { id: "ladungen", label: "Quante lavatrici fai a settimana?", min: 1, max: 10, step: 1, wert: 3, einheit: "× a settimana", schnitt: [2, 3, 3.5, 4] },
       { id: "buegeln", label: "Quanti capi stiri a settimana?", min: 0, max: 20, step: 1, wert: 4, einheit: "capi" },
-      { id: "strom", label: "Il tuo prezzo della corrente", min: 0.2, max: 0.6, step: 0.01, wert: 0.43, einheit: "€ al kWh", schnitt: STROM_LAENDER, schnittHinweis: "Le sigle sul cursore mostrano il prezzo medio della corrente in Italia (IT) e in Svizzera (CH)." }
+      { id: "strom", label: "Il tuo prezzo della corrente", min: 0.2, max: 0.6, step: 0.01, wert: 0.40, einheit: "€ al kWh", schnitt: STROM_LAENDER, schnittHinweis: "Le sigle sul cursore mostrano il prezzo medio della corrente in Italia (IT) e in Svizzera (CH)." }
     ],
     berechne(w) {
       const stromMonat = ((w.ladungen * 52) / 12) * 2.2 * w.strom;
@@ -529,7 +529,7 @@ const RECHNER = {
           { wert: "ostwest", label: "Verso est o ovest" }
         ] },
       { id: "verbrauch", label: "Quanta corrente consumate all’anno?", hinweis: "È scritto sulla bolletta della luce.", min: 800, max: 6000, step: 100, wert: 1900, einheit: "kWh all’anno", schnitt: [1200, 1900, 2400, 2600], schnittHinweis: "I numeri sul cursore mostrano la media di un appartamento con 1, 2, 3 e 4 persone (Stromspiegel tedesco 2025, senza acqua calda elettrica)." },
-      { id: "strom", label: "Il tuo prezzo della corrente", min: 0.2, max: 0.6, step: 0.01, wert: 0.43, einheit: "€ al kWh", schnitt: STROM_LAENDER, schnittHinweis: "Le sigle sul cursore mostrano il prezzo medio della corrente in Italia (IT) e in Svizzera (CH)." },
+      { id: "strom", label: "Il tuo prezzo della corrente", min: 0.2, max: 0.6, step: 0.01, wert: 0.40, einheit: "€ al kWh", schnitt: STROM_LAENDER, schnittHinweis: "Le sigle sul cursore mostrano il prezzo medio della corrente in Italia (IT) e in Svizzera (CH)." },
       { id: "speicher", label: "Quanto costa la tua batteria?", hinweis: "Il prezzo attuale lo vedi su Amazon. Aggiungi una testina di lettura per il contatore, se non è inclusa.", min: 300, max: 1500, step: 10, wert: 450, einheit: "€" }
     ],
     berechne(w) {
@@ -593,7 +593,7 @@ const RECHNER = {
     berechne(w) {
       const NEU = 8.5;                                  // Liter pro Minute, die drei Modelle liegen im Test bei 8,2 bis 8,8
       const KWH_PRO_LITER = 0.03;                       // Duschwasser von kalt auf etwa 37 Grad bringen
-      const ENERGIE = { heizung: 0.17, strom: 0.43 };   // € pro kWh in Italien: Gas ARERA vulnerabili November 2026 (1,79 € pro Smc, etwa 10,7 kWh), Strom ARERA Oktober bis Dezember 2026
+      const ENERGIE = { heizung: 0.17, strom: 0.40 };   // € pro kWh in Italien: Gas ARERA vulnerabili November 2026 (1,79 € pro Smc, etwa 10,7 kWh), Strom ARERA Januar bis März 2027 (40,12 Cent)
       const WASSER = 0.0028;                            // Wasser, Abwasser und Klärung, € pro Liter: Italien etwa 2,80 € pro m³ (Cittadinanzattiva und UIL, Rechnungen 2025)
       const literJahr = (w.jetzt - NEU) * w.minuten * w.duschen * 52;
       const gerundet = Math.round(literJahr / 100) * 100;
@@ -614,7 +614,7 @@ const RECHNER = {
         ]
       };
     },
-    annahmen: "Confronto il tuo soffione attuale con un soffione a risparmio che fa passare 8,5 litri al minuto. Tanto fanno passare i tre modelli qui nel test di Stiftung Warentest, da 8,2 a 8,8 litri. I soffioni più vecchi fanno passare spesso da 10 a 15 litri al minuto, io parto da 12. Di solito una doccia dura da 5 a 10 minuti: in un sondaggio Civey per t-online (Germania, 2023) è il gruppo più numeroso, a Berlino più di due terzi finiscono entro 10 minuti (Berliner Wasserbetriebe, l’azienda idrica di Berlino, 2023) e in Svizzera la media è di 5,5 minuti, 7,6 con lo shampoo (GFS Zürich, 2024). Io parto da 8 minuti. Se fai la doccia per più di 15 minuti, risparmi di conseguenza di più. Per le docce a settimana parto da 8: in Germania un nucleo familiare conta in media 2 persone (Ufficio federale di statistica tedesco, microcensimento 2025) e la maggior parte delle persone non fa la doccia tutti i giorni (sondaggi di Civey per t-online, dell’istituto Link per Galaxus e dei Berliner Wasserbetriebe, tutti del 2023). Per questo conto con prudenza quattro docce a testa. I numeri sul cursore partono da circa 4,6 docce a persona a settimana, come risulta dal sondaggio dei Berliner Wasserbetriebe. Un sondaggio di Amburgo (ISOE, 2021) è in linea, in Svizzera la media è di 5,2 (GFS Zürich, 2024). Per portare un litro d’acqua della doccia da fredda a circa 37 gradi servono circa 0,03 kWh. I prezzi valgono per l’Italia. Per la corrente calcolo 43 centesimi al kWh (prezzo di riferimento ARERA per il cliente tipo, imposte incluse, ottobre-dicembre 2026), per il riscaldamento il prezzo del gas di circa 1,79 € al metro cubo, cioè circa 17 centesimi al kWh (prezzo di riferimento ARERA per i clienti vulnerabili, imposte incluse, novembre 2026). Acqua, fognatura e depurazione costano in media circa 2,80 € al metro cubo, cioè 0,28 centesimi al litro (bollette medie del 2025 secondo Cittadinanzattiva e UIL). Il risultato è un valore indicativo. Tempo non ne risparmi: fai la doccia tanto quanto prima."
+    annahmen: "Confronto il tuo soffione attuale con un soffione a risparmio che fa passare 8,5 litri al minuto. Tanto fanno passare i tre modelli qui nel test di Stiftung Warentest, da 8,2 a 8,8 litri. I soffioni più vecchi fanno passare spesso da 10 a 15 litri al minuto, io parto da 12. Di solito una doccia dura da 5 a 10 minuti: in un sondaggio Civey per t-online (Germania, 2023) è il gruppo più numeroso, a Berlino più di due terzi finiscono entro 10 minuti (Berliner Wasserbetriebe, l’azienda idrica di Berlino, 2023) e in Svizzera la media è di 5,5 minuti, 7,6 con lo shampoo (GFS Zürich, 2024). Io parto da 8 minuti. Se fai la doccia per più di 15 minuti, risparmi di conseguenza di più. Per le docce a settimana parto da 8: in Germania un nucleo familiare conta in media 2 persone (Ufficio federale di statistica tedesco, microcensimento 2025) e la maggior parte delle persone non fa la doccia tutti i giorni (sondaggi di Civey per t-online, dell’istituto Link per Galaxus e dei Berliner Wasserbetriebe, tutti del 2023). Per questo conto con prudenza quattro docce a testa. I numeri sul cursore partono da circa 4,6 docce a persona a settimana, come risulta dal sondaggio dei Berliner Wasserbetriebe. Un sondaggio di Amburgo (ISOE, 2021) è in linea, in Svizzera la media è di 5,2 (GFS Zürich, 2024). Per portare un litro d’acqua della doccia da fredda a circa 37 gradi servono circa 0,03 kWh. I prezzi valgono per l’Italia. Per la corrente calcolo 40 centesimi al kWh (prezzo di riferimento ARERA per il cliente tipo, imposte incluse, gennaio-marzo 2027), per il riscaldamento il prezzo del gas di circa 1,79 € al metro cubo, cioè circa 17 centesimi al kWh (prezzo di riferimento ARERA per i clienti vulnerabili, imposte incluse, novembre 2026). Acqua, fognatura e depurazione costano in media circa 2,80 € al metro cubo, cioè 0,28 centesimi al litro (bollette medie del 2025 secondo Cittadinanzattiva e UIL). Il risultato è un valore indicativo. Tempo non ne risparmi: fai la doccia tanto quanto prima."
   },
   thermostate: {
     mit: "valvole termostatiche smart",
